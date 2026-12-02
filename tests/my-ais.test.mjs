@@ -11,24 +11,34 @@ test('my-ais accounts catalog contains all required user accounts including Goog
   assert.equal(MY_ACCOUNTS.length, 12);
 });
 
-test('gemini and google-ai-studio include Gemini 4 Hydrogen and Gemini 4 Argon models', () => {
+test('gemini, google-ai-studio and antigravity include Gemini 4 Neon, Carbon, Hydrogen, Argon and Orchestrator', () => {
   const gemini = MY_ACCOUNTS.find(a => a.id === 'gemini');
-  assert.equal(gemini.name, 'Gemini Web Pro Education');
-  assert(gemini.models.some(m => m.name.includes('Hydrogen')));
-  assert(gemini.models.some(m => m.name.includes('Argon')));
+  assert.equal(gemini.name, 'Gemini Web · AI Pro Education');
+  assert.equal(gemini.tier, 'AI Pro Education');
+  assert.equal(gemini.tierBadge, 'edu');
+  for (const app of ['Neon', 'Carbon', 'Hydrogen', 'Argon', 'Orchestrator']) {
+    assert(gemini.models.some(m => m.name.includes(app)), `Gemini Web must include ${app}`);
+    assert(gemini.antigravity.models.some(m => m.includes(app)), `Gemini Web Antigravity must include ${app}`);
+  }
 
   const studio = MY_ACCOUNTS.find(a => a.id === 'google-ai-studio');
   assert(studio);
-  assert(studio.models.some(m => m.name.includes('Hydrogen')));
-  assert(studio.models.some(m => m.name.includes('Argon')));
-  assert(!studio.models.some(m => m.name.includes('Carbon')), 'Google AI Studio should not list Gemini 4 Carbon');
-  assert(!studio.antigravity.models.includes('Gemini 4 Carbon'), 'Antigravity models should not include Gemini 4 Carbon');
-  assert(!studio.codex.models.includes('Gemini 4 Carbon'), 'Codex models should not include Gemini 4 Carbon');
+  for (const app of ['Neon', 'Carbon', 'Hydrogen', 'Argon', 'Orchestrator']) {
+    assert(studio.models.some(m => m.name.includes(app)), `Google AI Studio must include ${app}`);
+    assert(studio.antigravity.models.some(m => m.includes(app)), `Google AI Studio Antigravity must include ${app}`);
+  }
+
+  const antigravity = MY_ACCOUNTS.find(a => a.id === 'antigravity');
+  assert(antigravity);
+  for (const app of ['Neon', 'Carbon', 'Hydrogen', 'Argon', 'Orchestrator']) {
+    assert(antigravity.models.some(m => m.name.includes(app)), `Antigravity must include ${app}`);
+    assert(antigravity.antigravity.models.some(m => m.includes(app)), `Antigravity variants must include ${app}`);
+  }
 });
 
 test('my-ais tiers match requested user accounts', () => {
   const gemini = MY_ACCOUNTS.find(a => a.id === 'gemini');
-  assert(gemini.tier.includes('Estudos'));
+  assert(gemini.tier.includes('AI Pro Education'));
   assert.equal(gemini.tierBadge, 'edu');
 
   const studio = MY_ACCOUNTS.find(a => a.id === 'google-ai-studio');
@@ -77,9 +87,9 @@ test('every account has available models with descriptions and isLatest flags', 
 
 test('accounts include strictly configured Antigravity and Codex ecosystems', () => {
   for (const acc of MY_ACCOUNTS) {
-    if (acc.id === 'antigravity') {
+    if (acc.id === 'antigravity' || acc.id === 'gemini' || acc.id === 'google-ai-studio') {
       assert.equal(acc.antigravity.supported, true, `${acc.id} must support Antigravity`);
-      assert(acc.antigravity.models.length >= 1, `${acc.id} must list Antigravity models`);
+      assert(acc.antigravity.models.length >= 5, `${acc.id} must list full Gemini 4 Antigravity models`);
       assert.equal(acc.codex.supported, false, `${acc.id} must not be in Codex ecosystem`);
       assert.equal(acc.codex.models.length, 0);
       continue;
@@ -101,7 +111,7 @@ test('accounts include strictly configured Antigravity and Codex ecosystems', ()
       continue;
     }
 
-    // Google AI Studio, Gemini Web Pro Education, and third-party accounts
+    // Google Flow and third-party accounts
     assert.equal(acc.antigravity.supported, false, `${acc.id} must not support Antigravity`);
     assert.equal(acc.codex.supported, false, `${acc.id} must not support Codex`);
     assert.equal(acc.antigravity.models.length, 0);

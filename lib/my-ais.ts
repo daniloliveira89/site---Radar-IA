@@ -35,26 +35,47 @@ export type MyAccount = {
 export const MY_ACCOUNTS: MyAccount[] = [
   {
     id: 'gemini',
-    name: 'Gemini Web Pro Education',
+    name: 'Gemini Web · AI Pro Education',
     company: 'Google',
-    tier: 'Gemini Pro Estudos',
-    tierEn: 'Gemini Pro Education',
+    tier: 'AI Pro Education',
+    tierEn: 'AI Pro Education',
     tierBadge: 'edu',
     url: 'https://gemini.google.com/',
-    summaryPt: 'Conta institucional / Google Workspace for Education no Gemini Web com acesso aos novos modelos Gemini 4, cotas ampliadas, Gems personalizadas e integração Workspace.',
-    summaryEn: 'Institutional / Google Workspace for Education account on Gemini Web with access to new Gemini 4 models, expanded quotas, custom Gems, and Workspace integration.',
+    summaryPt: 'Plano AI Pro Education (Google Workspace for Education) com direito a todas as aplicações e modelos Gemini 4 (Neon, Carbon, Hydrogen, Argon e Orchestrator), cotas ampliadas, Gems personalizadas e integração total com Antigravity e Workspace.',
+    summaryEn: 'AI Pro Education plan (Google Workspace for Education) granting full access to all Gemini 4 applications and models (Neon, Carbon, Hydrogen, Argon, and Orchestrator), expanded quotas, custom Gems, and full Antigravity & Workspace integration.',
     models: [
       {
-        name: 'Gemini 4 Hydrogen',
-        descriptionPt: 'Versão mais recente no Gemini Web: velocidade extrema, respostas instantâneas e raciocínio eficiente com 4 níveis de thinking (low a xhigh) e 1M de contexto.',
-        descriptionEn: 'Latest release in Gemini Web: extreme speed, instant responses and efficient reasoning with 4 thinking levels (low to xhigh) and 1M context.',
+        name: 'Gemini 4 Neon',
+        descriptionPt: 'Topo de linha Google (62 AA Intelligence Index): inteligência de fronteira para programação complexa, análise profunda e fluxos científicos com 4 níveis de thinking (até xhigh), 1M de contexto e 1M de decode.',
+        descriptionEn: 'Google flagship (62 AA Intelligence Index): frontier intelligence for complex coding, deep analysis, and science workflows with 4 thinking levels (up to xhigh), 1M context, and 1M decode.',
         isLatest: true,
-        badge: 'Mais Recente · GA'
+        badge: 'Mais Recente · 62 Index'
+      },
+      {
+        name: 'Gemini 4 Carbon',
+        descriptionPt: 'Modelo frontier (60 AA Intelligence Index) construído para programação agêntica prolongada, raciocínio científico, trabalho multimodal e defesa em cibersegurança.',
+        descriptionEn: 'Frontier model (60 AA Intelligence Index) built for sustained agentic coding, scientific reasoning, multimodal knowledge work, and cybersecurity defense.',
+        isLatest: true,
+        badge: 'Frontier · Coding & Cyber'
+      },
+      {
+        name: 'Gemini 4 Hydrogen',
+        descriptionPt: 'Velocidade extrema (54 AA Index · 1330 Elo Web Design): até 2.5x mais rápido para fluxos agênticos confiáveis, 4 níveis de thinking (low a xhigh) e 1M de contexto.',
+        descriptionEn: 'Extreme speed (54 AA Index · 1330 Web Design Elo): up to 2.5x faster for reliable agentic workflows, 4 thinking levels (low to xhigh), and 1M context.',
+        isLatest: true,
+        badge: 'Alta Velocidade · GA'
+      },
+      {
+        name: 'Orchestrator',
+        descriptionPt: 'Aplicação de orquestração multiagente do plano AI Pro Education para coordenar tarefas complexas, pesquisa profunda e workflows autônomos combinando Neon, Carbon e Hydrogen.',
+        descriptionEn: 'Multi-agent orchestration application included in AI Pro Education to coordinate complex tasks, deep research, and autonomous workflows combining Neon, Carbon, and Hydrogen.',
+        isLatest: true,
+        badge: 'Multiagente'
       },
       {
         name: 'Gemini 4 Argon',
-        descriptionPt: 'Versão mais recente de alto poder: heavy-duty frontier model para raciocínio analítico profundo, matemática, ciências e fluxos agênticos complexos.',
-        descriptionEn: 'Latest high-power release: heavy-duty frontier model for deep analytical reasoning, mathematics, science, and complex agentic workflows.',
+        descriptionPt: 'Modelo heavy-duty (51 AA Index · 1315 Elo Web Design) para raciocínio analítico profundo, matemática, ciências e fluxos agênticos complexos.',
+        descriptionEn: 'Heavy-duty model (51 AA Index · 1315 Web Design Elo) for deep analytical reasoning, mathematics, science, and complex agentic workflows.',
         isLatest: true,
         badge: 'Raciocínio Avançado'
       },
@@ -80,10 +101,10 @@ export const MY_ACCOUNTS: MyAccount[] = [
       }
     ],
     antigravity: {
-      supported: false,
-      models: [],
-      notesPt: 'A conta Gemini Web Pro Education não dá acesso ao Antigravity CLI e IDE para os modelos avançados (Argon e Hydrogen).',
-      notesEn: 'Gemini Web Pro Education account does not grant Antigravity CLI and IDE access for advanced models (Argon and Hydrogen).'
+      supported: true,
+      models: ['Gemini 4 Neon', 'Gemini 4 Carbon', 'Gemini 4 Hydrogen', 'Gemini 4 Argon', 'Orchestrator', 'Gemini 3.8 Flash'],
+      notesPt: 'O plano AI Pro Education libera acesso completo ao Antigravity CLI e IDE com todas as aplicações e modelos Gemini 4 (Neon, Carbon, Hydrogen, Argon e Orchestrator).',
+      notesEn: 'The AI Pro Education plan grants full access to Antigravity CLI and IDE with all Gemini 4 applications and models (Neon, Carbon, Hydrogen, Argon, and Orchestrator).'
     },
     codex: {
       supported: false,
@@ -100,15 +121,36 @@ export const MY_ACCOUNTS: MyAccount[] = [
     tierEn: 'AI Studio Pro & Pay-as-you-go',
     tierBadge: 'pro',
     url: 'https://aistudio.google.com/',
-    summaryPt: 'Ambiente oficial para desenvolvedores com faturamento ativo e acesso direto à Gemini API paga/Pay-as-you-go, controle de thinking budget e prototipagem rápida.',
-    summaryEn: 'Official developer environment with active billing and direct Gemini API Pay-as-you-go access, thinking budget controls, and fast prototyping.',
+    summaryPt: 'Ambiente oficial para desenvolvedores com faturamento ativo e acesso direto à Gemini API paga/Pay-as-you-go, incluindo toda a família Gemini 4 (Neon, Carbon, Hydrogen, Argon e Orchestrator), controle de thinking budget e prototipagem rápida.',
+    summaryEn: 'Official developer environment with active billing and direct Gemini API Pay-as-you-go access, including the full Gemini 4 family (Neon, Carbon, Hydrogen, Argon, and Orchestrator), thinking budget controls, and fast prototyping.',
     models: [
       {
-        name: 'Gemini 4 Hydrogen (gemini-4-hydrogen)',
-        descriptionPt: 'Versão mais recente: modelo workhorse até 2.5x mais rápido que o 3.8 Flash, alta capacidade e throughput na API, thinking xhigh e 1M de contexto unificado.',
-        descriptionEn: 'Latest release: workhorse model up to 2.5x faster than 3.8 Flash, high capacity and throughput in the API, xhigh thinking and unified 1M context.',
+        name: 'Gemini 4 Neon (gemini-4-neon)',
+        descriptionPt: 'Versão mais recente (62 AA Index): inteligência de fronteira com conclusão rápida de tarefas complexas em engenharia de software, análise e ciência, thinking até xhigh e 1M de contexto/decode.',
+        descriptionEn: 'Latest release (62 AA Index): frontier intelligence with fast end-to-end completion across software engineering, analysis, and science, thinking up to xhigh and 1M context/decode.',
         isLatest: true,
-        badge: 'Mais Recente · GA'
+        badge: 'Mais Recente · 62 Index'
+      },
+      {
+        name: 'Gemini 4 Carbon (gemini-4-carbon)',
+        descriptionPt: 'Modelo frontier (60 AA Index) para programação agêntica sustentada, trabalho multimodal, raciocínio científico e defesa cibernética.',
+        descriptionEn: 'Frontier model (60 AA Index) for sustained agentic coding, multimodal work, scientific reasoning, and cybersecurity defense.',
+        isLatest: true,
+        badge: 'Frontier · Coding & Cyber'
+      },
+      {
+        name: 'Gemini 4 Hydrogen (gemini-4-hydrogen)',
+        descriptionPt: 'Modelo workhorse até 2.5x mais rápido que o 3.8 Flash, alta capacidade e throughput na API, thinking xhigh e 1M de contexto unificado.',
+        descriptionEn: 'Workhorse model up to 2.5x faster than 3.8 Flash, high capacity and throughput in the API, xhigh thinking and unified 1M context.',
+        isLatest: true,
+        badge: 'Alta Velocidade · GA'
+      },
+      {
+        name: 'Orchestrator (Tool Retrieval & Multi-Agent)',
+        descriptionPt: 'Orquestração de múltiplos agentes e Tool Retrieval nativo na Gemini API para coordenar pipelines complexos com Neon, Carbon e Hydrogen.',
+        descriptionEn: 'Multi-agent orchestration and native Tool Retrieval in the Gemini API to coordinate complex pipelines with Neon, Carbon, and Hydrogen.',
+        isLatest: true,
+        badge: 'Orquestração'
       },
       {
         name: 'Gemini 4 Argon (gemini-4-argon)',
@@ -138,10 +180,10 @@ export const MY_ACCOUNTS: MyAccount[] = [
       }
     ],
     antigravity: {
-      supported: false,
-      models: [],
-      notesPt: 'Ambiente oficial para desenvolvedores via Google AI Studio com Gemini API (separado do ambiente Antigravity da conta do usuário).',
-      notesEn: 'Official developer environment via Google AI Studio with Gemini API (separate from user Antigravity account environment).'
+      supported: true,
+      models: ['Gemini 4 Neon', 'Gemini 4 Carbon', 'Gemini 4 Hydrogen', 'Gemini 4 Argon', 'Orchestrator', 'Gemini 3.8 Flash'],
+      notesPt: 'Compatível com o Antigravity CLI e IDE via plano AI Pro Education e chaves da Gemini API para toda a família Gemini 4.',
+      notesEn: 'Compatible with Antigravity CLI and IDE via AI Pro Education plan and Gemini API keys across the entire Gemini 4 family.'
     },
     codex: {
       supported: false,
@@ -154,26 +196,61 @@ export const MY_ACCOUNTS: MyAccount[] = [
     id: 'antigravity',
     name: 'Antigravity',
     company: 'Google',
-    tier: 'Antigravity CLI & IDE',
-    tierEn: 'Antigravity CLI & IDE',
-    tierBadge: 'pro',
+    tier: 'AI Pro Education · CLI & IDE',
+    tierEn: 'AI Pro Education · CLI & IDE',
+    tierBadge: 'edu',
     url: 'https://deepmind.google/technologies/gemini/',
-    summaryPt: 'Ambiente de desenvolvimento e orquestração agêntica avançada do Google DeepMind (CLI e IDE), integrado nativamente ao modelo Gemini 3.8 Flash com 1M de contexto e tool calling.',
-    summaryEn: 'Advanced agentic development and orchestration environment by Google DeepMind (CLI and IDE), natively integrated with Gemini 3.8 Flash model with 1M context and tool calling.',
+    summaryPt: 'Ambiente de desenvolvimento e orquestração agêntica avançada do Google DeepMind (CLI e IDE), habilitado pelo plano AI Pro Education com acesso completo a todas as aplicações: Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator e Gemini 3.8 Flash.',
+    summaryEn: 'Advanced agentic development and orchestration environment by Google DeepMind (CLI and IDE), powered by the AI Pro Education plan with full access to all applications: Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator, and Gemini 3.8 Flash.',
     models: [
       {
-        name: 'Gemini 3.8 Flash',
-        descriptionPt: 'Modelo ativo no Antigravity CLI e IDE para chamadas simultâneas de ferramentas, structured outputs em JSON, raciocínio ágil e baixa latência.',
-        descriptionEn: 'Active model in Antigravity CLI and IDE for simultaneous tool calling, structured JSON outputs, agile reasoning, and low latency.',
+        name: 'Gemini 4 Neon',
+        descriptionPt: 'Modelo principal de fronteira (62 AA Index) no Antigravity para engenharia de software complexa, análise profunda e workflows científicos com thinking até xhigh.',
+        descriptionEn: 'Flagship frontier model (62 AA Index) in Antigravity for complex software engineering, deep analysis, and scientific workflows with thinking up to xhigh.',
         isLatest: true,
-        badge: 'Ativo · CLI & IDE'
+        badge: 'Ativo · 62 Index'
+      },
+      {
+        name: 'Gemini 4 Carbon',
+        descriptionPt: 'Especialista (60 AA Index) em tarefas agênticas prolongadas, arquitetura segura de sistemas e auditoria de cibersegurança no Antigravity.',
+        descriptionEn: 'Specialist (60 AA Index) for sustained agentic tasks, secure system architecture, and cybersecurity auditing in Antigravity.',
+        isLatest: true,
+        badge: 'Ativo · Coding & Cyber'
+      },
+      {
+        name: 'Gemini 4 Hydrogen',
+        descriptionPt: 'Workhorse ultrarrápido (54 AA Index) no Antigravity para execução ágil de ferramentas, edições rápidas e prototipagem com 1M de contexto.',
+        descriptionEn: 'Ultra-fast workhorse (54 AA Index) in Antigravity for agile tool execution, rapid edits, and prototyping with 1M context.',
+        isLatest: true,
+        badge: 'Ativo · Alta Velocidade'
+      },
+      {
+        name: 'Orchestrator',
+        descriptionPt: 'Camada de orquestração multiagente no Antigravity que decompõe projetos grandes e coordena subagentes paralelos com Neon, Carbon e Hydrogen.',
+        descriptionEn: 'Multi-agent orchestration layer in Antigravity that decomposes large projects and coordinates parallel subagents across Neon, Carbon, and Hydrogen.',
+        isLatest: true,
+        badge: 'Ativo · Multiagente'
+      },
+      {
+        name: 'Gemini 4 Argon',
+        descriptionPt: 'Raciocínio pesado (51 AA Index) para matemática avançada, modelagem científica e depuração de sistemas complexos.',
+        descriptionEn: 'Heavy-duty reasoning (51 AA Index) for advanced mathematics, scientific modeling, and complex system debugging.',
+        isLatest: true,
+        badge: 'Ativo · Raciocínio'
+      },
+      {
+        name: 'Gemini 3.8 Flash',
+        descriptionPt: 'Modelo leve de baixíssima latência para chamadas rápidas de ferramentas, structured JSON e automações instantâneas.',
+        descriptionEn: 'Ultra-low-latency lightweight model for rapid tool calling, structured JSON outputs, and instant automations.',
+        isLatest: true,
+        badge: 'Baixa Latência'
       }
     ],
     antigravity: {
       supported: true,
-      models: ['Gemini 3.8 Flash'],
-      notesPt: 'Ambiente oficial do Antigravity CLI e IDE utilizando o modelo Gemini 3.8 Flash ativo para agentes e ferramentas.',
-      notesEn: 'Official Antigravity CLI and IDE environment using the active Gemini 3.8 Flash model for agents and tools.'
+      models: ['Gemini 4 Neon', 'Gemini 4 Carbon', 'Gemini 4 Hydrogen', 'Gemini 4 Argon', 'Orchestrator', 'Gemini 3.8 Flash'],
+      notesPt: 'Ambiente oficial do Antigravity CLI e IDE liberado no plano AI Pro Education com todas as aplicações (Neon, Carbon, Hydrogen, Argon, Orchestrator e 3.8 Flash).',
+      notesEn: 'Official Antigravity CLI and IDE environment unlocked via AI Pro Education with all applications (Neon, Carbon, Hydrogen, Argon, Orchestrator, and 3.8 Flash).'
     },
     codex: {
       supported: false,
@@ -690,7 +767,7 @@ export function findLatestProviderRelease(company: string, feed?: Feed | null, b
       }
     }
     if (accountId === 'google-ai-studio') {
-      const studioArticle = feed.articles.find(a => a.company === company && (a.url.includes('ai.google.dev') || a.url.includes('aistudio') || a.originalTitle.toLowerCase().includes('hydrogen') || a.originalTitle.toLowerCase().includes('argon')));
+      const studioArticle = feed.articles.find(a => a.company === company && (a.url.includes('ai.google.dev') || a.url.includes('aistudio') || /neon|carbon|hydrogen|argon|orchestrator/i.test(a.originalTitle)));
       if (studioArticle) {
         return {
           modelName: studioArticle.title,

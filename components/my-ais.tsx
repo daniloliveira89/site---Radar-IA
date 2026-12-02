@@ -268,8 +268,8 @@ export default function MyAIs({feed}:{feed?:Feed}){
           </div>
           <p>
             {t(
-              'Included tiers: Gemini Pro Estudos (Google Workspace for Education), ChatGPT (GPT Go & GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) and Muse Free (Meta AI).',
-              'Contas catalogadas: Gemini Pro Estudos (Google Workspace for Education), ChatGPT (GPT Go e GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) e Muse Free (Meta AI).'
+              'Included tiers: AI Pro Education (Google Workspace for Education — Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator & Antigravity), Google AI Studio Pro, Google Flow, ChatGPT (GPT Go & GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) and Muse Free (Meta AI).',
+              'Contas catalogadas: AI Pro Education (Google Workspace for Education — Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator e Antigravity), Google AI Studio Pro, Google Flow, ChatGPT (GPT Go e GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) e Muse Free (Meta AI).'
             )}
           </p>
         </div>

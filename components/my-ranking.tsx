@@ -112,7 +112,7 @@ export default function MyRanking(){
             type="button"
             className={variantFilter==='gemini'?'active':''}
             onClick={()=>setVariantFilter('gemini')}
-            title={t('Gemini Web Pro Education plan','Plano Gemini Pro Estudos')}
+            title={t('AI Pro Education plan','Plano AI Pro Education')}
           >
             <Brand name="Google" small/>
             <span>Gemini Web</span>
@@ -313,8 +313,8 @@ export default function MyRanking(){
             <Trophy size={16}/>
             <p>
               {t(
-                'This personalized ranking cross-references your active accounts (Gemini Pro Estudos, Google AI Studio, ChatGPT Go & Free, Claude Free, Grok Free, Kimi Free, GLM Free, Deep Search Free and Muse Free) with official benchmark datasets tracked by Radar IA: DesignArena (Web Design), LMSYS Chatbot Arena (Creative Writing and General Elo), Artificial Analysis Intelligence Index, and SWE-bench.',
-                'Este ranking personalizado cruza suas contas ativas (Gemini Pro Estudos, Google AI Studio, ChatGPT Go e Free, Claude Free, Grok Free, Kimi Free, GLM Free, Deep Search Free e Muse Free) com os dados de benchmarks oficiais do Radar IA: DesignArena (Web Design), LMSYS Chatbot Arena (Escrita Criativa e Elo Geral), Artificial Analysis Intelligence Index e SWE-bench.'
+                'This personalized ranking cross-references your active accounts (AI Pro Education with Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator & Antigravity, Google AI Studio, Google Flow, ChatGPT Go & Free, Claude Free, Grok Free, Kimi Free, GLM Free, Deep Search Free and Muse Free) with official benchmark datasets tracked by Radar IA: DesignArena (Web Design), LMSYS Chatbot Arena (Creative Writing and General Elo), Artificial Analysis Intelligence Index, and SWE-bench.',
+                'Este ranking personalizado cruza suas contas ativas (AI Pro Education com Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator e Antigravity, Google AI Studio, Google Flow, ChatGPT Go e Free, Claude Free, Grok Free, Kimi Free, GLM Free, Deep Search Free e Muse Free) com os dados de benchmarks oficiais do Radar IA: DesignArena (Web Design), LMSYS Chatbot Arena (Escrita Criativa e Elo Geral), Artificial Analysis Intelligence Index e SWE-bench.'
               )}
             </p>
           </div>
