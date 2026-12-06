@@ -233,11 +233,13 @@ footer { position:relative; display:flex; align-items:center; justify-content:sp
 
 .variants-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
 .variant-box { background:var(--side); border:1px solid var(--line); border-radius:8px; padding:12px; display:flex; flex-direction:column; gap:8px; }
+.variant-box.is-unsupported { opacity:.7; }
 .variant-box-top { display:flex; align-items:center; justify-content:space-between; gap:6px; }
 .variant-name { display:flex; align-items:center; gap:6px; font-size:11px; color:var(--text); }
 .variant-name svg { color:var(--green); }
 .variant-name .company-icon { width:16px; height:16px; border-radius:4px; font-size:10px; }
 .variant-status { display:flex; align-items:center; gap:4px; font-size:9px; font-weight:650; color:var(--green); background:var(--soft); padding:2px 6px; border-radius:4px; }
+.variant-status.is-unsupported { color:var(--muted); background:transparent; border:1px solid var(--line); }
 .variant-chips { display:flex; flex-wrap:wrap; gap:4px; }
 .variant-chip { font-size:10px; font-weight:550; padding:2px 6px; border-radius:4px; background:var(--paper); border:1px solid var(--line); color:var(--text); }
 .variant-chip.antigravity { border-color:color-mix(in srgb,var(--accent) 35%,var(--line)); }

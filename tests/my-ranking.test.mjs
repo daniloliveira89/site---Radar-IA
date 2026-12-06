@@ -80,18 +80,23 @@ test('category rank #1 models correspond to top benchmark winners', () => {
   assert.equal(topSecurity.antigravity, true);
 });
 
-test('all ranked models follow strict ecosystem mapping (AI Pro Education Google models in Antigravity, only OpenAI in Codex)', () => {
+test('all ranked models follow strict ecosystem mapping (AI Pro Education & Claude 5.5 in Antigravity, only OpenAI in Codex)', () => {
   for (const item of RANKED_AIS) {
     if (item.accountId === 'gemini') {
-      const expectsAntigravity = /Gemini 4|Orchestrator/i.test(item.model);
+      const expectsAntigravity = /Gemini 4 (Neon|Carbon|Hydrogen)|Orchestrator/i.test(item.model);
       assert.equal(item.antigravity, expectsAntigravity, `${item.model} in AI Pro Education Antigravity flag mismatch`);
       assert.equal(item.codex, false);
     } else if (item.accountId === 'antigravity') {
       assert.equal(item.antigravity, true, `${item.model} (${item.accountId}) must be in Antigravity`);
       assert.equal(item.codex, false);
     } else if (item.accountId === 'google-ai-studio') {
-      assert.equal(item.antigravity, true, `${item.model} in Google AI Studio is available in Antigravity via AI Pro Education`);
+      const expectsAntigravity = /Gemini 4 (Neon|Carbon|Hydrogen)|Orchestrator/i.test(item.model);
+      assert.equal(item.antigravity, expectsAntigravity, `${item.model} in Google AI Studio Antigravity flag mismatch`);
       assert.equal(item.aiStudio, true, `${item.model} must be marked as aiStudio`);
+      assert.equal(item.codex, false);
+    } else if (item.accountId === 'claude') {
+      const expectsAntigravity = /Claude (Opus|Sonnet) 5\.5/i.test(item.model);
+      assert.equal(item.antigravity, expectsAntigravity, `${item.model} (Claude) Antigravity flag mismatch`);
       assert.equal(item.codex, false);
     } else if (item.company === 'OpenAI') {
       assert.equal(item.antigravity, false, `${item.model} (OpenAI) must NOT be in Antigravity`);
@@ -103,7 +108,7 @@ test('all ranked models follow strict ecosystem mapping (AI Pro Education Google
   }
 });
 
-test('Google models include separate Neon, Carbon, Hydrogen, Argon and Orchestrator entries without joined strings', () => {
+test('Google and Antigravity models include separate Neon, Carbon, Hydrogen, Orchestrator (Neon High) and Claude Opus 5.5 entries', () => {
   const joined = RANKED_AIS.filter(i => i.model.includes('&') && (i.model.includes('Hydrogen') || i.model.includes('Argon') || i.model.includes('Neon') || i.model.includes('Carbon')));
   assert.equal(joined.length, 0, 'No ranked model should bundle Gemini 4 models together');
 
@@ -115,13 +120,17 @@ test('Google models include separate Neon, Carbon, Hydrogen, Argon and Orchestra
   assert(carbon.length >= 3, 'Ranking must include Gemini 4 Carbon across categories');
   assert(carbon.every(m => m.antigravity === true && m.geminiWeb === true && m.aiStudio === true));
 
-  const orchestrator = RANKED_AIS.filter(i => i.model.includes('Orchestrator'));
-  assert(orchestrator.length >= 2, 'Ranking must include Orchestrator across categories');
+  const orchestrator = RANKED_AIS.filter(i => i.model === 'Orchestrator (Gemini 4 Neon High)');
+  assert(orchestrator.length >= 2, 'Ranking must include Orchestrator (Gemini 4 Neon High) across categories');
   assert(orchestrator.every(m => m.antigravity === true && m.geminiWeb === true));
+
+  const opus = RANKED_AIS.filter(i => i.model === 'Claude Opus 5.5');
+  assert(opus.length >= 4, 'Ranking must include Claude Opus 5.5 across categories');
+  assert(opus.every(m => m.antigravity === true && m.company === 'Claude'));
 
   const studioArgon = RANKED_AIS.filter(i => i.accountId === 'google-ai-studio' && i.model === 'Gemini 4 Argon');
   assert(studioArgon.length >= 1, 'Google AI Studio must have separate Gemini 4 Argon');
-  assert(studioArgon.every(m => m.accountName === 'Google AI Studio' && m.tier === 'AI Studio Pro & Pay-as-you-go' && m.tierBadge === 'pro' && m.aiStudio === true && m.antigravity === true));
+  assert(studioArgon.every(m => m.accountName === 'Google AI Studio' && m.tier === 'AI Studio Pro & Pay-as-you-go' && m.tierBadge === 'pro' && m.aiStudio === true));
 
   const studioHydrogen = RANKED_AIS.filter(i => i.accountId === 'google-ai-studio' && i.model === 'Gemini 4 Hydrogen');
   assert(studioHydrogen.length >= 1, 'Google AI Studio must have separate Gemini 4 Hydrogen');

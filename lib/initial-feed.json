@@ -1,6 +1,145 @@
 {
   "articles": [
     {
+      "id": "Google:https://ai.google.dev/docs/caching",
+      "company": "Google",
+      "title": "Durable implicit caching (SSD) for Gemini 4 models",
+      "originalTitle": "Durable implicit caching (SSD) for Gemini 4 models",
+      "excerpt": "Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours to increase cache hit rates, at no extra storage fee. Projects with an approved zero data retention (ZDR) exception remain on in-memory caching. See Implicit caching and Zero data retention for details.",
+      "url": "https://ai.google.dev/docs/caching",
+      "date": "2026-12-04T12:00:00.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Google sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Meta:https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents",
+      "company": "Meta",
+      "title": "Novidade: Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+      "originalTitle": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
+      "excerpt": "Messenger Kids is moving from a standalone app to an experience within Messenger, giving parents more control and insight. The post New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls appeared first on Meta Newsroom .",
+      "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents",
+      "date": "2026-12-03T17:00:21.000Z",
+      "category": "Aplicativos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Meta sobre aplicativos e ferramentas de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Ecossistema"
+    },
+    {
+      "id": "Meta:https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse",
+      "company": "Meta",
+      "title": "Conheça Muse Charm, the First Device Made Just for Your Muse",
+      "originalTitle": "Meet Muse Charm, the First Device Made Just for Your Muse",
+      "excerpt": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom .",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse",
+      "date": "2026-12-03T14:00:27.000Z",
+      "category": "Empresas",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Meta sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Ecossistema"
+    },
+    {
+      "id": "Black Forest Labs:https://blackforestlabs.ai/blog/flux-3-1",
+      "company": "Black Forest Labs",
+      "title": "Conheça FLUX 3.1 Image",
+      "originalTitle": "Introducing FLUX 3.1 Image",
+      "excerpt": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+      "url": "https://blackforestlabs.ai/blog/flux-3-1",
+      "date": "2026-12-03T00:00:00.000Z",
+      "category": "Imagem",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Black Forest Labs sobre criação e edição de imagens. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+      "company": "Google",
+      "title": "Conheça Gemini 4 Live & Gemini 4 Live Translate",
+      "originalTitle": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "excerpt": "Gemini 4 Live and Gemini 4 Live Translate offer faster, natural audio",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+      "date": "2026-12-02T17:00:00.000Z",
+      "category": "Áudio",
+      "important": true,
+      "topics": [
+        "velocidade"
+      ],
+      "summary": "Anúncio sobre voz, áudio e música. Entre os temas citados pela fonte: velocidade.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://ai.google.dev/docs/models/gemini-4-live",
+      "company": "Google",
+      "title": "Gemini 4 Live (gemini-4-live)",
+      "originalTitle": "Gemini 4 Live (gemini-4-live)",
+      "excerpt": "Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper background reasoning on one endpoint. Omit thinking_level (or set MINIMAL) for over 3x faster Time to First Audio than Gemini 3.8 Live. Set thinking_level to LOW, MEDIUM, or HIGH for multi-step reasoning and asynchronous tool use. New capabilities include the extended voice library (over 2,000 preset voices), custom voice replication for Tier 3 projects (designed voices are not supported), Proactive Video, mid-session instruction and tool updates via send_context_update, and upgraded telephony VAD. Token pricing matches Gemini 3.8 Live, with higher paid-tier rate limits. See Live API capabilities and Thinking in the Live API.",
+      "url": "https://ai.google.dev/docs/models/gemini-4-live",
+      "date": "2026-12-02T12:00:00.000Z",
+      "category": "Vídeo",
+      "important": true,
+      "topics": [
+        "raciocínio",
+        "janela de contexto",
+        "velocidade",
+        "custos e preços",
+        "agentes e ferramentas"
+      ],
+      "summary": "Anúncio sobre geração e edição de vídeo. Entre os temas citados pela fonte: raciocínio, janela de contexto, velocidade.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://ai.google.dev/docs/models/gemini-4-live-translate",
+      "company": "Google",
+      "title": "Gemini 4 Live Translate (gemini-4-live-translate)",
+      "originalTitle": "Gemini 4 Live Translate (gemini-4-live-translate)",
+      "excerpt": "Released Gemini 4 Live Translate (gemini-4-live-translate) on the Gemini Live API for real-time speech-to-speech translation across more than 70 languages (4,900+ language pairs). Initial wait time drops roughly in half compared to Gemini 3.5 Live Translate, starting in under two seconds. This release improves accuracy and everyday phrasing across complex language pairs, improves speaker echo handling, and adds optional support for the extended voice library (over 2,000 preset voices) via speechConfig while keeping instant voice replication (speaker voice matching) as the default. Voices created via the Voices API are not supported. Token pricing matches Gemini 3.5 Live Translate, with higher Tier 2 and Tier 3 rate limits. See the Live translation guide.",
+      "url": "https://ai.google.dev/docs/models/gemini-4-live-translate",
+      "date": "2026-12-02T12:00:00.000Z",
+      "category": "Áudio",
+      "important": true,
+      "topics": [
+        "custos e preços"
+      ],
+      "summary": "Anúncio sobre voz, áudio e música. Entre os temas citados pela fonte: custos e preços.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://ai.google.dev/docs/models/gemini-4-argon",
+      "company": "Google",
+      "title": "Gemini 4 Argon deprecation",
+      "originalTitle": "Gemini 4 Argon deprecation",
+      "excerpt": "gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select in Google AI Studio. All API requests to gemini-4-argon will automatically route to gemini-4-carbon at Gemini 4 Carbon rates. Both models share the same API schema and rate limits, so existing integrations keep working. Standard, Batch, Flex, and Priority rates also match ($4.00 per 1M input tokens and $20.00 per 1M output tokens on Standard). gemini-4-carbon can spend more thinking tokens on complex tasks, which can raise your output token spend and latency per request. Review your thinking_level, max_output_tokens, and client timeouts before December 15, 2026. See the Gemini 4 Carbon migration guide. For faster responses and lower per-turn token spend, see the Gemini 4 Neon migration guide (gemini-4-neon).",
+      "url": "https://ai.google.dev/docs/models/gemini-4-argon",
+      "date": "2026-12-01T12:00:00.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [
+        "raciocínio",
+        "velocidade"
+      ],
+      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: raciocínio, velocidade.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "company": "Google",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "originalTitle": "We're rolling out a new model training control for Search Services History.",
+      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "date": "2026-11-30T15:00:00.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Google sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
+    },
+    {
       "id": "OpenAI:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "company": "OpenAI",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -100,20 +239,6 @@
       "newsKind": "Ecossistema"
     },
     {
-      "id": "Meta:https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia",
-      "company": "Meta",
-      "title": "Forum, a Dedicated App for Facebook Groups, Is já disponível in Indonesia",
-      "originalTitle": "Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia",
-      "excerpt": "Forum is now available in Indonesia, bringing Facebook Groups into one dedicated app to make joining conversations, finding answers and exploring interests easier. The post Forum, a Dedicated App for Facebook Groups, Is Now Available in Indonesia appeared first on Meta Newsroom .",
-      "url": "https://about.fb.com/news/2026/11/forum-a-dedicated-app-for-facebook-groups-is-now-available-in-indonesia",
-      "date": "2026-11-19T06:05:13.000Z",
-      "category": "Aplicativos",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da Meta sobre aplicativos e ferramentas de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "Google:https://deepmind.google/blog/introducing-gemini-4-neon",
       "company": "Google",
       "title": "Conheça Gemini 4 Neon",
@@ -178,22 +303,6 @@
       "newsKind": "Novo modelo"
     },
     {
-      "id": "Meta:https://about.fb.com/news/2026/11/muse-is-now-available-in-australia",
-      "company": "Meta",
-      "title": "Muse Is já disponível in Australia: The World’s First Personal AI Agent Built para todos",
-      "originalTitle": "Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone",
-      "excerpt": "Muse is available in Australia from today, with local connector experiences across creativity, shopping, property, fitness and entertainment rolling out progressively. The post Muse Is Now Available in Australia: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
-      "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia",
-      "date": "2026-11-17T18:00:31.000Z",
-      "category": "Aplicativos",
-      "important": true,
-      "topics": [
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre aplicativos e ferramentas de IA. Entre os temas citados pela fonte: agentes e ferramentas.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "OpenAI:https://openai.com/index/introducing-gpt-6-2-astra-sol",
       "company": "OpenAI",
       "title": "Conheça GPT-6.2 Astra and Sol",
@@ -253,20 +362,6 @@
       "newsKind": "Ecossistema"
     },
     {
-      "id": "OpenAI:https://openai.com/index/introducing-openai-for-chile",
-      "company": "OpenAI",
-      "title": "Conheça OpenAI for Chile",
-      "originalTitle": "Introducing OpenAI for Chile",
-      "excerpt": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "date": "2026-11-17T00:00:00.000Z",
-      "category": "Empresas",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da OpenAI sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "OpenAI:https://openai.com/index/astra-law-6-2",
       "company": "OpenAI",
       "title": "Astra for Law leads in legal intelligence",
@@ -279,6 +374,20 @@
       "topics": [],
       "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
+    },
+    {
+      "id": "OpenAI:https://openai.com/index/introducing-openai-for-chile",
+      "company": "OpenAI",
+      "title": "Conheça OpenAI for Chile",
+      "originalTitle": "Introducing OpenAI for Chile",
+      "excerpt": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "date": "2026-11-17T00:00:00.000Z",
+      "category": "Empresas",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da OpenAI sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Ecossistema"
     },
     {
       "id": "OpenAI:https://openai.com/index/expanding-chatgpt-for-academic-researchers",
@@ -316,16 +425,13 @@
       "company": "Google",
       "title": "Conheça Gemini 4 Hydrogen",
       "originalTitle": "Introducing Gemini 4 Hydrogen",
-      "excerpt": "Google introduces Gemini 4 Hydrogen, a fast, cost-efficient model built for reliable agentic workflows and everyday tasks. Get the details.",
+      "excerpt": "",
       "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
-      "date": "2026-11-12T18:00:00.000Z",
+      "date": "2026-11-12T18:00:50.000Z",
       "category": "Modelos",
       "important": true,
-      "topics": [
-        "custos e preços",
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: custos e preços, agentes e ferramentas.",
+      "topics": [],
+      "summary": "Publicação da Google sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
     },
     {
@@ -630,7 +736,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "deepmind",
@@ -638,8 +744,8 @@
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 6,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "count": 7,
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "google",
@@ -647,8 +753,8 @@
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "count": 3,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "count": 4,
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "google-dev",
@@ -657,7 +763,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "google-aistudio",
@@ -665,8 +771,8 @@
       "name": "Google AI Studio & Gemini API Changelog",
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
-      "count": 7,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "count": 14,
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "anthropic",
@@ -675,7 +781,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "anthropic-models",
@@ -684,7 +790,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "deepseek",
@@ -693,7 +799,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "xai",
@@ -702,7 +808,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-11-30T01:58:21.423Z",
+      "checkedAt": "2026-12-06T12:24:54.232Z",
       "error": "HTTP 403"
     },
     {
@@ -712,7 +818,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "z-ai",
@@ -721,7 +827,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "bfl",
@@ -729,8 +835,8 @@
       "name": "Black Forest Labs · FLUX",
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
-      "count": 0,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "count": 1,
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "runway",
@@ -739,7 +845,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 3,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "luma",
@@ -748,7 +854,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "midjourney",
@@ -757,7 +863,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-11-30T01:58:21.423Z",
+      "checkedAt": "2026-12-06T12:24:54.232Z",
       "error": "HTTP 403"
     },
     {
@@ -767,7 +873,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "meta",
@@ -776,7 +882,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     },
     {
       "id": "mistral",
@@ -785,9 +891,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-11-30T01:58:21.423Z"
+      "checkedAt": "2026-12-06T12:24:54.232Z"
     }
   ],
-  "fetchedAt": "2026-11-30T01:58:21.423Z",
-  "nextCheckAt": "2026-11-30T07:58:21.423Z"
+  "fetchedAt": "2026-12-06T12:24:54.232Z",
+  "nextCheckAt": "2026-12-06T18:24:54.232Z"
 }

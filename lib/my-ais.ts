@@ -66,11 +66,11 @@ export const MY_ACCOUNTS: MyAccount[] = [
         badge: 'Alta Velocidade · GA'
       },
       {
-        name: 'Orchestrator',
-        descriptionPt: 'Aplicação de orquestração multiagente do plano AI Pro Education para coordenar tarefas complexas, pesquisa profunda e workflows autônomos combinando Neon, Carbon e Hydrogen.',
-        descriptionEn: 'Multi-agent orchestration application included in AI Pro Education to coordinate complex tasks, deep research, and autonomous workflows combining Neon, Carbon, and Hydrogen.',
+        name: 'Orchestrator (Gemini 4 Neon High)',
+        descriptionPt: 'Aplicação de orquestração multiagente movida por Gemini 4 Neon High no plano AI Pro Education para coordenar tarefas complexas, pesquisa profunda e workflows autônomos.',
+        descriptionEn: 'Multi-agent orchestration application powered by Gemini 4 Neon High in AI Pro Education to coordinate complex tasks, deep research, and autonomous workflows.',
         isLatest: true,
-        badge: 'Multiagente'
+        badge: 'Neon High · Multiagente'
       },
       {
         name: 'Gemini 4 Argon',
@@ -102,9 +102,9 @@ export const MY_ACCOUNTS: MyAccount[] = [
     ],
     antigravity: {
       supported: true,
-      models: ['Gemini 4 Neon', 'Gemini 4 Carbon', 'Gemini 4 Hydrogen', 'Gemini 4 Argon', 'Orchestrator', 'Gemini 3.8 Flash'],
-      notesPt: 'O plano AI Pro Education libera acesso completo ao Antigravity CLI e IDE com todas as aplicações e modelos Gemini 4 (Neon, Carbon, Hydrogen, Argon e Orchestrator).',
-      notesEn: 'The AI Pro Education plan grants full access to Antigravity CLI and IDE with all Gemini 4 applications and models (Neon, Carbon, Hydrogen, Argon, and Orchestrator).'
+      models: ['Gemini 4 Neon', 'Gemini 4 Carbon', 'Gemini 4 Hydrogen', 'Orchestrator (Gemini 4 Neon High)', 'Claude Opus 5.5', 'Claude Sonnet 5.5'],
+      notesPt: 'O plano AI Pro Education libera acesso completo ao Antigravity CLI e IDE com todos os 6 modelos da sua conta: Gemini 4 Neon, Carbon, Hydrogen, Orchestrator (Neon High), Claude Opus 5.5 e Claude Sonnet 5.5.',
+      notesEn: 'The AI Pro Education plan grants full access to Antigravity CLI and IDE with all 6 models on your account: Gemini 4 Neon, Carbon, Hydrogen, Orchestrator (Neon High), Claude Opus 5.5, and Claude Sonnet 5.5.'
     },
     codex: {
       supported: false,
@@ -200,57 +200,57 @@ export const MY_ACCOUNTS: MyAccount[] = [
     tierEn: 'AI Pro Education · CLI & IDE',
     tierBadge: 'edu',
     url: 'https://deepmind.google/technologies/gemini/',
-    summaryPt: 'Ambiente de desenvolvimento e orquestração agêntica avançada do Google DeepMind (CLI e IDE), habilitado pelo plano AI Pro Education com acesso completo a todas as aplicações: Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator e Gemini 3.8 Flash.',
-    summaryEn: 'Advanced agentic development and orchestration environment by Google DeepMind (CLI and IDE), powered by the AI Pro Education plan with full access to all applications: Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator, and Gemini 3.8 Flash.',
+    summaryPt: 'Ambiente agêntico oficial (CLI e IDE) habilitado pelo plano AI Pro Education com os 6 modelos ativos na sua conta: Gemini 4 Neon, Carbon, Hydrogen, Orchestrator (Gemini 4 Neon High), Claude Opus 5.5 e Claude Sonnet 5.5.',
+    summaryEn: 'Official agentic development environment (CLI and IDE) powered by the AI Pro Education plan with all 6 active models on your account: Gemini 4 Neon, Carbon, Hydrogen, Orchestrator (Gemini 4 Neon High), Claude Opus 5.5, and Claude Sonnet 5.5.',
     models: [
       {
         name: 'Gemini 4 Neon',
-        descriptionPt: 'Modelo principal de fronteira (62 AA Index) no Antigravity para engenharia de software complexa, análise profunda e workflows científicos com thinking até xhigh.',
-        descriptionEn: 'Flagship frontier model (62 AA Index) in Antigravity for complex software engineering, deep analysis, and scientific workflows with thinking up to xhigh.',
+        descriptionPt: 'Modelo principal de fronteira (62 AA Index) no Antigravity para engenharia de software complexa, análise profunda e workflows científicos com thinking configurável (Medium a xhigh).',
+        descriptionEn: 'Flagship frontier model (62 AA Index) in Antigravity for complex software engineering, deep analysis, and scientific workflows with configurable thinking (Medium to xhigh).',
         isLatest: true,
         badge: 'Ativo · 62 Index'
       },
       {
         name: 'Gemini 4 Carbon',
-        descriptionPt: 'Especialista (60 AA Index) em tarefas agênticas prolongadas, arquitetura segura de sistemas e auditoria de cibersegurança no Antigravity.',
-        descriptionEn: 'Specialist (60 AA Index) for sustained agentic tasks, secure system architecture, and cybersecurity auditing in Antigravity.',
+        descriptionPt: 'Especialista (60 AA Index · 1310 Elo Web Design) em tarefas agênticas prolongadas, arquitetura segura de sistemas e auditoria de cibersegurança no Antigravity.',
+        descriptionEn: 'Specialist (60 AA Index · 1310 Web Design Elo) for sustained agentic tasks, secure system architecture, and cybersecurity auditing in Antigravity.',
         isLatest: true,
         badge: 'Ativo · Coding & Cyber'
       },
       {
         name: 'Gemini 4 Hydrogen',
-        descriptionPt: 'Workhorse ultrarrápido (54 AA Index) no Antigravity para execução ágil de ferramentas, edições rápidas e prototipagem com 1M de contexto.',
-        descriptionEn: 'Ultra-fast workhorse (54 AA Index) in Antigravity for agile tool execution, rapid edits, and prototyping with 1M context.',
+        descriptionPt: 'Workhorse ultrarrápido (54 AA Index · 1330 Elo Web Design) no Antigravity para execução ágil de ferramentas, edições rápidas e prototipagem com 1M de contexto.',
+        descriptionEn: 'Ultra-fast workhorse (54 AA Index · 1330 Web Design Elo) in Antigravity for agile tool execution, rapid edits, and prototyping with 1M context.',
         isLatest: true,
         badge: 'Ativo · Alta Velocidade'
       },
       {
-        name: 'Orchestrator',
-        descriptionPt: 'Camada de orquestração multiagente no Antigravity que decompõe projetos grandes e coordena subagentes paralelos com Neon, Carbon e Hydrogen.',
-        descriptionEn: 'Multi-agent orchestration layer in Antigravity that decomposes large projects and coordinates parallel subagents across Neon, Carbon, and Hydrogen.',
+        name: 'Orchestrator (Gemini 4 Neon High)',
+        descriptionPt: 'Modo de orquestração multiagente no Antigravity movido por Gemini 4 Neon High, decompondo projetos grandes e coordenando subagentes paralelos.',
+        descriptionEn: 'Multi-agent orchestration mode in Antigravity powered by Gemini 4 Neon High, decomposing large projects and coordinating parallel subagents.',
         isLatest: true,
-        badge: 'Ativo · Multiagente'
+        badge: 'Ativo · Neon High'
       },
       {
-        name: 'Gemini 4 Argon',
-        descriptionPt: 'Raciocínio pesado (51 AA Index) para matemática avançada, modelagem científica e depuração de sistemas complexos.',
-        descriptionEn: 'Heavy-duty reasoning (51 AA Index) for advanced mathematics, scientific modeling, and complex system debugging.',
+        name: 'Claude Opus 5.5',
+        descriptionPt: 'Modelo de fronteira da Anthropic disponível no Antigravity (59 AA Index · 1324 Elo Web Design) para arquitetura complexa, revisão crítica, segurança e redação refinada.',
+        descriptionEn: 'Anthropic frontier model available in Antigravity (59 AA Index · 1324 Web Design Elo) for complex architecture, critical review, security, and nuanced writing.',
         isLatest: true,
-        badge: 'Ativo · Raciocínio'
+        badge: 'Novo · 59 Index'
       },
       {
-        name: 'Gemini 3.8 Flash',
-        descriptionPt: 'Modelo leve de baixíssima latência para chamadas rápidas de ferramentas, structured JSON e automações instantâneas.',
-        descriptionEn: 'Ultra-low-latency lightweight model for rapid tool calling, structured JSON outputs, and instant automations.',
+        name: 'Claude Sonnet 5.5',
+        descriptionPt: 'Modelo ágil da Anthropic disponível no Antigravity (55 AA Index · 1305 Elo Web Design) para engenharia de software limpa, refatoração e seguimento preciso de instruções.',
+        descriptionEn: 'Agile Anthropic model available in Antigravity (55 AA Index · 1305 Web Design Elo) for clean software engineering, refactoring, and strict instruction following.',
         isLatest: true,
-        badge: 'Baixa Latência'
+        badge: 'Novo · 55 Index'
       }
     ],
     antigravity: {
       supported: true,
-      models: ['Gemini 4 Neon', 'Gemini 4 Carbon', 'Gemini 4 Hydrogen', 'Gemini 4 Argon', 'Orchestrator', 'Gemini 3.8 Flash'],
-      notesPt: 'Ambiente oficial do Antigravity CLI e IDE liberado no plano AI Pro Education com todas as aplicações (Neon, Carbon, Hydrogen, Argon, Orchestrator e 3.8 Flash).',
-      notesEn: 'Official Antigravity CLI and IDE environment unlocked via AI Pro Education with all applications (Neon, Carbon, Hydrogen, Argon, Orchestrator, and 3.8 Flash).'
+      models: ['Gemini 4 Neon', 'Gemini 4 Carbon', 'Gemini 4 Hydrogen', 'Orchestrator (Gemini 4 Neon High)', 'Claude Opus 5.5', 'Claude Sonnet 5.5'],
+      notesPt: 'Ambiente oficial do Antigravity CLI e IDE liberado no plano AI Pro Education com todos os 6 modelos da sua conta (Gemini 4 Neon, Carbon, Hydrogen, Orchestrator Neon High, Claude Opus 5.5 e Claude Sonnet 5.5).',
+      notesEn: 'Official Antigravity CLI and IDE environment unlocked via AI Pro Education with all 6 models on your account (Gemini 4 Neon, Carbon, Hydrogen, Orchestrator Neon High, Claude Opus 5.5, and Claude Sonnet 5.5).'
     },
     codex: {
       supported: false,
@@ -472,19 +472,26 @@ export const MY_ACCOUNTS: MyAccount[] = [
     id: 'claude',
     name: 'Claude',
     company: 'Claude',
-    tier: 'Claude Free',
-    tierEn: 'Claude Free',
+    tier: 'Claude Free + Antigravity',
+    tierEn: 'Claude Free + Antigravity',
     tierBadge: 'free',
     url: 'https://claude.ai/',
-    summaryPt: 'Plano gratuito do Claude com cota diária recorrente nos modelos líderes de raciocínio e escrita.',
-    summaryEn: 'Claude free plan with recurring daily quota on leading reasoning and writing models.',
+    summaryPt: 'Plano gratuito na web (claude.ai) somado ao acesso completo a Claude Opus 5.5 e Claude Sonnet 5.5 diretamente no Antigravity CLI e IDE.',
+    summaryEn: 'Free web plan (claude.ai) paired with full access to Claude Opus 5.5 and Claude Sonnet 5.5 directly inside Antigravity CLI and IDE.',
     models: [
       {
-        name: 'Claude Sonnet 5.5',
-        descriptionPt: 'Topo de linha em engenharia de software, raciocínio complexo e redação natural.',
-        descriptionEn: 'Top-of-the-line in software engineering, complex reasoning and natural writing.',
+        name: 'Claude Opus 5.5 (via Antigravity)',
+        descriptionPt: 'Modelo frontier da Anthropic (59 AA Index · 1324 Elo Web Design) liberado no Antigravity para arquitetura complexa, escrita literária, ciência e auditoria de segurança.',
+        descriptionEn: 'Anthropic frontier model (59 AA Index · 1324 Web Design Elo) unlocked in Antigravity for complex architecture, refined writing, science, and security auditing.',
         isLatest: true,
-        badge: 'Destaque'
+        badge: 'Novo · 59 Index'
+      },
+      {
+        name: 'Claude Sonnet 5.5',
+        descriptionPt: 'Topo de linha ágil em engenharia de software (55 AA Index), raciocínio complexo e redação natural — disponível na web e no Antigravity.',
+        descriptionEn: 'Top agile model in software engineering (55 AA Index), complex reasoning, and natural writing — available on web and in Antigravity.',
+        isLatest: true,
+        badge: 'Web & Antigravity'
       },
       {
         name: 'Claude Haiku 5.5',
@@ -504,16 +511,16 @@ export const MY_ACCOUNTS: MyAccount[] = [
       }
     ],
     antigravity: {
-      supported: false,
-      models: [],
-      notesPt: 'Ambiente web e API independente da Claude.',
-      notesEn: 'Standalone Claude web and API environment.'
+      supported: true,
+      models: ['Claude Opus 5.5', 'Claude Sonnet 5.5'],
+      notesPt: 'Claude Opus 5.5 e Claude Sonnet 5.5 disponíveis nativamente no seletor de modelos do Antigravity CLI e IDE.',
+      notesEn: 'Claude Opus 5.5 and Claude Sonnet 5.5 available natively in the Antigravity CLI and IDE model selector.'
     },
     codex: {
       supported: false,
       models: [],
-      notesPt: 'Ambiente web e API independente da Claude.',
-      notesEn: 'Standalone Claude web and API environment.'
+      notesPt: 'Ambiente web e API independente da Claude (sem integração Codex).',
+      notesEn: 'Standalone Claude web and API environment (not integrated with Codex).'
     }
   },
   {

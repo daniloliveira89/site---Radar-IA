@@ -189,43 +189,65 @@ export default function MyAIs({feed}:{feed?:Feed}){
                   </div>
 
                   <div className="variants-grid">
-                    <div className="variant-box antigravity-box">
+                    <div className={`variant-box antigravity-box${acc.antigravity.supported?'':' is-unsupported'}`}>
                       <div className="variant-box-top">
                         <span className="variant-name">
                           <Brand name="Google" small/>
                           <strong>Antigravity</strong>
                         </span>
-                        <span className="variant-status">
-                          <Check size={11}/>
-                          {t('Ready','Compatível')}
+                        <span className={`variant-status${acc.antigravity.supported?'':' is-unsupported'}`}>
+                          {acc.antigravity.supported ? (
+                            <>
+                              <Check size={11}/>
+                              {t('Ready','Compatível')}
+                            </>
+                          ) : (
+                            <>
+                              <X size={11}/>
+                              {t('Not supported','Não compatível')}
+                            </>
+                          )}
                         </span>
                       </div>
-                      <div className="variant-chips">
-                        {acc.antigravity.models.map(m=>(
-                          <span key={m} className="variant-chip antigravity">{m}</span>
-                        ))}
-                      </div>
+                      {acc.antigravity.models.length>0&&(
+                        <div className="variant-chips">
+                          {acc.antigravity.models.map(m=>(
+                            <span key={m} className="variant-chip antigravity">{m}</span>
+                          ))}
+                        </div>
+                      )}
                       <p className="variant-note">
                         {language==='en'?acc.antigravity.notesEn:acc.antigravity.notesPt}
                       </p>
                     </div>
 
-                    <div className="variant-box codex-box">
+                    <div className={`variant-box codex-box${acc.codex.supported?'':' is-unsupported'}`}>
                       <div className="variant-box-top">
                         <span className="variant-name">
                           <Brand name="OpenAI" small/>
                           <strong>Codex</strong>
                         </span>
-                        <span className="variant-status">
-                          <Check size={11}/>
-                          {t('Ready','Compatível')}
+                        <span className={`variant-status${acc.codex.supported?'':' is-unsupported'}`}>
+                          {acc.codex.supported ? (
+                            <>
+                              <Check size={11}/>
+                              {t('Ready','Compatível')}
+                            </>
+                          ) : (
+                            <>
+                              <X size={11}/>
+                              {t('Not supported','Não compatível')}
+                            </>
+                          )}
                         </span>
                       </div>
-                      <div className="variant-chips">
-                        {acc.codex.models.map(m=>(
-                          <span key={m} className="variant-chip codex">{m}</span>
-                        ))}
-                      </div>
+                      {acc.codex.models.length>0&&(
+                        <div className="variant-chips">
+                          {acc.codex.models.map(m=>(
+                            <span key={m} className="variant-chip codex">{m}</span>
+                          ))}
+                        </div>
+                      )}
                       <p className="variant-note">
                         {language==='en'?acc.codex.notesEn:acc.codex.notesPt}
                       </p>
@@ -268,8 +290,8 @@ export default function MyAIs({feed}:{feed?:Feed}){
           </div>
           <p>
             {t(
-              'Included tiers: AI Pro Education (Google Workspace for Education — Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator & Antigravity), Google AI Studio Pro, Google Flow, ChatGPT (GPT Go & GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) and Muse Free (Meta AI).',
-              'Contas catalogadas: AI Pro Education (Google Workspace for Education — Gemini 4 Neon, Carbon, Hydrogen, Argon, Orchestrator e Antigravity), Google AI Studio Pro, Google Flow, ChatGPT (GPT Go e GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) e Muse Free (Meta AI).'
+              'Included tiers: AI Pro Education (Gemini 4 Neon, Carbon, Hydrogen, Orchestrator Neon High, Claude Opus 5.5 & Claude Sonnet 5.5 in Antigravity), Google AI Studio Pro, Google Flow, ChatGPT (GPT Go & GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) and Muse Free (Meta AI).',
+              'Contas catalogadas: AI Pro Education (Gemini 4 Neon, Carbon, Hydrogen, Orchestrator Neon High, Claude Opus 5.5 e Claude Sonnet 5.5 no Antigravity), Google AI Studio Pro, Google Flow, ChatGPT (GPT Go e GPT Free), Claude Free, Grok Free, Kimi Free, GLM Free (Z.ai), Deep Search Free (DeepSeek) e Muse Free (Meta AI).'
             )}
           </p>
         </div>
