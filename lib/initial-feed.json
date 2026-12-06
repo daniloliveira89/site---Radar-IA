@@ -736,7 +736,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "deepmind",
@@ -745,7 +745,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 7,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "google",
@@ -754,7 +754,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "google-dev",
@@ -763,7 +763,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "google-aistudio",
@@ -772,7 +772,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 14,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "anthropic",
@@ -781,7 +781,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "anthropic-models",
@@ -790,7 +790,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "deepseek",
@@ -799,7 +799,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "xai",
@@ -808,7 +808,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-06T12:24:54.232Z",
+      "checkedAt": "2026-12-06T18:45:16.285Z",
       "error": "HTTP 403"
     },
     {
@@ -818,7 +818,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "z-ai",
@@ -827,7 +827,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "bfl",
@@ -836,7 +836,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "runway",
@@ -845,7 +845,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 3,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "luma",
@@ -854,7 +854,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "midjourney",
@@ -863,7 +863,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-06T12:24:54.232Z",
+      "checkedAt": "2026-12-06T18:45:16.285Z",
       "error": "HTTP 403"
     },
     {
@@ -873,7 +873,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "meta",
@@ -882,7 +882,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     },
     {
       "id": "mistral",
@@ -891,9 +891,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-06T12:24:54.232Z"
+      "checkedAt": "2026-12-06T18:45:16.285Z"
     }
   ],
-  "fetchedAt": "2026-12-06T12:24:54.232Z",
-  "nextCheckAt": "2026-12-06T18:24:54.232Z"
+  "fetchedAt": "2026-12-06T18:45:16.285Z",
+  "nextCheckAt": "2026-12-07T00:45:16.285Z"
 }
