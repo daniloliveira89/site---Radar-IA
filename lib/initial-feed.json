@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "Meta:https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "company": "Meta",
+      "title": "Conheça Muse: Your Personal AI Agent, Now in the EU",
+      "originalTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "excerpt": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by Muse Spark – the first model from Meta Superintelligence Labs, built for real-world agentic work — Muse can turn your requests into plans, work through tasks across connected apps and websites, and keep working towards your goal. And with Muse, you’re in control. You choose what it can access, approve important actions before Muse carries them out , and can ask it to remember and or forget something. We built Muse to be private, safe, and secure by design. Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you. Your information and logins are kept there, not in Meta’s other services, and no one else’s Muse can access them. Let Muse Take Care of Your Tasks Muse works straight away, with no technical experience needed. Unlike other agents, Muse was built to work for billions of people worldwide, so there’s no learning curve. With your oversight, it can take things off your plate and handle tasks like sending an email or booking travel – or take on bigger goals: share one, and it will build a personalised plan, coordinate your time and resources, then advance the work itself – opening a browser, filling out ",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "date": "2026-12-07T14:00:55.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [
+        "raciocínio",
+        "agentes e ferramentas"
+      ],
+      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: raciocínio, agentes e ferramentas.",
+      "newsKind": "Ecossistema"
+    },
+    {
       "id": "Google:https://ai.google.dev/docs/caching",
       "company": "Google",
       "title": "Durable implicit caching (SSD) for Gemini 4 models",
@@ -155,40 +172,6 @@
       ],
       "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: raciocínio, programação.",
       "newsKind": "Novo modelo"
-    },
-    {
-      "id": "Meta:https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
-      "company": "Meta",
-      "title": "Conheça Muse in the UK: A Personal AI Agent You Control",
-      "originalTitle": "Introducing Muse in the UK: A Personal AI Agent You Control",
-      "excerpt": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom .",
-      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
-      "date": "2026-11-24T06:00:40.000Z",
-      "category": "Aplicativos",
-      "important": true,
-      "topics": [
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre aplicativos e ferramentas de IA. Entre os temas citados pela fonte: agentes e ferramentas.",
-      "newsKind": "Ecossistema"
-    },
-    {
-      "id": "Meta:https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control",
-      "company": "Meta",
-      "title": "Muse já disponível in the UK: Muse Does the Work, You Stay in Control",
-      "originalTitle": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
-      "excerpt": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing tasks to an AI agent is new for most of us, and we know it’s an act of trust. That’s why we’ve designed Muse so you stay in control at every step. Here’s how. Muse Asks You to Approve Anything Important Once you’ve decided what Muse is connected to and what you want it to do, with your oversight, it can handle tasks like searching, comparing and planning for you. But before it does anything like sending an email or buying something, it shows you exactly what it’s about to do and waits for your go-ahead. A separate security agent checks Muse’s actions and the information it sends out against the permissions you’ve granted. You can also choose how often it checks in with you in Settings. You Decide What It Can Access – and for How Long Muse only works with the apps and services you choose to connect it to, and you control the access it gets. For example, you can let it read your email without allowing it to send anything. When you connect an app, Muse uses information from it to help with the tasks you give it: connecting your email lets Muse proactively review your email to let you know of anything important, not download your whole inbox – unless that’s what you ask it to do. And if your Muse asks for extra permissions, o",
-      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control",
-      "date": "2026-11-24T06:00:04.000Z",
-      "category": "Modelos",
-      "important": true,
-      "topics": [
-        "raciocínio",
-        "programação",
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: raciocínio, programação, agentes e ferramentas.",
-      "newsKind": "Ecossistema"
     },
     {
       "id": "Z AI:https://z.ai/blog/glm-5.4",
@@ -736,7 +719,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "deepmind",
@@ -745,7 +728,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 7,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "google",
@@ -754,7 +737,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "google-dev",
@@ -763,7 +746,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "google-aistudio",
@@ -772,7 +755,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 14,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "anthropic",
@@ -781,7 +764,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "anthropic-models",
@@ -790,7 +773,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "deepseek",
@@ -799,7 +782,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "xai",
@@ -808,7 +791,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-07T01:54:59.134Z",
+      "checkedAt": "2026-12-07T23:52:00.196Z",
       "error": "HTTP 403"
     },
     {
@@ -818,16 +801,17 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "z-ai",
       "company": "Z AI",
       "name": "Z.ai · GLM",
       "url": "https://www.zhipuai.cn/en/research",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-07T23:52:00.196Z",
+      "error": "fetch failed"
     },
     {
       "id": "bfl",
@@ -836,7 +820,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "runway",
@@ -845,7 +829,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 3,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "luma",
@@ -854,7 +838,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "midjourney",
@@ -863,7 +847,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-07T01:54:59.134Z",
+      "checkedAt": "2026-12-07T23:52:00.196Z",
       "error": "HTTP 403"
     },
     {
@@ -873,7 +857,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "meta",
@@ -881,8 +865,8 @@
       "name": "Meta Newsroom",
       "url": "https://about.fb.com/feed/",
       "status": "ok",
-      "count": 4,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "count": 3,
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     },
     {
       "id": "mistral",
@@ -891,9 +875,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-07T01:54:59.134Z"
+      "checkedAt": "2026-12-07T23:52:00.196Z"
     }
   ],
-  "fetchedAt": "2026-12-07T01:54:59.134Z",
-  "nextCheckAt": "2026-12-07T07:54:59.134Z"
+  "fetchedAt": "2026-12-07T23:52:00.196Z",
+  "nextCheckAt": "2026-12-08T05:52:00.196Z"
 }
