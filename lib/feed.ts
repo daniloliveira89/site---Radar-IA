@@ -8,6 +8,8 @@ export const SOURCES: Source[] = [
   { id: 'openai', company: 'OpenAI', name: 'OpenAI News', url: 'https://openai.com/news/rss.xml', kind: 'rss' },
   { id: 'deepmind', company: 'Google', name: 'Google DeepMind', url: 'https://deepmind.google/blog/rss.xml', kind: 'rss' },
   { id: 'google', company: 'Google', name: 'Google AI', url: 'https://blog.google/technology/ai/rss/', kind: 'rss' },
+  { id: 'google-gemini-models', company: 'Google', name: 'Google Gemini Models Blog', url: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/', kind: 'rss' },
+  { id: 'google-innovation', company: 'Google', name: 'Google Innovation & AI', url: 'https://blog.google/innovation-and-ai/rss/', kind: 'rss' },
   { id: 'google-dev', company: 'Google', name: 'Google Developers · AI Studio e Antigravity', url: 'https://developers.googleblog.com/feeds/posts/default', kind: 'rss' },
   { id: 'google-aistudio', company: 'Google', name: 'Google AI Studio & Gemini API Changelog', url: 'https://ai.google.dev/gemini-api/docs/changelog', kind: 'ai-studio-changelog' },
   { id: 'anthropic', company: 'Anthropic', name: 'Anthropic · Claude', url: 'https://www.anthropic.com/news', kind: 'html', path: '/news/' },
@@ -33,7 +35,7 @@ export function newsKind(title:string,excerpt:string,company:string):NewsKind|un
   if(/\b(?:how to|how .* uses|how .* is using|tutorial|guide|tips|vs\.?|compared|comparison|benchmark|case study|safety|safely|policy|funding|investing|fund|partnership|partner network|economic|report|hiring|research paper|scaling storage|cyber mission|verification program)\b/i.test(title))return;
   if(/\b(?:free trial|trial credits|try .{0,60} for free|free (?:access|credits|trial)|(?:days|months|weeks) (?:of .{0,20})?free|teste gr[aá]tis|cr[eé]ditos gr[aá]tis)\b/i.test(text))return 'Teste grátis';
   const named=/\b(?:gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?\d|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|flux[ .-]?\d|gen-\d|veo[ -]?\d|sora[ -]?\d|ray[ -]?\d|lyria[ -]?\d|seedance[ -]?\d|kling[ -]?\d|qwen[- ]?[\d]|mistral (?:large|medium|small)|nano banana|wan[ -]?\d|astra|sol[ -]?\d)\b/i.test(title);
-  const launch=/\b(?:introducing|meet|launch(?:es|ed|ing)?|releas(?:e|es|ed|ing)|unveil(?:s|ed|ing)?|announc(?:e|es|ed|ing)|now available|available now|new model|preview|is here|debuts|new .{0,30}model)\b/i.test(title);
+  const launch=/\b(?:introducing|meet|launch(?:es|ed|ing)?|releas(?:e|es|ed|ing)|unveil(?:s|ed|ing)?|announc(?:e|es|ed|ing)|now available|available now|available in|now in|comes to|brings|our best .{0,25}model|new model|preview|is here|debuts|new .{0,30}model)\b/i.test(title);
   const releaseHeadline=(company==='Z AI'&&/^GLM[- ](?:\d+(?:\.\d+)*(?:[A-Z]|-[\w]+)*|image|ocr|asr|tts)\s*[:：–—-]/i.test(title))||(company==='Midjourney'&&/^Midjourney (?:V|Niji )\d+(?:\.\d+)*$/i.test(title));
   if(releaseHeadline||named&&(launch||(/^[A-Z0-9]/.test(title)&&title.length<115&&!/\b(?:using|with|wins|achieves|scores|evaluation|performance|costs|benchmark|tips)\b/i.test(title))))return 'Novo modelo';
   const product=/\b(?:flow|antigravity|studio|gemini notebook|notebooklm|codex|chatgpt work|cowork|claude code|claude design|grok bot|grok build|kimi (?:work|code|claw)|stitch|opal|jules|pomelli|playground|genie|muse|vibe|agent platform|creative studio|api platform|ecosystem|workflows|plugins|connectors|skills|agents?|app|canvas|layers|pages)\b/i.test(text);

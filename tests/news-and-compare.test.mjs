@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {selectComparisonRows} from '../lib/benchmark-selection.ts';
 import {newsBrief,conciseSourceText,newsCardSummary} from '../lib/news-brief.ts';
-import {parseRss,SOURCES} from '../lib/feed.ts';
+import {parseRss,SOURCES,newsKind} from '../lib/feed.ts';
 const data=JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json',import.meta.url)));
 test('language company view has 15 distinct providers with original scores',()=>{const b=data.boards[0],rows=selectComparisonRows(b.rows,'companies','text');assert.equal(rows.length,15);assert.equal(new Set(rows.map(r=>r.company)).size,15);for(const r of rows)assert(b.rows.includes(r));assert(rows.every((r,i)=>!i||rows[i-1].score>=r.score));});
 test('top view limits are 15 for text, 20 for image and 12 for video',()=>{for(const [id,limit] of [['text',15],['image',20],['video',12]]){const {rows}=data.boards.find(b=>b.id===id);assert.equal(selectComparisonRows(rows,'top',id).length,Math.min(limit,rows.length));}assert.equal(selectComparisonRows(data.boards[0].rows.slice(0,3),'top','text').length,3);});
@@ -43,5 +43,21 @@ test('Compare Video Generators includes key tracked models sorted by descending 
 
  for (let i = 1; i < videoBoard.rows.length; i++) {
   assert(videoBoard.rows[i - 1].score >= videoBoard.rows[i].score, 'Video scores must be sorted in descending order');
+ }
+});
+
+test('Google sources include Gemini Models and Innovation RSS and accept Nano Banana 3 launch headlines', () => {
+ const sourceIds = SOURCES.map(s => s.id);
+ assert(sourceIds.includes('google-gemini-models'), 'SOURCES must include google-gemini-models');
+ assert(sourceIds.includes('google-innovation'), 'SOURCES must include google-innovation');
+
+ const headlines = [
+  'Nano Banana 3 brings precise creative control to your images',
+  'Create and edit images in Search with Nano Banana 3, our best image model yet.',
+  'Bringing Nano Banana 3 to Google Flow',
+  'Gemini Nano Banana 3 (gemini-nano-banana-3) generally available (GA)'
+ ];
+ for (const title of headlines) {
+  assert.equal(newsKind(title, '', 'Google'), 'Novo modelo', `Expected Novo modelo for: ${title}`);
  }
 });
