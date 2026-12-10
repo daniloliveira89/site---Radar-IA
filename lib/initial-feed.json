@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "id": "Google:https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
+      "company": "Google",
+      "title": "Anunciado: ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "originalTitle": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "excerpt": "Announcing ADK for Kotlin 2.0: build production-ready JVM and hybrid AI agents with graph-based workflows, a Kotlin DSL, ClassifierNode, Live API, and Spring Boot.",
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
+      "date": "2026-12-09T12:00:00.000Z",
+      "category": "Empresas",
+      "important": true,
+      "topics": [
+        "agentes e ferramentas"
+      ],
+      "summary": "Anúncio sobre novidades da empresa. Entre os temas citados pela fonte: agentes e ferramentas.",
+      "newsKind": "Ecossistema"
+    },
+    {
+      "id": "Black Forest Labs:https://blackforestlabs.ai/blog/flux-3-1-video",
+      "company": "Black Forest Labs",
+      "title": "Conheça FLUX 3.1 Video",
+      "originalTitle": "Introducing FLUX 3.1 Video",
+      "excerpt": "The #1-ranked and fastest model for high-quality reference-to-video.",
+      "url": "https://blackforestlabs.ai/blog/flux-3-1-video",
+      "date": "2026-12-09T00:00:00.000Z",
+      "category": "Vídeo",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Black Forest Labs sobre geração e edição de vídeo. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
+    },
+    {
       "id": "Google:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
       "company": "Google",
       "title": "Nano Banana 3 brings precise creative control to your images",
@@ -113,34 +143,6 @@
       "topics": [],
       "summary": "Publicação da Google sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
-    },
-    {
-      "id": "Meta:https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe",
-      "company": "Meta",
-      "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-      "originalTitle": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
-      "excerpt": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets Act (DMA). Last year we rolled out one-to-one messaging. Today we’re taking the next step and starting to roll out third-party group chats. WhatsApp users in Europe who have turned on third-party chats can now start a group, or join one, with people using a supported third-party app. Group chats work just like one-to-one third-party chats. You can share text, photos, videos, files and voice messages. Balsio (formerly BirdyChat) is the first partner to go live with third-party group chats and we look forward to seeing other existing partners enable this feature soon. We are also working closely with more partners to roll out interoperability for one-to-one and group chats to other third-party services. Our work to bring group messaging to third-party chats follows the same three principles we set out last year. Protecting user security and privacy: In line with DMA requirements, third-party messaging apps must use the same level of E2EE as WhatsApp. Clear and simple experience: We’re providing users with a simple onboarding experience, while ensuring they understand the main differences between group chats on WhatsApp and third-party group chats. Available to European users: In line with DMA requirements, third-party chats are available to people in the European Region. Connecting with people on thir",
-      "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe",
-      "date": "2026-12-04T10:00:25.000Z",
-      "category": "Áudio",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da Meta sobre voz, áudio e música. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
-    },
-    {
-      "id": "Meta:https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents",
-      "company": "Meta",
-      "title": "Novidade: Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
-      "originalTitle": "New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls",
-      "excerpt": "Messenger Kids is moving from a standalone app to an experience within Messenger, giving parents more control and insight. The post New Updates to Messenger Kids: A Simpler Experience for Parents, With More Controls appeared first on Meta Newsroom .",
-      "url": "https://about.fb.com/news/2026/12/new-updates-to-messenger-kids-more-control-for-parents",
-      "date": "2026-12-03T17:00:21.000Z",
-      "category": "Aplicativos",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da Meta sobre aplicativos e ferramentas de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
     },
     {
       "id": "Black Forest Labs:https://blackforestlabs.ai/blog/flux-3-1",
@@ -444,20 +446,6 @@
       "newsKind": "Ecossistema"
     },
     {
-      "id": "OpenAI:https://openai.com/index/introducing-openai-for-chile",
-      "company": "OpenAI",
-      "title": "Conheça OpenAI for Chile",
-      "originalTitle": "Introducing OpenAI for Chile",
-      "excerpt": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "date": "2026-11-17T00:00:00.000Z",
-      "category": "Empresas",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da OpenAI sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "OpenAI:https://openai.com/index/astra-law-6-2",
       "company": "OpenAI",
       "title": "Astra for Law leads in legal intelligence",
@@ -470,6 +458,20 @@
       "topics": [],
       "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
+    },
+    {
+      "id": "OpenAI:https://openai.com/index/introducing-openai-for-chile",
+      "company": "OpenAI",
+      "title": "Conheça OpenAI for Chile",
+      "originalTitle": "Introducing OpenAI for Chile",
+      "excerpt": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "date": "2026-11-17T00:00:00.000Z",
+      "category": "Empresas",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da OpenAI sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Ecossistema"
     },
     {
       "id": "OpenAI:https://openai.com/index/expanding-chatgpt-for-academic-researchers",
@@ -840,7 +842,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "deepmind",
@@ -849,7 +851,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "google",
@@ -858,7 +860,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "google-gemini-models",
@@ -867,7 +869,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 9,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "google-innovation",
@@ -876,7 +878,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "google-dev",
@@ -884,8 +886,8 @@
       "name": "Google Developers · AI Studio e Antigravity",
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
-      "count": 0,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "count": 1,
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "google-aistudio",
@@ -894,7 +896,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 15,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "anthropic",
@@ -903,7 +905,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "anthropic-models",
@@ -912,7 +914,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "deepseek",
@@ -921,7 +923,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "xai",
@@ -930,7 +932,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-09T11:23:35.528Z",
+      "checkedAt": "2026-12-10T00:57:12.323Z",
       "error": "HTTP 403"
     },
     {
@@ -940,7 +942,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "z-ai",
@@ -949,7 +951,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "bfl",
@@ -957,8 +959,8 @@
       "name": "Black Forest Labs · FLUX",
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "count": 2,
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "runway",
@@ -967,7 +969,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "luma",
@@ -976,7 +978,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "midjourney",
@@ -985,7 +987,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-09T11:23:35.528Z",
+      "checkedAt": "2026-12-10T00:57:12.323Z",
       "error": "HTTP 403"
     },
     {
@@ -995,7 +997,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "meta",
@@ -1003,8 +1005,8 @@
       "name": "Meta Newsroom",
       "url": "https://about.fb.com/feed/",
       "status": "ok",
-      "count": 3,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "count": 1,
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     },
     {
       "id": "mistral",
@@ -1013,9 +1015,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-09T11:23:35.528Z"
+      "checkedAt": "2026-12-10T00:57:12.323Z"
     }
   ],
-  "fetchedAt": "2026-12-09T11:23:35.528Z",
-  "nextCheckAt": "2026-12-09T17:23:35.528Z"
+  "fetchedAt": "2026-12-10T00:57:12.323Z",
+  "nextCheckAt": "2026-12-10T06:57:12.323Z"
 }
