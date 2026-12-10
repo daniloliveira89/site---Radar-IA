@@ -21,7 +21,7 @@
       "company": "Black Forest Labs",
       "title": "Conheça FLUX 3.1 Video",
       "originalTitle": "Introducing FLUX 3.1 Video",
-      "excerpt": "The #1-ranked and fastest model for high-quality reference-to-video.",
+      "excerpt": "FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards. Combine images, clips and audio in one request and get video with sound.",
       "url": "https://blackforestlabs.ai/blog/flux-3-1-video",
       "date": "2026-12-09T00:00:00.000Z",
       "category": "Vídeo",
@@ -446,20 +446,6 @@
       "newsKind": "Ecossistema"
     },
     {
-      "id": "OpenAI:https://openai.com/index/astra-law-6-2",
-      "company": "OpenAI",
-      "title": "Astra for Law leads in legal intelligence",
-      "originalTitle": "Astra for Law leads in legal intelligence",
-      "excerpt": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "date": "2026-11-17T00:00:00.000Z",
-      "category": "Modelos",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Novo modelo"
-    },
-    {
       "id": "OpenAI:https://openai.com/index/introducing-openai-for-chile",
       "company": "OpenAI",
       "title": "Conheça OpenAI for Chile",
@@ -472,6 +458,20 @@
       "topics": [],
       "summary": "Publicação da OpenAI sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Ecossistema"
+    },
+    {
+      "id": "OpenAI:https://openai.com/index/astra-law-6-2",
+      "company": "OpenAI",
+      "title": "Astra for Law leads in legal intelligence",
+      "originalTitle": "Astra for Law leads in legal intelligence",
+      "excerpt": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "date": "2026-11-17T00:00:00.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
     },
     {
       "id": "OpenAI:https://openai.com/index/expanding-chatgpt-for-academic-researchers",
@@ -842,7 +842,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "deepmind",
@@ -851,7 +851,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "google",
@@ -860,7 +860,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "google-gemini-models",
@@ -869,7 +869,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 9,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "google-innovation",
@@ -878,7 +878,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "google-dev",
@@ -887,7 +887,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "google-aistudio",
@@ -896,7 +896,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 15,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "anthropic",
@@ -905,7 +905,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "anthropic-models",
@@ -914,7 +914,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "deepseek",
@@ -923,7 +923,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "xai",
@@ -932,7 +932,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-10T00:57:12.323Z",
+      "checkedAt": "2026-12-10T15:26:21.746Z",
       "error": "HTTP 403"
     },
     {
@@ -942,16 +942,17 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "z-ai",
       "company": "Z AI",
       "name": "Z.ai · GLM",
       "url": "https://www.zhipuai.cn/en/research",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-10T15:26:21.746Z",
+      "error": "fetch failed"
     },
     {
       "id": "bfl",
@@ -960,7 +961,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "runway",
@@ -969,7 +970,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "luma",
@@ -978,7 +979,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "midjourney",
@@ -987,7 +988,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-10T00:57:12.323Z",
+      "checkedAt": "2026-12-10T15:26:21.746Z",
       "error": "HTTP 403"
     },
     {
@@ -997,7 +998,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "meta",
@@ -1006,7 +1007,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     },
     {
       "id": "mistral",
@@ -1015,9 +1016,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-10T00:57:12.323Z"
+      "checkedAt": "2026-12-10T15:26:21.746Z"
     }
   ],
-  "fetchedAt": "2026-12-10T00:57:12.323Z",
-  "nextCheckAt": "2026-12-10T06:57:12.323Z"
+  "fetchedAt": "2026-12-10T15:26:21.746Z",
+  "nextCheckAt": "2026-12-10T21:26:21.746Z"
 }
