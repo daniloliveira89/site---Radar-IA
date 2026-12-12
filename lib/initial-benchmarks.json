@@ -7,7 +7,7 @@
       "description": "Desempenho agregado nas avaliações da Artificial Analysis. Configuração de raciocínio preservada no nome.",
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "methodology": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-      "checkedAt": "2026-12-11T10:21:05.670Z",
+      "checkedAt": "2026-12-12T07:44:07.218Z",
       "rows": [
         {
           "model": "Claude Fable 5.2 (max with fallback)",
@@ -18,10 +18,10 @@
           "preview": false
         },
         {
-          "model": "GPT-6.2 Astra (max)",
+          "model": "GPT-6.3 Astra (max)",
           "company": "OpenAI",
-          "score": 62,
-          "costUSD": 4,
+          "score": 64,
+          "costUSD": 6.13,
           "costUnit": "task",
           "preview": false
         },
@@ -30,6 +30,14 @@
           "company": "Google",
           "score": 62,
           "costUSD": 6.44,
+          "costUnit": "task",
+          "preview": false
+        },
+        {
+          "model": "GPT-6.2 Astra (max)",
+          "company": "OpenAI",
+          "score": 62,
+          "costUSD": 4,
           "costUnit": "task",
           "preview": false
         },
@@ -249,7 +257,7 @@
           "model": "Grok 4.7 (xhigh)",
           "company": "xAI",
           "score": 35,
-          "costUSD": 7.77,
+          "costUSD": 12.43,
           "costUnit": "task",
           "preview": false
         },
@@ -302,6 +310,12 @@
           "preview": false
         },
         {
+          "model": "Beam 2.0 (Pre-RL Checkpoint)",
+          "company": "Reflection",
+          "score": 31,
+          "preview": false
+        },
+        {
           "model": "ERNIE 5.5 Flash Preview",
           "company": "Baidu",
           "score": 31,
@@ -332,6 +346,12 @@
           "costUSD": 1.2,
           "costUnit": "task",
           "preview": false
+        },
+        {
+          "model": "Nex N3-Flash-Preview (max)",
+          "company": "MOSS AI",
+          "score": 30,
+          "preview": true
         },
         {
           "model": "MiMo-V2.6-Pro",
@@ -383,7 +403,7 @@
           "model": "GPT-6 Luna (max)",
           "company": "OpenAI",
           "score": 28,
-          "costUSD": 0.15,
+          "costUSD": 0.2,
           "costUnit": "task",
           "preview": false
         },
@@ -805,7 +825,7 @@
       "description": "Geração de imagem a partir de texto. Preferências humanas em comparações cegas; não mede edição de imagem.",
       "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "methodology": "https://artificialanalysis.ai/methodology/image",
-      "checkedAt": "2026-12-11T10:21:05.709Z",
+      "checkedAt": "2026-12-12T07:44:07.254Z",
       "rows": [
         {
           "model": "GPT Image 2.6 Sunburst (max)",
@@ -2208,7 +2228,7 @@
       "description": "Geração de vídeo com áudio a partir de texto. Não mistura resultados de imagem para vídeo ou vídeo sem áudio.",
       "source": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
       "methodology": "https://artificialanalysis.ai/video/methodology",
-      "checkedAt": "2026-12-11T10:21:05.749Z",
+      "checkedAt": "2026-12-12T07:44:07.266Z",
       "rows": [
         {
           "model": "Kling 4.0",
@@ -2240,7 +2260,7 @@
           "costUnit": "minute",
           "low": 1164,
           "high": 1188,
-          "samples": 6611,
+          "samples": 6716,
           "preview": true
         },
         {
@@ -2312,10 +2332,10 @@
         {
           "model": "Hyperflow H3",
           "company": "Video Rebirth",
-          "score": 1156,
-          "low": 1144,
-          "high": 1168,
-          "samples": 6853,
+          "score": 1155,
+          "low": 1143,
+          "high": 1167,
+          "samples": 6940,
           "preview": false
         },
         {
@@ -2346,17 +2366,6 @@
           "samples": 6100
         },
         {
-          "model": "MAGI-2",
-          "company": "Sand.ai",
-          "score": 1150,
-          "costUSD": 4.8,
-          "costUnit": "minute",
-          "low": 1138,
-          "high": 1162,
-          "samples": 6326,
-          "preview": false
-        },
-        {
           "model": "Higgsfield Cinema",
           "company": "Higgsfield",
           "score": 1150,
@@ -2366,14 +2375,14 @@
           "samples": 3420
         },
         {
-          "model": "HeyGen Video 1",
-          "company": "HeyGen",
+          "model": "MiniMax H3 Max",
+          "company": "Fal",
           "score": 1148,
-          "costUSD": 2.4,
+          "costUSD": 9.6,
           "costUnit": "minute",
-          "low": 1137,
-          "high": 1159,
-          "samples": 9191,
+          "low": 1136,
+          "high": 1160,
+          "samples": 6650,
           "preview": false
         },
         {
@@ -2386,14 +2395,25 @@
           "samples": 4800
         },
         {
-          "model": "MiniMax H3 Max",
-          "company": "Fal",
+          "model": "MAGI-2",
+          "company": "Sand.ai",
           "score": 1147,
-          "costUSD": 9.6,
+          "costUSD": 4.8,
           "costUnit": "minute",
           "low": 1135,
           "high": 1159,
-          "samples": 6551,
+          "samples": 6408,
+          "preview": false
+        },
+        {
+          "model": "HeyGen Video 1",
+          "company": "HeyGen",
+          "score": 1146,
+          "costUSD": 2.4,
+          "costUnit": "minute",
+          "low": 1135,
+          "high": 1157,
+          "samples": 9290,
           "preview": false
         },
         {
@@ -2424,17 +2444,6 @@
           "samples": 2150
         },
         {
-          "model": "FLUX 3",
-          "company": "Black Forest Labs",
-          "score": 1138,
-          "costUSD": 14.4,
-          "costUnit": "minute",
-          "low": 1127,
-          "high": 1149,
-          "samples": 9206,
-          "preview": false
-        },
-        {
           "model": "Runway Gen-3 Alpha Turbo",
           "company": "Runway",
           "score": 1136,
@@ -2444,47 +2453,36 @@
           "samples": 4100
         },
         {
+          "model": "FLUX 3",
+          "company": "Black Forest Labs",
+          "score": 1135,
+          "costUSD": 14.4,
+          "costUnit": "minute",
+          "low": 1124,
+          "high": 1146,
+          "samples": 9340,
+          "preview": false
+        },
+        {
           "model": "SkyReels V4",
           "company": "Skywork AI",
-          "score": 1134,
+          "score": 1133,
           "costUSD": 21,
           "costUnit": "minute",
-          "low": 1122,
-          "high": 1146,
-          "samples": 7537,
+          "low": 1121,
+          "high": 1145,
+          "samples": 7631,
           "preview": false
         },
         {
           "model": "P-Video-2-Pro",
           "company": "Pruna AI",
-          "score": 1128,
+          "score": 1127,
           "costUSD": 5.7,
           "costUnit": "minute",
-          "low": 1116,
-          "high": 1140,
-          "samples": 6060,
-          "preview": false
-        },
-        {
-          "model": "Pika H3 Flex",
-          "company": "Pika Art",
-          "score": 1121,
-          "costUSD": 2.1,
-          "costUnit": "minute",
-          "low": 1109,
-          "high": 1133,
-          "samples": 7083,
-          "preview": false
-        },
-        {
-          "model": "Gemini Omni Flash 1.1",
-          "company": "Google",
-          "score": 1120,
-          "costUSD": 9.12,
-          "costUnit": "minute",
-          "low": 1109,
-          "high": 1131,
-          "samples": 10526,
+          "low": 1115,
+          "high": 1139,
+          "samples": 6177,
           "preview": false
         },
         {
@@ -2495,7 +2493,29 @@
           "costUnit": "minute",
           "low": 1105,
           "high": 1133,
-          "samples": 4225,
+          "samples": 4280,
+          "preview": false
+        },
+        {
+          "model": "Gemini Omni Flash 1.1",
+          "company": "Google",
+          "score": 1119,
+          "costUSD": 9.12,
+          "costUnit": "minute",
+          "low": 1108,
+          "high": 1130,
+          "samples": 10648,
+          "preview": false
+        },
+        {
+          "model": "Pika H3 Flex",
+          "company": "Pika Art",
+          "score": 1118,
+          "costUSD": 2.1,
+          "costUnit": "minute",
+          "low": 1106,
+          "high": 1130,
+          "samples": 7214,
           "preview": false
         },
         {
@@ -2515,7 +2535,7 @@
           "costUnit": "minute",
           "low": 1055,
           "high": 1079,
-          "samples": 7968,
+          "samples": 8077,
           "preview": false
         },
         {
@@ -2526,7 +2546,7 @@
           "costUnit": "minute",
           "low": 1035,
           "high": 1057,
-          "samples": 9518,
+          "samples": 9612,
           "preview": false
         },
         {
@@ -2537,7 +2557,7 @@
           "costUnit": "minute",
           "low": 1027,
           "high": 1055,
-          "samples": 4351,
+          "samples": 4479,
           "preview": false
         },
         {
@@ -2546,18 +2566,18 @@
           "score": 1036,
           "low": 1025,
           "high": 1047,
-          "samples": 9637,
+          "samples": 9750,
           "preview": true
         },
         {
           "model": "Wan2.7-260612",
           "company": "Alibaba",
-          "score": 1032,
+          "score": 1031,
           "costUSD": 9,
           "costUnit": "minute",
-          "low": 1020,
-          "high": 1044,
-          "samples": 8742,
+          "low": 1019,
+          "high": 1043,
+          "samples": 8865,
           "preview": false
         },
         {
@@ -2568,7 +2588,7 @@
           "costUnit": "minute",
           "low": 1018,
           "high": 1042,
-          "samples": 7903,
+          "samples": 8025,
           "preview": false
         },
         {
@@ -2579,7 +2599,7 @@
           "costUnit": "minute",
           "low": 1000,
           "high": 1024,
-          "samples": 7657,
+          "samples": 7769,
           "preview": false
         },
         {
@@ -2588,7 +2608,7 @@
           "score": 1000,
           "costUSD": 10.08,
           "costUnit": "minute",
-          "samples": 8891,
+          "samples": 8982,
           "preview": false
         },
         {
@@ -2599,7 +2619,7 @@
           "costUnit": "minute",
           "low": 978,
           "high": 1000,
-          "samples": 10325,
+          "samples": 10392,
           "preview": false
         },
         {
@@ -2621,40 +2641,40 @@
           "costUnit": "minute",
           "low": 962,
           "high": 990,
-          "samples": 4521,
+          "samples": 4643,
           "preview": false
         },
         {
           "model": "Veo 3.1",
           "company": "Google",
-          "score": 963,
+          "score": 962,
           "costUSD": 24,
           "costUnit": "minute",
-          "low": 951,
-          "high": 975,
-          "samples": 7322,
+          "low": 950,
+          "high": 974,
+          "samples": 7435,
           "preview": false
         },
         {
           "model": "Veo 3.1 Lite",
           "company": "Google",
-          "score": 954,
+          "score": 951,
           "costUSD": 4.8,
           "costUnit": "minute",
-          "low": 942,
-          "high": 966,
-          "samples": 7267,
+          "low": 939,
+          "high": 963,
+          "samples": 7344,
           "preview": false
         },
         {
           "model": "Veo 3.1 Fast",
           "company": "Google",
-          "score": 952,
+          "score": 951,
           "costUSD": 7.2,
           "costUnit": "minute",
-          "low": 940,
-          "high": 964,
-          "samples": 8264,
+          "low": 939,
+          "high": 963,
+          "samples": 8361,
           "preview": false
         },
         {
@@ -2663,75 +2683,75 @@
           "score": 935,
           "costUSD": 7.8,
           "costUnit": "minute",
-          "low": 922,
-          "high": 948,
-          "samples": 7165,
+          "low": 923,
+          "high": 947,
+          "samples": 7243,
           "preview": false
         },
         {
           "model": "LTX-2.5 Pro",
           "company": "Lightricks",
-          "score": 932,
+          "score": 931,
           "costUSD": 10.2,
           "costUnit": "minute",
-          "low": 919,
-          "high": 945,
-          "samples": 7044,
+          "low": 918,
+          "high": 944,
+          "samples": 7133,
           "preview": false
         },
         {
           "model": "Vidu Q3 Pro",
           "company": "Vidu",
-          "score": 931,
+          "score": 929,
           "costUSD": 7.2,
           "costUnit": "minute",
-          "low": 919,
-          "high": 943,
-          "samples": 7974,
+          "low": 917,
+          "high": 941,
+          "samples": 8096,
           "preview": false
         },
         {
           "model": "Vidu Q3 Turbo",
           "company": "Vidu",
-          "score": 904,
+          "score": 903,
           "costUSD": 3.9,
           "costUnit": "minute",
-          "low": 891,
-          "high": 917,
-          "samples": 7561,
+          "low": 890,
+          "high": 916,
+          "samples": 7653,
           "preview": false
         },
         {
           "model": "LTX-2.3 Pro",
           "company": "Lightricks",
-          "score": 881,
+          "score": 879,
           "costUSD": 4.8,
           "costUnit": "minute",
-          "low": 868,
-          "high": 894,
-          "samples": 7625,
+          "low": 866,
+          "high": 892,
+          "samples": 7726,
           "preview": false
         },
         {
           "model": "LTX-2.3 Fast",
           "company": "Lightricks",
-          "score": 828,
+          "score": 826,
           "costUSD": 3.6,
           "costUnit": "minute",
-          "low": 814,
-          "high": 842,
-          "samples": 7362,
+          "low": 812,
+          "high": 840,
+          "samples": 7471,
           "preview": false
         },
         {
           "model": "Boreal",
           "company": "Creatify",
-          "score": 827,
+          "score": 825,
           "costUSD": 2.69,
           "costUnit": "minute",
-          "low": 813,
-          "high": 841,
-          "samples": 7046,
+          "low": 811,
+          "high": 839,
+          "samples": 7113,
           "preview": false
         }
       ],
@@ -13003,7 +13023,7 @@
         "company": "Kimi",
         "score": 78.5,
         "preview": false,
-        "costUSD": 2.475,
+        "costUSD": 2.0300000000000002,
         "costUnit": "1m-tokens"
       },
       {
@@ -13067,7 +13087,7 @@
         "company": "DeepSeek",
         "score": 75.6,
         "preview": false,
-        "costUSD": 1.1883650000000001,
+        "costUSD": 1.19845,
         "costUnit": "1m-tokens"
       },
       {
@@ -13097,7 +13117,7 @@
         "company": "DeepSeek",
         "score": 74,
         "preview": false,
-        "costUSD": 0.3,
+        "costUSD": 0.265,
         "costUnit": "1m-tokens"
       },
       {
@@ -13147,7 +13167,7 @@
         "company": "Não informado",
         "score": 72.5,
         "preview": false,
-        "costUSD": 3.15625,
+        "costUSD": 3.1,
         "costUnit": "1m-tokens"
       },
       {
@@ -13312,9 +13332,7 @@
         "model": "o3",
         "company": "OpenAI",
         "score": 62.7,
-        "preview": false,
-        "costUSD": 5,
-        "costUnit": "1m-tokens"
+        "preview": false
       },
       {
         "model": "hunter-alpha",
@@ -13501,7 +13519,7 @@
         "company": "Alibaba",
         "score": 53.3,
         "preview": false,
-        "costUSD": 1.0099999999999998,
+        "costUSD": 0.6950000000000001,
         "costUnit": "1m-tokens"
       },
       {
@@ -13541,7 +13559,7 @@
         "company": "Google",
         "score": 50.7,
         "preview": false,
-        "costUSD": 0.07671549999999999,
+        "costUSD": 0.135,
         "costUnit": "1m-tokens"
       },
       {
@@ -13881,9 +13899,9 @@
         "preview": false
       }
     ],
-    "checkedAt": "2026-12-11T10:21:05.619Z",
+    "checkedAt": "2026-12-12T07:44:07.087Z",
     "status": "live",
-    "priceCheckedAt": "2026-12-11T10:21:05.619Z"
+    "priceCheckedAt": "2026-12-12T07:44:07.087Z"
   },
   "webDesign": {
     "id": "text",
@@ -14134,7 +14152,7 @@
         "route": "api",
         "url": "https://openrouter.ai/meta/muse-ember-1.1:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "meta/muse-ember-1.1",
           "meta/muse-ember-1.1-20261208"
@@ -14146,7 +14164,7 @@
         "route": "api",
         "url": "https://openrouter.ai/~recursive/flint-latest:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "~recursive/flint-latest",
           "~recursive/flint-latest"
@@ -14158,7 +14176,7 @@
         "route": "api",
         "url": "https://openrouter.ai/recursive/flint-v1.1:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "recursive/flint-v1.1",
           "recursive/flint-v1.1-20261202"
@@ -14170,7 +14188,7 @@
         "route": "api",
         "url": "https://openrouter.ai/scaledown/toolcall:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "scaledown/toolcall",
           "scaledown/toolcall-20261201"
@@ -14182,7 +14200,7 @@
         "route": "api",
         "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "liquid/lfm-3-1.7b",
           "liquid/lfm-3-1.7b-20261106"
@@ -14194,7 +14212,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "nvidia/nemotron-3.5-super-vl",
           "nvidia/nemotron-3.5-super-vl-20261015"
@@ -14206,7 +14224,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "nvidia/nemotron-3.5-lightning",
           "nvidia/nemotron-3.5-lightning-20260807"
@@ -14218,7 +14236,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "nvidia/nemotron-3-ultra-550b-a55b",
           "nvidia/nemotron-3-ultra-550b-a55b-20260604"
@@ -14230,7 +14248,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428"
@@ -14242,7 +14260,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "google/gemma-4-26b-a4b-it",
           "google/gemma-4-26b-a4b-it-20260403"
@@ -14254,7 +14272,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "modelIds": [
           "google/gemma-4-31b-it",
           "google/gemma-4-31b-it-20260402"
@@ -14394,7 +14412,15 @@
         "route": "chat",
         "url": "https://chat.deepseek.com/",
         "source": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-11T10:21:04.015Z"
+        "checkedAt": "2026-12-12T07:44:05.704Z"
+      },
+      {
+        "model": "GPT-6.1 Terra",
+        "company": "OpenAI",
+        "route": "chat",
+        "url": "https://chatgpt.com/",
+        "source": "https://chatgpt.com/pricing/",
+        "checkedAt": "2026-12-12T07:44:05.704Z"
       },
       {
         "model": "GPT-6 Luna",
@@ -14402,7 +14428,7 @@
         "route": "chat",
         "url": "https://chatgpt.com/",
         "source": "https://chatgpt.com/pricing/",
-        "checkedAt": "2026-12-11T10:21:04.017Z"
+        "checkedAt": "2026-12-12T07:44:05.704Z"
       },
       {
         "model": "GPT-5 Thinking Mini",
@@ -14410,7 +14436,7 @@
         "route": "chat",
         "url": "https://chatgpt.com/",
         "source": "https://chatgpt.com/pricing/",
-        "checkedAt": "2026-12-11T10:21:04.017Z"
+        "checkedAt": "2026-12-12T07:44:05.704Z"
       },
       {
         "model": "Claude Sonnet 5.5",
@@ -14418,7 +14444,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-11T10:21:04.017Z",
+        "checkedAt": "2026-12-12T07:44:05.705Z",
         "scope": "family"
       },
       {
@@ -14427,7 +14453,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-11T10:21:04.017Z",
+        "checkedAt": "2026-12-12T07:44:05.705Z",
         "scope": "family"
       },
       {
@@ -14549,7 +14575,7 @@
         "limitsEn": "Daily credits; queues, resolution and account/region limits apply.",
         "limitsPt": "Créditos diários; filas e limites de resolução, conta e região.",
         "source": "https://dreamina.capcut.com/pt-br/resource/seedream-4-5",
-        "checkedAt": "2026-12-11T10:21:04.019Z"
+        "checkedAt": "2026-12-12T07:44:05.706Z"
       },
       {
         "model": "Dreamina Seedance 2.5",
@@ -14564,7 +14590,7 @@
           "Dreamina Seedance 2.5 (720p)"
         ],
         "source": "https://dreamina.capcut.com/pt-br/seedance/seedance-2-5",
-        "checkedAt": "2026-12-11T10:21:04.020Z"
+        "checkedAt": "2026-12-12T07:44:05.706Z"
       },
       {
         "model": "Dreamina Seedance 2.0",
@@ -14579,7 +14605,7 @@
           "Dreamina Seedance 2.0 (720p)"
         ],
         "source": "https://dreamina.capcut.com/tools/seedance-2-0",
-        "checkedAt": "2026-12-11T10:21:04.020Z"
+        "checkedAt": "2026-12-12T07:44:05.707Z"
       },
       {
         "model": "Nano Banana Pro",
@@ -14603,7 +14629,7 @@
       {
         "id": "router",
         "url": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-11T10:21:04.014Z",
+        "checkedAt": "2026-12-12T07:44:05.703Z",
         "status": "live"
       },
       {
@@ -14615,19 +14641,19 @@
       {
         "id": "deepseek",
         "url": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-11T10:21:04.015Z",
+        "checkedAt": "2026-12-12T07:44:05.704Z",
         "status": "live"
       },
       {
         "id": "openai",
         "url": "https://chatgpt.com/pricing/",
-        "checkedAt": "2026-12-11T10:21:04.017Z",
+        "checkedAt": "2026-12-12T07:44:05.704Z",
         "status": "live"
       },
       {
         "id": "anthropic",
         "url": "https://claude.com/pricing",
-        "checkedAt": "2026-12-11T10:21:04.017Z",
+        "checkedAt": "2026-12-12T07:44:05.705Z",
         "status": "live"
       },
       {
@@ -14790,7 +14816,7 @@
             "limitsPt": "Créditos diários; filas e limites de resolução, conta e região."
           }
         ],
-        "checkedAt": "2026-12-11T10:21:04.019Z",
+        "checkedAt": "2026-12-12T07:44:05.706Z",
         "status": "live"
       },
       {
@@ -14817,7 +14843,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-11T10:21:04.020Z",
+        "checkedAt": "2026-12-12T07:44:05.706Z",
         "status": "live"
       },
       {
@@ -14844,7 +14870,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-11T10:21:04.020Z",
+        "checkedAt": "2026-12-12T07:44:05.707Z",
         "status": "live"
       },
       {
