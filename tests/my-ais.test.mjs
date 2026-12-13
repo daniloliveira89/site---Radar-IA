@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {MY_ACCOUNTS,findLatestProviderRelease} from '../lib/my-ais.ts';
+import {MY_ACCOUNTS,findLatestProviderRelease,hasUserPaidModel} from '../lib/my-ais.ts';
 
 test('my-ais accounts catalog contains all required user accounts including Google AI Studio, Antigravity and Codex', () => {
   const ids = MY_ACCOUNTS.map(a => a.id);
@@ -185,4 +185,19 @@ test('flow account includes Google Flow products and creative models', () => {
 
   const studio = MY_ACCOUNTS.find(a => a.id === 'google-ai-studio');
   assert(studio.models.some(m => m.name.includes('Omni Flash 1.2')), 'Google AI Studio must include Omni Flash 1.2');
+});
+
+test('hasUserPaidModel identifies paid models covered by user active plans', () => {
+  assert.ok(hasUserPaidModel('Google', 'Gemini 4 Neon (xhigh)'));
+  assert.ok(hasUserPaidModel('Google', 'Gemini 4 Carbon (high)'));
+  assert.ok(hasUserPaidModel('Google', 'Gemini 4 Hydrogen (xhigh)'));
+  assert.ok(hasUserPaidModel('Google', 'Nano Banana 3'));
+  assert.ok(hasUserPaidModel('Google', 'Gemini Omni Flash 1.2'));
+  assert.ok(hasUserPaidModel('Anthropic', 'Claude Opus 5.5 (max with fallback)'));
+  assert.ok(hasUserPaidModel('OpenAI', 'GPT Image 2.6 Sunburst (max)'));
+  assert.ok(hasUserPaidModel('OpenAI', 'OpenAI Sora'));
+
+  assert.equal(hasUserPaidModel('Anthropic', 'Claude Fable 5.2 (max with fallback)'), null);
+  assert.equal(hasUserPaidModel('OpenAI', 'GPT-6.3 Astra (max)'), null);
+  assert.equal(hasUserPaidModel('Midjourney', 'Midjourney v7 (preview)'), null);
 });

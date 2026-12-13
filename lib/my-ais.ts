@@ -760,6 +760,27 @@ export const MY_ACCOUNTS: MyAccount[] = [
   }
 ];
 
+export function hasUserPaidModel(company: string, model: string): string | null {
+  const c = company.toLowerCase();
+  const m = model.toLowerCase();
+
+  if (c === 'google') {
+    if (/\bgemini\s*4\s*(neon|carbon|hydrogen|argon)\b/.test(m)) return 'AI Pro Education · Antigravity';
+    if (/\bgemini\s*(3\.8\s*flash|2\.5\s*pro|3\.1\s*pro)\b/.test(m)) return 'AI Pro Education';
+    if (/\b(gemini\s*omni(?:\s*flash)?\s*1\.2|veo\s*(?:3\.1|2)|nano\s*banana\s*(?:pro|3)|imagen\s*3)\b/.test(m)) return 'AI Pro Education · Google Flow';
+  }
+
+  if (c === 'anthropic' || c === 'claude') {
+    if (/\bclaude\s*(opus|sonnet)\s*5\.5\b/.test(m)) return 'Antigravity';
+  }
+
+  if (c === 'openai') {
+    if (/\b(gpt\s*image\s*2\.6\s*(sunburst|flare)|sora(?:\s*turbo)?|gpt-6\s*luna|gpt-5\s*thinking\s*mini|gpt-4o|o[13]-mini)\b/.test(m)) return 'ChatGPT Go · Codex';
+  }
+
+  return null;
+}
+
 export function findLatestProviderRelease(company: string, feed?: Feed | null, benchmarks?: Benchmarks | null, accountId?: string): { modelName?: string; date?: string; url?: string; title?: string } | null {
   if (feed?.articles) {
     if (accountId === 'flow') {

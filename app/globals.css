@@ -941,3 +941,18 @@ footer {
     transition: none !important;
   }
 }
+
+.access-badge.is-owned {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-color: color-mix(in srgb, var(--green) 42%, var(--line));
+  color: var(--green);
+  background: var(--soft);
+  font-weight: 600;
+}
+
+.owned-star {
+  color: var(--green);
+  flex-shrink: 0;
+}
