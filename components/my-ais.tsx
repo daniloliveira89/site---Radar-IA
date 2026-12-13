@@ -46,8 +46,8 @@ export default function MyAIs({feed}:{feed?:Feed}){
     <section className="my-ais-panel" aria-label={t('My AIs and accounts','Minhas IAs e contas')}>
       <div className="my-ais-hero">
         <div className="my-ais-hero-copy">
-          <span className="terminal-label">{t('ACTIVE ACCOUNTS & VARIANTS','CONTAS ATIVAS & VARIANTES')}</span>
           <h2>{t('My AIs & Dev Workspaces','Minhas IAs & Ambientes de Desenvolvimento')}</h2>
+          <p>{t('Active accounts, frontier models, and Antigravity / Codex integrations in one view.','Contas ativas, modelos de ponta e integrações com Antigravity e Codex em um só painel.')}</p>
         </div>
         <div className="my-ais-stats">
           <div className="my-ais-stat-card">
