@@ -43,22 +43,6 @@
       "newsKind": "Ecossistema"
     },
     {
-      "id": "Google:https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
-      "company": "Google",
-      "title": "Anunciado: ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
-      "originalTitle": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
-      "excerpt": "Announcing ADK for Kotlin 2.0: build production-ready JVM and hybrid AI agents with graph-based workflows, a Kotlin DSL, ClassifierNode, Live API, and Spring Boot.",
-      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
-      "date": "2026-12-09T12:00:00.000Z",
-      "category": "Empresas",
-      "important": true,
-      "topics": [
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre novidades da empresa. Entre os temas citados pela fonte: agentes e ferramentas.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "Black Forest Labs:https://blackforestlabs.ai/blog/flux-3-1-video",
       "company": "Black Forest Labs",
       "title": "Conheça FLUX 3.1 Video",
@@ -884,7 +868,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 13,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "deepmind",
@@ -893,7 +877,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "google",
@@ -902,7 +886,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "google-gemini-models",
@@ -911,7 +895,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "google-innovation",
@@ -920,7 +904,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "google-dev",
@@ -928,8 +912,8 @@
       "name": "Google Developers · AI Studio e Antigravity",
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "count": 0,
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "google-aistudio",
@@ -938,7 +922,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 16,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "anthropic",
@@ -947,7 +931,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "anthropic-models",
@@ -956,7 +940,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "deepseek",
@@ -965,7 +949,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "xai",
@@ -974,7 +958,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-14T01:57:40.459Z",
+      "checkedAt": "2026-12-15T07:43:43.328Z",
       "error": "HTTP 403"
     },
     {
@@ -984,7 +968,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "z-ai",
@@ -993,7 +977,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "bfl",
@@ -1002,7 +986,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "runway",
@@ -1011,7 +995,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "luma",
@@ -1020,7 +1004,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "midjourney",
@@ -1029,7 +1013,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-14T01:57:40.459Z",
+      "checkedAt": "2026-12-15T07:43:43.328Z",
       "error": "HTTP 403"
     },
     {
@@ -1039,7 +1023,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "meta",
@@ -1048,7 +1032,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     },
     {
       "id": "mistral",
@@ -1057,9 +1041,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-14T01:57:40.459Z"
+      "checkedAt": "2026-12-15T07:43:43.328Z"
     }
   ],
-  "fetchedAt": "2026-12-14T01:57:40.459Z",
-  "nextCheckAt": "2026-12-14T07:57:40.459Z"
+  "fetchedAt": "2026-12-15T07:43:43.328Z",
+  "nextCheckAt": "2026-12-15T13:43:43.328Z"
 }
