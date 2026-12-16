@@ -1,6 +1,53 @@
 {
   "articles": [
     {
+      "id": "Google:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "company": "Google",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "originalTitle": "Lyria 4: Evolving music generation into co-production",
+      "excerpt": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production. See what's new.",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "date": "2026-12-15T18:00:00.000Z",
+      "category": "Áudio",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Google sobre voz, áudio e música. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "company": "Google",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "excerpt": "Gemini 4 in Google Antigravity speeds up scientific research across quantum physics, protein design, and simulation. Read the full report.",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "date": "2026-12-15T17:30:00.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [
+        "velocidade"
+      ],
+      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: velocidade.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://ai.google.dev/docs/models/lyria-4",
+      "company": "Google",
+      "title": "Lyria 4 (lyria-4) disponibilidade geral (GA)",
+      "originalTitle": "Lyria 4 (lyria-4) generally available (GA)",
+      "excerpt": "Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 seconds to 5 minutes) with default MP3 output and opt-in uncompressed 48 kHz WAV output, and adds: * **Instrumental audio references**: Condition new songs on a purely instrumental WAV or MP3 clip (3 seconds minimum, up to ~5 minutes uploaded, ~30-second style window), or edit an uploaded instrumental track directly. * **Iterative song and stem editing**: Extend tracks, inpaint specific time windows, restyle or cover songs, edit or translate lyrics, and isolate, add, remove, or swap single stems across turns by using previous_interaction_id on the Interactions API or Part.thought_signature on generateContent. * **Automatic provenance**: Every output embeds SynthID audio watermarking and C2PA provenance metadata. lyria-3.5 and lyria-3-clip-preview remain available (including for image-to-music and 30-second clips). See the Music generation guide, Lyria prompt guide, Pricing, and Rate limits.",
+      "url": "https://ai.google.dev/docs/models/lyria-4",
+      "date": "2026-12-15T12:00:00.000Z",
+      "category": "Áudio",
+      "important": true,
+      "topics": [
+        "edição de imagens",
+        "custos e preços"
+      ],
+      "summary": "Anúncio sobre voz, áudio e música. Entre os temas citados pela fonte: edição de imagens, custos e preços.",
+      "newsKind": "Novo modelo"
+    },
+    {
       "id": "OpenAI:https://openai.com/index/introducing-gpt-6-3-astra",
       "company": "OpenAI",
       "title": "Conheça GPT‑6.3 Astra",
@@ -140,23 +187,6 @@
       "newsKind": "Novo modelo"
     },
     {
-      "id": "Meta:https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "company": "Meta",
-      "title": "Conheça Muse: Your Personal AI Agent, Now in the EU",
-      "originalTitle": "Meet Muse: Your Personal AI Agent, Now in the EU",
-      "excerpt": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple to use. Chat with Muse in the app or directly in WhatsApp, tell it what it needs to get done, check its output, and it takes action. Powered by Muse Spark – the first model from Meta Superintelligence Labs, built for real-world agentic work — Muse can turn your requests into plans, work through tasks across connected apps and websites, and keep working towards your goal. And with Muse, you’re in control. You choose what it can access, approve important actions before Muse carries them out , and can ask it to remember and or forget something. We built Muse to be private, safe, and secure by design. Every Muse gets its own virtual computer in the cloud, like a laptop that’s just for you. Your information and logins are kept there, not in Meta’s other services, and no one else’s Muse can access them. Let Muse Take Care of Your Tasks Muse works straight away, with no technical experience needed. Unlike other agents, Muse was built to work for billions of people worldwide, so there’s no learning curve. With your oversight, it can take things off your plate and handle tasks like sending an email or booking travel – or take on bigger goals: share one, and it will build a personalised plan, coordinate your time and resources, then advance the work itself – opening a browser, filling out ",
-      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu",
-      "date": "2026-12-07T14:00:55.000Z",
-      "category": "Modelos",
-      "important": true,
-      "topics": [
-        "raciocínio",
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: raciocínio, agentes e ferramentas.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "Google:https://ai.google.dev/docs/caching",
       "company": "Google",
       "title": "Durable implicit caching (SSD) for Gemini 4 models",
@@ -182,22 +212,6 @@
       "important": true,
       "topics": [],
       "summary": "Publicação da Black Forest Labs sobre criação e edição de imagens. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Novo modelo"
-    },
-    {
-      "id": "Google:https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
-      "company": "Google",
-      "title": "Conheça Gemini 4 Live & Gemini 4 Live Translate",
-      "originalTitle": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "excerpt": "Gemini 4 Live and Gemini 4 Live Translate offer faster, natural audio",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
-      "date": "2026-12-02T17:00:00.000Z",
-      "category": "Áudio",
-      "important": true,
-      "topics": [
-        "velocidade"
-      ],
-      "summary": "Anúncio sobre voz, áudio e música. Entre os temas citados pela fonte: velocidade.",
       "newsKind": "Novo modelo"
     },
     {
@@ -333,36 +347,31 @@
       "newsKind": "Teste grátis"
     },
     {
-      "id": "Google:https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-      "company": "Google",
-      "title": "Conheça Tool Retrieval in the Gemini API",
-      "originalTitle": "Introducing Tool Retrieval in the Gemini API",
-      "excerpt": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-      "date": "2026-11-19T18:00:00.000Z",
-      "category": "Aplicativos",
-      "important": true,
-      "topics": [
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre aplicativos e ferramentas de IA. Entre os temas citados pela fonte: agentes e ferramentas.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "Google:https://deepmind.google/blog/introducing-gemini-4-neon",
       "company": "Google",
       "title": "Conheça Gemini 4 Neon",
       "originalTitle": "Introducing Gemini 4 Neon",
-      "excerpt": "Google introduces Gemini 4 Neon, delivering frontier-level intelligence for complex coding and analysis at a lower cost. See what's new.",
+      "excerpt": "",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "date": "2026-11-18T21:00:00.000Z",
+      "date": "2026-11-18T21:35:43.000Z",
       "category": "Modelos",
       "important": true,
-      "topics": [
-        "programação",
-        "custos e preços"
-      ],
-      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: programação, custos e preços.",
+      "topics": [],
+      "summary": "Publicação da Google sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Google:https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+      "company": "Google",
+      "title": "Conheça Gemini 4 Live & Gemini 4 Live Translate",
+      "originalTitle": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "excerpt": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+      "date": "2026-11-18T21:35:43.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Google sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
     },
     {
@@ -377,20 +386,6 @@
       "important": true,
       "topics": [],
       "summary": "Publicação da Google sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
-    },
-    {
-      "id": "Google:https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-      "company": "Google",
-      "title": "The Gemini app is já disponível on lower-memory Android devices.",
-      "originalTitle": "The Gemini app is now available on lower-memory Android devices.",
-      "excerpt": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-      "date": "2026-11-18T17:00:00.000Z",
-      "category": "Imagem",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da Google sobre criação e edição de imagens. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Ecossistema"
     },
     {
@@ -472,20 +467,6 @@
       "newsKind": "Ecossistema"
     },
     {
-      "id": "OpenAI:https://openai.com/index/astra-law-6-2",
-      "company": "OpenAI",
-      "title": "Astra for Law leads in legal intelligence",
-      "originalTitle": "Astra for Law leads in legal intelligence",
-      "excerpt": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "date": "2026-11-17T00:00:00.000Z",
-      "category": "Modelos",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Novo modelo"
-    },
-    {
       "id": "OpenAI:https://openai.com/index/introducing-openai-for-chile",
       "company": "OpenAI",
       "title": "Conheça OpenAI for Chile",
@@ -498,6 +479,20 @@
       "topics": [],
       "summary": "Publicação da OpenAI sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Ecossistema"
+    },
+    {
+      "id": "OpenAI:https://openai.com/index/astra-law-6-2",
+      "company": "OpenAI",
+      "title": "Astra for Law leads in legal intelligence",
+      "originalTitle": "Astra for Law leads in legal intelligence",
+      "excerpt": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "date": "2026-11-17T00:00:00.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
     },
     {
       "id": "OpenAI:https://openai.com/index/expanding-chatgpt-for-academic-researchers",
@@ -868,7 +863,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 13,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "deepmind",
@@ -876,8 +871,8 @@
       "name": "Google DeepMind",
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
-      "count": 8,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "count": 10,
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "google",
@@ -885,8 +880,8 @@
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "count": 4,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "count": 3,
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "google-gemini-models",
@@ -895,7 +890,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "google-innovation",
@@ -904,7 +899,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "google-dev",
@@ -913,7 +908,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "google-aistudio",
@@ -921,8 +916,8 @@
       "name": "Google AI Studio & Gemini API Changelog",
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
-      "count": 16,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "count": 17,
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "anthropic",
@@ -931,7 +926,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "anthropic-models",
@@ -940,7 +935,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "deepseek",
@@ -949,7 +944,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "xai",
@@ -958,7 +953,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-15T07:43:43.328Z",
+      "checkedAt": "2026-12-16T04:46:36.440Z",
       "error": "HTTP 403"
     },
     {
@@ -968,7 +963,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "z-ai",
@@ -977,7 +972,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "bfl",
@@ -986,7 +981,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "runway",
@@ -995,7 +990,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 4,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "luma",
@@ -1004,7 +999,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "midjourney",
@@ -1013,7 +1008,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-15T07:43:43.328Z",
+      "checkedAt": "2026-12-16T04:46:36.440Z",
       "error": "HTTP 403"
     },
     {
@@ -1021,9 +1016,10 @@
       "company": "Microsoft",
       "name": "Microsoft Blog",
       "url": "https://blogs.microsoft.com/feed/",
-      "status": "ok",
+      "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z",
+      "error": "The operation was aborted due to timeout"
     },
     {
       "id": "meta",
@@ -1031,8 +1027,8 @@
       "name": "Meta Newsroom",
       "url": "https://about.fb.com/feed/",
       "status": "ok",
-      "count": 2,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "count": 1,
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     },
     {
       "id": "mistral",
@@ -1041,9 +1037,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-15T07:43:43.328Z"
+      "checkedAt": "2026-12-16T04:46:36.440Z"
     }
   ],
-  "fetchedAt": "2026-12-15T07:43:43.328Z",
-  "nextCheckAt": "2026-12-15T13:43:43.328Z"
+  "fetchedAt": "2026-12-16T04:46:36.440Z",
+  "nextCheckAt": "2026-12-16T10:46:36.440Z"
 }
