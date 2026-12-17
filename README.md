@@ -178,3 +178,7 @@ The collapsed/expanded top row now always carries its representative strength la
 ## v1.8.3 — Language & reasoning ranks the Top 20
 
 The Top results view in Language & reasoning now ranks 20 models instead of 15.
+
+## v1.8.4 — Image generation ranks the Top 15
+
+The Top results view in Image generation now ranks 15 models instead of 20.
