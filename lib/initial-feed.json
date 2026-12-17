@@ -17,36 +17,6 @@
       "newsKind": "Ecossistema"
     },
     {
-      "id": "Meta:https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily",
-      "company": "Meta",
-      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-      "originalTitle": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
-      "excerpt": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
-      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily",
-      "date": "2026-12-16T05:24:13.000Z",
-      "category": "Empresas",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da Meta sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
-    },
-    {
-      "id": "Meta:https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
-      "company": "Meta",
-      "title": "Muse Is já disponível in India: The World’s First Personal AI Agent Built para todos",
-      "originalTitle": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-      "excerpt": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
-      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone",
-      "date": "2026-12-16T05:16:27.000Z",
-      "category": "Aplicativos",
-      "important": true,
-      "topics": [
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre aplicativos e ferramentas de IA. Entre os temas citados pela fonte: agentes e ferramentas.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "Google:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "company": "Google",
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -150,20 +120,6 @@
       "topics": [],
       "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
-    },
-    {
-      "id": "Meta:https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia",
-      "company": "Meta",
-      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-      "originalTitle": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
-      "excerpt": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to grow: Muse for Small Business launches in Australia appeared first on Meta Newsroom .",
-      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia",
-      "date": "2026-12-10T16:00:49.000Z",
-      "category": "Empresas",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da Meta sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
     },
     {
       "id": "Black Forest Labs:https://blackforestlabs.ai/blog/flux-3-1-video",
@@ -538,20 +494,6 @@
       "topics": [],
       "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
-    },
-    {
-      "id": "OpenAI:https://openai.com/index/introducing-openai-for-chile",
-      "company": "OpenAI",
-      "title": "Conheça OpenAI for Chile",
-      "originalTitle": "Introducing OpenAI for Chile",
-      "excerpt": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "date": "2026-11-17T00:00:00.000Z",
-      "category": "Empresas",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da OpenAI sobre novidades da empresa. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Ecossistema"
     },
     {
       "id": "OpenAI:https://openai.com/index/expanding-chatgpt-for-academic-researchers",

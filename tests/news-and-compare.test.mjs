@@ -61,3 +61,19 @@ test('Google sources include Gemini Models and Innovation RSS and accept Nano Ba
   assert.equal(newsKind(title, '', 'Google'), 'Novo modelo', `Expected Novo modelo for: ${title}`);
  }
 });
+
+test('regional rollouts are filtered out of the news feed',()=>{
+ for(const title of [
+  'Muse is Now in India and Connects People with the Brands they Love and Use Daily',
+  'Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone',
+  'Less busywork, more room to grow: Muse for Small Business launches in Australia',
+  'Introducing OpenAI for Chile',
+  'ChatGPT is rolling out in Japan',
+ ])assert.equal(newsKind(title,'','Meta'),undefined,title);
+ for(const title of [
+  'Introducing GPT-6.3 Astra',
+  'Gemini 4 Carbon is now available',
+  'Introducing Claude Fable 5.2 and Claude Mythos 5.2',
+  'Muse is now available in the US and Europe',
+ ])assert.notEqual(newsKind(title,'','OpenAI'),undefined,title);
+});

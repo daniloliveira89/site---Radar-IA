@@ -186,3 +186,7 @@ The Top results view in Image generation now ranks 15 models instead of 20.
 ## v1.8.5 — Header removed, preferences in the sidebar
 
 The top header bar is gone. The language switcher and light/dark theme toggle now sit in the sidebar, right below Sources (on mobile, inside the menu drawer, opened by a floating menu button).
+
+## v1.8.6 — Regional rollouts filtered from News
+
+Country-by-country availability announcements (for example "Muse is Now in India") no longer enter the news feed; only global and initial launches are kept. Europe/EU and US launches still count as initial.

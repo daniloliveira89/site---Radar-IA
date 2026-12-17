@@ -30,8 +30,16 @@ export const COMPANIES = ['OpenAI', 'Google', 'Anthropic', 'DeepSeek', 'xAI', 'K
 export const SIX_HOURS = 6 * 60 * 60 * 1000;
 // Fixed start date requested by the owner, midnight in São Paulo (UTC−3).
 export const NEWS_START = '2026-10-23T03:00:00.000Z';
+const REGIONAL_PLACES='india|australia|chile|brazil|mexico|japan|south korea|korea|indonesia|philippines|vietnam|thailand|singapore|malaysia|pakistan|bangladesh|nigeria|kenya|south africa|egypt|saudi arabia|united arab emirates|uae|qatar|israel|turkey|türkiye|poland|germany|france|spain|italy|portugal|netherlands|sweden|norway|denmark|finland|ireland|united kingdom|britain|uk|canada|argentina|colombia|peru|ukraine|romania|greece|hungary|austria|switzerland|belgium|new zealand|taiwan|hong kong';
+export function isRegionalRollout(title:string):boolean{
+  // Country-by-country availability expansions are not global or initial launches.
+  // Europe/EU and the US are kept: initial launches usually start there.
+  return new RegExp(`\\b(?:now in|available in|launches in|launching in|launch in|comes to|coming to|arrives in|arriving in|expands to|expanding to|expansion (?:to|in)|rolling out (?:in|to)|rollout in|debuts in|opens in|opening in)\\s+(?:the\\s+)?(?:${REGIONAL_PLACES})\\b`,'i').test(title)
+    || new RegExp(`\\bfor\\s+(?:the\\s+)?(?:${REGIONAL_PLACES})\\s*$`,'i').test(title.trim());
+}
 export function newsKind(title:string,excerpt:string,company:string):NewsKind|undefined{
   const text=title+' '+excerpt;
+  if(isRegionalRollout(title))return;
   if(/\b(?:how to|how .* uses|how .* is using|tutorial|guide|tips|vs\.?|compared|comparison|benchmark|case study|safety|safely|policy|funding|investing|fund|partnership|partner network|economic|report|hiring|research paper|scaling storage|cyber mission|verification program)\b/i.test(title))return;
   if(/\b(?:free trial|trial credits|try .{0,60} for free|free (?:access|credits|trial)|(?:days|months|weeks) (?:of .{0,20})?free|teste gr[aá]tis|cr[eé]ditos gr[aá]tis)\b/i.test(text))return 'Teste grátis';
   const named=/\b(?:gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?\d|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|flux[ .-]?\d|gen-\d|veo[ -]?\d|sora[ -]?\d|ray[ -]?\d|lyria[ -]?\d|seedance[ -]?\d|kling[ -]?\d|qwen[- ]?[\d]|mistral (?:large|medium|small)|nano banana|wan[ -]?\d|astra|sol[ -]?\d)\b/i.test(title);
