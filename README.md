@@ -174,3 +174,7 @@ Claude Haiku 5.5 (max) and Gemini 4 Carbon (high) main rows now match their drop
 ## v1.8.2 — No duplicated top variant in Compare dropdowns
 
 The collapsed/expanded top row now always carries its representative strength label (for example "GPT-6.3 Astra max"), and expanding lists only the remaining variants, so the top configuration is no longer repeated as its own sub-row. The data table follows the same rule.
+
+## v1.8.3 — Language & reasoning ranks the Top 20
+
+The Top results view in Language & reasoning now ranks 20 models instead of 15.

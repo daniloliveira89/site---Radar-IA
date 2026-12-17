@@ -4,6 +4,7 @@ import {costPerScore,filterRedValueRows} from './benchmark-value.ts';
 const core=['Anthropic','OpenAI','Google','Kimi','DeepSeek','xAI','Meta','Alibaba','Mistral','Microsoft','Black Forest Labs','ByteDance','Runway','Luma','Midjourney','Kling','MiniMax','HeyGen','Utopai Studios','Ideogram','Recraft','Higgsfield','Adobe','Stability AI','Amazon','01.AI','Baidu','AI21 Labs','Haiper AI','Tripo AI','Deemos','Meshy','CSM','Sloyd','Spline'];
 function companyComparisonLimit(id:Board['id']){return id==='text'?15:12;}
 export function comparisonLimit(id:Board['id']){return id==='image'?20:companyComparisonLimit(id);}
+export const LANGUAGE_TOP_LIMIT=20;
 export const DEFAULT_COMPARISON_MODE='value';
 export const MIN_LANGUAGE_SCORE=30;
 export const MIN_LANGUAGE_FREE_SCORE=27;
@@ -19,7 +20,7 @@ export function selectNonRedLanguageValueRows(rows:BenchmarkRow[]):BenchmarkRow[
  return filterRedValueRows(priced,'text',true).sort((a,b)=>b.score-a.score||sortByValue(a,b,'text'))
   .slice(0,NON_RED_LANGUAGE_LIMIT).sort((a,b)=>sortByValue(a,b,'text'));
 }
-export function selectComparisonRows(rows:BenchmarkRow[],mode:string,id:Board['id'],offers:FreeOffer[]=initialFreeAccess.offers):BenchmarkRow[]{
+export function selectComparisonRows(rows:BenchmarkRow[],mode:string,id:Board['id'],offers:FreeOffer[]=initialFreeAccess.offers,topLimit?:number):BenchmarkRow[]{
  const ordered=[...rows].sort((a,b)=>b.score-a.score);
  if(mode==='value'){
   const eligible=id==='text'?ordered.filter(r=>r.score>=MIN_LANGUAGE_SCORE):ordered;
@@ -32,7 +33,7 @@ export function selectComparisonRows(rows:BenchmarkRow[],mode:string,id:Board['i
   const free=eligible.filter(r=>{const offer=freeOffer(r.company,r.model,offers,id);if(!offer)return false;const key=modelKey(offer.company)+':'+modelKey(offer.model);if(seen.has(key))return false;seen.add(key);return true;}).slice(0,freeComparisonLimit(id));
   return mode==='value-free'?free.sort((a,b)=>(costPerScore(a,id)??Infinity)-(costPerScore(b,id)??Infinity)||b.score-a.score):free;
  }
- if(mode==='top')return ordered.slice(0,comparisonLimit(id));
+ if(mode==='top')return ordered.slice(0,topLimit??comparisonLimit(id));
  const seen=new Set<string>();
  return ordered.filter(r=>{const company=r.company.trim();if(!company||company==='Não informado'||seen.has(company)||(id!=='text'&&!core.includes(company)))return false;seen.add(company);return true;}).slice(0,companyComparisonLimit(id));
 }
