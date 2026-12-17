@@ -170,3 +170,7 @@ Compare no longer opens with a page heading. In Language & reasoning, models tha
 ## v1.8.1 — Align Haiku and Carbon rows with Artificial Analysis
 
 Claude Haiku 5.5 (max) and Gemini 4 Carbon (high) main rows now match their dropdown variants (Haiku 37 / US$1.87 per task, Carbon US$7.76 per task), and both models now follow live Artificial Analysis data instead of the pinned snapshot values.
+
+## v1.8.2 — No duplicated top variant in Compare dropdowns
+
+The collapsed/expanded top row now always carries its representative strength label (for example "GPT-6.3 Astra max"), and expanding lists only the remaining variants, so the top configuration is no longer repeated as its own sub-row. The data table follows the same rule.
