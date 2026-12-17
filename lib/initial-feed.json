@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "id": "Google:https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents",
-      "company": "Google",
-      "title": "Anunciado: ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-      "originalTitle": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
-      "excerpt": "Announcing ADK for Java 2.0: build production-ready Java AI agents with graph-based workflows, typed nodes, ClassifierNode, retries, human-in-the-loop, and Spring Boot.",
-      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents",
-      "date": "2026-12-16T12:00:00.000Z",
-      "category": "Empresas",
-      "important": true,
-      "topics": [
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre novidades da empresa. Entre os temas citados pela fonte: agentes e ferramentas.",
-      "newsKind": "Ecossistema"
-    },
-    {
       "id": "Google:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "company": "Google",
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -296,20 +280,6 @@
         "custos e preços"
       ],
       "summary": "Anúncio sobre voz, áudio e música. Entre os temas citados pela fonte: custos e preços.",
-      "newsKind": "Novo modelo"
-    },
-    {
-      "id": "Google:https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "company": "Google",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "originalTitle": "We're rolling out a new model training control for Search Services History.",
-      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "date": "2026-11-30T15:00:00.000Z",
-      "category": "Modelos",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da Google sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
     },
     {
@@ -864,7 +834,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 12,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "deepmind",
@@ -873,7 +843,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 10,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "google",
@@ -881,8 +851,8 @@
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "count": 3,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "count": 2,
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "google-gemini-models",
@@ -891,7 +861,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 7,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "google-innovation",
@@ -900,7 +870,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "google-dev",
@@ -908,8 +878,8 @@
       "name": "Google Developers · AI Studio e Antigravity",
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "count": 0,
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "google-aistudio",
@@ -918,7 +888,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 18,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "anthropic",
@@ -927,7 +897,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "anthropic-models",
@@ -936,7 +906,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "deepseek",
@@ -945,7 +915,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "xai",
@@ -954,7 +924,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-17T16:39:15.128Z",
+      "checkedAt": "2026-12-17T23:39:58.969Z",
       "error": "HTTP 403"
     },
     {
@@ -964,17 +934,16 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "z-ai",
       "company": "Z AI",
       "name": "Z.ai · GLM",
       "url": "https://www.zhipuai.cn/en/research",
-      "status": "error",
-      "count": 0,
-      "checkedAt": "2026-12-17T16:39:15.128Z",
-      "error": "fetch failed"
+      "status": "ok",
+      "count": 1,
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "bfl",
@@ -983,7 +952,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "runway",
@@ -992,7 +961,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 5,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "luma",
@@ -1001,7 +970,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "midjourney",
@@ -1010,7 +979,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-17T16:39:15.128Z",
+      "checkedAt": "2026-12-17T23:39:58.969Z",
       "error": "HTTP 403"
     },
     {
@@ -1020,7 +989,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "meta",
@@ -1029,7 +998,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     },
     {
       "id": "mistral",
@@ -1038,9 +1007,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-17T16:39:15.128Z"
+      "checkedAt": "2026-12-17T23:39:58.969Z"
     }
   ],
-  "fetchedAt": "2026-12-17T16:39:15.128Z",
-  "nextCheckAt": "2026-12-17T22:39:15.128Z"
+  "fetchedAt": "2026-12-17T23:39:58.969Z",
+  "nextCheckAt": "2026-12-18T05:39:58.969Z"
 }
