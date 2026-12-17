@@ -110,6 +110,20 @@
       "newsKind": "Novo modelo"
     },
     {
+      "id": "Runway:https://runwayml.com/changelog:Kling 4.5 Preview",
+      "company": "Runway",
+      "title": "Kling 4.5 Preview",
+      "originalTitle": "Kling 4.5 Preview",
+      "excerpt": "Kling 4.5 Preview is now available across Runway, bringing improved character consistency within videos and the ability to draft-then-enhance your generations.",
+      "url": "https://runwayml.com/changelog",
+      "date": "2026-12-15T12:00:00.000Z",
+      "category": "Vídeo",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Runway sobre geração e edição de vídeo. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Novo modelo"
+    },
+    {
       "id": "OpenAI:https://openai.com/index/introducing-gpt-6-3-astra",
       "company": "OpenAI",
       "title": "Conheça GPT‑6.3 Astra",
@@ -908,7 +922,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 13,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "deepmind",
@@ -917,7 +931,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 10,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "google",
@@ -926,7 +940,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 3,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "google-gemini-models",
@@ -935,7 +949,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 8,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "google-innovation",
@@ -944,7 +958,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "google-dev",
@@ -953,7 +967,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "google-aistudio",
@@ -962,7 +976,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 18,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "anthropic",
@@ -971,7 +985,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "anthropic-models",
@@ -980,7 +994,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "deepseek",
@@ -989,7 +1003,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "xai",
@@ -998,7 +1012,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-16T19:56:25.379Z",
+      "checkedAt": "2026-12-17T01:26:54.846Z",
       "error": "HTTP 403"
     },
     {
@@ -1008,7 +1022,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "z-ai",
@@ -1017,7 +1031,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "bfl",
@@ -1026,7 +1040,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "runway",
@@ -1034,8 +1048,8 @@
       "name": "Runway Changelog",
       "url": "https://runwayml.com/changelog",
       "status": "ok",
-      "count": 4,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "count": 5,
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "luma",
@@ -1044,7 +1058,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "midjourney",
@@ -1053,7 +1067,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-16T19:56:25.379Z",
+      "checkedAt": "2026-12-17T01:26:54.846Z",
       "error": "HTTP 403"
     },
     {
@@ -1063,7 +1077,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "meta",
@@ -1072,7 +1086,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 3,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     },
     {
       "id": "mistral",
@@ -1081,9 +1095,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-16T19:56:25.379Z"
+      "checkedAt": "2026-12-17T01:26:54.846Z"
     }
   ],
-  "fetchedAt": "2026-12-16T19:56:25.379Z",
-  "nextCheckAt": "2026-12-17T01:56:25.379Z"
+  "fetchedAt": "2026-12-17T01:26:54.846Z",
+  "nextCheckAt": "2026-12-17T07:26:54.846Z"
 }
