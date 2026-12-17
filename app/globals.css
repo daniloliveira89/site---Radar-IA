@@ -112,6 +112,19 @@ body { line-height:1.5; }
 .score-range { margin-left:4px; letter-spacing:0; font-size:9px; font-weight:500; }
 .score-chart-value th:last-child, .score-ratio { text-align:right; }
 .score-ratio { font-size:12px; font-weight:650; }
+.score-variant-label { color:var(--muted); font-size:12px; font-weight:500; white-space:nowrap; }
+.score-variant-toggle { display:inline-flex; align-items:center; justify-content:center; width:22px; height:22px; margin:-4px 0; border-radius:6px; color:var(--muted); flex:none; }
+.score-variant-toggle:hover { background:var(--soft); color:var(--green); }
+.score-variant-toggle svg { transition:transform .18s ease; }
+.score-variant-toggle.is-open svg { transform:rotate(180deg); }
+.score-chart tbody tr.score-row-expanded > * { border-bottom-color:transparent; }
+.score-chart tbody tr.score-variant-row { background:color-mix(in srgb, var(--side) 55%, transparent); }
+.score-chart tbody tr.score-variant-row:hover { background:var(--side); }
+.score-variant-model { padding-left:54px; }
+.score-variant-row .score-meter strong { font-weight:550; color:var(--muted); }
+.score-variant-row .score-ratio { font-weight:550; color:var(--muted); }
+.benchmark-table tr.score-variant-row td { color:var(--muted); }
+.benchmark-table tr.score-variant-row td:first-child { padding-left:26px; }
 .score-sr-only { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 @media(max-width:700px){ .score-chart th, .score-chart td { padding:9px 10px; } }
 

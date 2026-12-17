@@ -15,7 +15,34 @@
           "score": 65,
           "costUSD": 26.54,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max with fallback",
+              "score": 65,
+              "costUSD": 26.5386
+            },
+            {
+              "label": "xhigh with fallback",
+              "score": 62,
+              "costUSD": 14.8286
+            },
+            {
+              "label": "high with fallback",
+              "score": 62,
+              "costUSD": 9.0784
+            },
+            {
+              "label": "medium with fallback",
+              "score": 56,
+              "costUSD": 3.8026
+            },
+            {
+              "label": "low with fallback",
+              "score": 54,
+              "costUSD": 3.0972
+            }
+          ]
         },
         {
           "model": "GPT-6.3 Astra (max)",
@@ -23,7 +50,39 @@
           "score": 64,
           "costUSD": 6.13,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 64,
+              "costUSD": 6.1309
+            },
+            {
+              "label": "persistent",
+              "score": 63,
+              "costUSD": 18.534
+            },
+            {
+              "label": "xhigh",
+              "score": 62,
+              "costUSD": 2.7371
+            },
+            {
+              "label": "high",
+              "score": 61,
+              "costUSD": 1.951
+            },
+            {
+              "label": "medium",
+              "score": 57,
+              "costUSD": 1.0136
+            },
+            {
+              "label": "low",
+              "score": 43,
+              "costUSD": 0.3854
+            }
+          ]
         },
         {
           "model": "Gemini 4 Neon (xhigh)",
@@ -31,7 +90,29 @@
           "score": 62,
           "costUSD": 6.44,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "xhigh",
+              "score": 62,
+              "costUSD": 6.4448
+            },
+            {
+              "label": "high",
+              "score": 60,
+              "costUSD": 3.7427
+            },
+            {
+              "label": "medium",
+              "score": 55,
+              "costUSD": 1.9046
+            },
+            {
+              "label": "low",
+              "score": 44,
+              "costUSD": 0.8819
+            }
+          ]
         },
         {
           "model": "GPT-6.2 Astra (max)",
@@ -47,7 +128,24 @@
           "score": 60,
           "costUSD": 5.48,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "high",
+              "score": 60,
+              "costUSD": 7.7555
+            },
+            {
+              "label": "medium",
+              "score": 58,
+              "costUSD": 6.5858
+            },
+            {
+              "label": "low",
+              "score": 54,
+              "costUSD": 7.1866
+            }
+          ]
         },
         {
           "model": "Claude Opus 5.5 (max with fallback)",
@@ -55,7 +153,34 @@
           "score": 59,
           "costUSD": 10.04,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max with fallback",
+              "score": 59,
+              "costUSD": 10.0364
+            },
+            {
+              "label": "xhigh with fallback",
+              "score": 58,
+              "costUSD": 6.0472
+            },
+            {
+              "label": "high with fallback",
+              "score": 52,
+              "costUSD": 3.4647
+            },
+            {
+              "label": "medium with fallback",
+              "score": 48,
+              "costUSD": 2.4511
+            },
+            {
+              "label": "low with fallback",
+              "score": 35,
+              "costUSD": 0.9755
+            }
+          ]
         },
         {
           "model": "GPT-6.2 Sol (max)",
@@ -63,7 +188,34 @@
           "score": 57,
           "costUSD": 1.01,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 57,
+              "costUSD": 1.0144
+            },
+            {
+              "label": "xhigh",
+              "score": 56,
+              "costUSD": 0.648
+            },
+            {
+              "label": "high",
+              "score": 55,
+              "costUSD": 0.5636
+            },
+            {
+              "label": "medium",
+              "score": 52,
+              "costUSD": 0.4061
+            },
+            {
+              "label": "low",
+              "score": 41,
+              "costUSD": 0.1836
+            }
+          ]
         },
         {
           "model": "GPT-6 Astra (max)",
@@ -79,7 +231,34 @@
           "score": 55,
           "costUSD": 10.02,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max with fallback",
+              "score": 55,
+              "costUSD": 10.0206
+            },
+            {
+              "label": "xhigh with fallback",
+              "score": 50,
+              "costUSD": 4.092
+            },
+            {
+              "label": "high with fallback",
+              "score": 41,
+              "costUSD": 1.6361
+            },
+            {
+              "label": "medium with fallback",
+              "score": 31,
+              "costUSD": 0.7807
+            },
+            {
+              "label": "low with fallback",
+              "score": 26,
+              "costUSD": 0.5113
+            }
+          ]
         },
         {
           "model": "GPT-6.1 Sol (max)",
@@ -95,7 +274,29 @@
           "score": 54,
           "costUSD": 3.16,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "xhigh",
+              "score": 54,
+              "costUSD": 3.1602
+            },
+            {
+              "label": "high",
+              "score": 51,
+              "costUSD": 1.8733
+            },
+            {
+              "label": "medium",
+              "score": 41,
+              "costUSD": 0.798
+            },
+            {
+              "label": "low",
+              "score": 27,
+              "costUSD": 0.3674
+            }
+          ]
         },
         {
           "model": "Amazon Nova Premier (high)",
@@ -111,7 +312,39 @@
           "score": 51,
           "costUSD": 0.96,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 51,
+              "costUSD": 0.9611
+            },
+            {
+              "label": "xhigh",
+              "score": 45,
+              "costUSD": 0.4007
+            },
+            {
+              "label": "high",
+              "score": 43,
+              "costUSD": 0.2593
+            },
+            {
+              "label": "medium",
+              "score": 38,
+              "costUSD": 0.1688
+            },
+            {
+              "label": "non-reasoning",
+              "score": 30,
+              "costUSD": 0.2259
+            },
+            {
+              "label": "low",
+              "score": 29,
+              "costUSD": 0.0713
+            }
+          ]
         },
         {
           "model": "Gemini 4 Argon (high)",
@@ -119,7 +352,19 @@
           "score": 51,
           "costUSD": 7.06,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "high",
+              "score": 51,
+              "costUSD": 7.0616
+            },
+            {
+              "label": "medium",
+              "score": 48,
+              "costUSD": 8.6292
+            }
+          ]
         },
         {
           "model": "Muse Wonder Full (max)",
@@ -139,7 +384,34 @@
           "score": 47,
           "costUSD": 1.74,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 47,
+              "costUSD": 1.7373
+            },
+            {
+              "label": "xhigh",
+              "score": 42,
+              "costUSD": 1.8076
+            },
+            {
+              "label": "medium",
+              "score": 41,
+              "costUSD": 1.432
+            },
+            {
+              "label": "high",
+              "score": 40,
+              "costUSD": 1.5688
+            },
+            {
+              "label": "low",
+              "score": 40,
+              "costUSD": 1.3215
+            }
+          ]
         },
         {
           "model": "MiniMax-M4",
@@ -163,7 +435,19 @@
           "score": 44,
           "costUSD": 6.95,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 44,
+              "costUSD": 6.952
+            },
+            {
+              "label": "high",
+              "score": 41,
+              "costUSD": 4.5605
+            }
+          ]
         },
         {
           "model": "Qwen4 Max",
@@ -179,7 +463,24 @@
           "score": 42,
           "costUSD": 5.08,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 42,
+              "costUSD": 5.0825
+            },
+            {
+              "label": "high",
+              "score": 36,
+              "costUSD": 3.3018
+            },
+            {
+              "label": "low",
+              "score": 31,
+              "costUSD": 2.7139
+            }
+          ]
         },
         {
           "model": "Amazon Nova Pro (high)",
@@ -251,7 +552,34 @@
           "score": 36,
           "costUSD": 0.41,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 37,
+              "costUSD": 1.8652
+            },
+            {
+              "label": "xhigh",
+              "score": 35,
+              "costUSD": 1.0924
+            },
+            {
+              "label": "high",
+              "score": 30,
+              "costUSD": 0.6613
+            },
+            {
+              "label": "medium",
+              "score": 25,
+              "costUSD": 0.3443
+            },
+            {
+              "label": "low",
+              "score": 19,
+              "costUSD": 0.1247
+            }
+          ]
         },
         {
           "model": "Muse Ember (max)",
@@ -267,7 +595,24 @@
           "score": 35,
           "costUSD": 12.43,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "xhigh",
+              "score": 35,
+              "costUSD": 12.4254
+            },
+            {
+              "label": "high",
+              "score": 35,
+              "costUSD": 9.391
+            },
+            {
+              "label": "low",
+              "score": 31,
+              "costUSD": 3.7188
+            }
+          ]
         },
         {
           "model": "Tencent Hy4",
@@ -413,7 +758,39 @@
           "score": 28,
           "costUSD": 0.2,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 28,
+              "costUSD": 0.2038
+            },
+            {
+              "label": "xhigh",
+              "score": 23,
+              "costUSD": 0.135
+            },
+            {
+              "label": "high",
+              "score": 21,
+              "costUSD": 0.0845
+            },
+            {
+              "label": "medium",
+              "score": 18,
+              "costUSD": 0.0459
+            },
+            {
+              "label": "low",
+              "score": 10,
+              "costUSD": 0.0056
+            },
+            {
+              "label": "non-reasoning",
+              "score": 9,
+              "costUSD": 0.0985
+            }
+          ]
         },
         {
           "model": "GLM-5.3-Flash (max)",
@@ -453,7 +830,19 @@
           "score": 26,
           "costUSD": 2.06,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "high",
+              "score": 26,
+              "costUSD": 2.0617
+            },
+            {
+              "label": "medium",
+              "score": 23,
+              "costUSD": 1.4121
+            }
+          ]
         },
         {
           "model": "Phi-4-mini",
@@ -477,7 +866,29 @@
           "score": 25,
           "costUSD": 0.55,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "xhigh",
+              "score": 25,
+              "costUSD": 0.5523
+            },
+            {
+              "label": "high",
+              "score": 23,
+              "costUSD": 0.4118
+            },
+            {
+              "label": "low",
+              "score": 23,
+              "costUSD": 0.3864
+            },
+            {
+              "label": "non-reasoning",
+              "score": 14,
+              "costUSD": 0.6499
+            }
+          ]
         },
         {
           "model": "Jamba 1.5 Mini",
@@ -531,7 +942,24 @@
           "score": 23,
           "costUSD": 1.77,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 23,
+              "costUSD": 1.7691
+            },
+            {
+              "label": "high",
+              "score": 21,
+              "costUSD": 0.8485
+            },
+            {
+              "label": "non-reasoning",
+              "score": 13,
+              "costUSD": 0.977
+            }
+          ]
         },
         {
           "model": "Nanbeige4.3-33B",
@@ -633,7 +1061,19 @@
           "score": 13,
           "costUSD": 1.35,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "xhigh",
+              "score": 13,
+              "costUSD": 1.352
+            },
+            {
+              "label": "high",
+              "score": 11,
+              "costUSD": 0.617
+            }
+          ]
         },
         {
           "model": "Inkling Small",

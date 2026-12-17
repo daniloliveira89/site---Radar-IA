@@ -161,3 +161,8 @@ EQ-Bench displays readable model names in the chart and table, keeping the sourc
 ## v1.7.3 — Creative Writing cost filters
 
 EQ-Bench adds Cost per score and Cost per score Free with the existing red/yellow rules and Hide red models. Its benchmark scores stay separate from prices; a 50:50 mix of input and output tokens uses the exact standard OpenRouter route per million tokens, divided by the EQ-Bench score. Missing prices remain unpriced. Chat allowances do not turn a paid API into a zero-priced API. Grok 4.7 is marked paid; GLM-5.3 shows the user's reported free chat access separately from paid API pricing.
+
+
+## v1.8.0 — Model strength variants in Compare
+
+Compare no longer opens with a page heading. In Language & reasoning, models that Artificial Analysis evaluates at several reasoning strengths (low, medium, high, xhigh, max, persistent…) now expand inline, AA-style: the collapsed row shows the base name with its representative variant in gray and a chevron, and expanding lists every variant with its own score bar and, in cost modes, its own cost per task and cost per score. Several models can stay open at once. Variant scores and costs come from the same Artificial Analysis page collection as the main table; models with a single evaluated configuration keep a plain row, and other boards are unchanged.
