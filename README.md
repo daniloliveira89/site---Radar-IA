@@ -190,3 +190,7 @@ The top header bar is gone. The language switcher and light/dark theme toggle no
 ## v1.8.6 — Regional rollouts filtered from News
 
 Country-by-country availability announcements (for example "Muse is Now in India") no longer enter the news feed; only global and initial launches are kept. Europe/EU and US launches still count as initial.
+
+## v1.8.7 — Variant dropdowns in Arena and Creative Writing
+
+Arena (text) and Creative Writing list each reasoning strength as its own row; those rows now collapse into one representative row with a dropdown showing the other strengths and their exact Arena scores (28 models in each). Image/video boards keep separate configuration rows, as their sources publish no hidden strength variants.

@@ -43,8 +43,42 @@ export function parseArena(html:string,id:Board['id'],scope='English'):{rows:Ben
  }
  if(rows.length<3)throw Error('Arena results unavailable');
  const date=html.match(/<time\b[^>]*datetime="([^"]+)"/i)?.[1];
- return {rows:rows.sort((a,b)=>b.score-a.score),...(date&&Number.isFinite(Date.parse(date))?{publishedAt:date}:{})};
+ const sorted=rows.sort((a,b)=>b.score-a.score);
+ return {rows:id==='text'?groupStrengthVariants(sorted):sorted,...(date&&Number.isFinite(Date.parse(date))?{publishedAt:date}:{})};
 }
+
+// Arena lists each reasoning strength as its own row (for example
+// "Claude Opus 4.6 (High)" next to plain "Claude Opus 4.6"). Collapse those
+// into one representative row with a variant dropdown, AA-style. Only group
+// when a strength label is present: dated or quantized suffixes alone are
+// different model versions, not strengths, and stay as separate rows.
+const STRENGTH=/\b(max|xhigh|high|medium|low|minimal|thinking|non-thinking|reasoning|non-reasoning|instant)\b/i;
+export function groupStrengthVariants(rows:BenchmarkRow[]):BenchmarkRow[]{
+ const groups=new Map<string,BenchmarkRow[]>();
+ for(const row of rows){
+  const base=row.model.replace(/\s*\([^()]*\)\s*$/,'').trim();
+  const group=groups.get(base.toLowerCase())??[];group.push(row);groups.set(base.toLowerCase(),group);
+ }
+ const collapsed=new Set<BenchmarkRow>();
+ for(const group of groups.values()){
+  if(group.length<2)continue;
+  const suffix=(r:BenchmarkRow)=>r.model.match(/\(([^()]*)\)\s*$/)?.[1]||'';
+  if(!group.some(r=>STRENGTH.test(suffix(r))))continue;
+  if(group.some(r=>/\b(?:nvfp4|bf16|fp8|fp16|int4|int8)\b/i.test(suffix(r))))continue;
+  const sorted=[...group].sort((a,b)=>b.score-a.score);
+  const labels=new Map<string,number>();
+  const variants=sorted.map(r=>{
+   let label=(suffix(r).match(STRENGTH)?.[1]||'default').toLowerCase();
+   const seen=labels.get(label)??0;labels.set(label,seen+1);
+   if(seen)label=`${label} · ${suffix(r).toLowerCase()}`;
+   return {label,score:r.score,...(r.costUSD!==undefined?{costUSD:r.costUSD}:{})};
+  });
+  sorted[0].variants=variants;
+  for(const r of sorted.slice(1))collapsed.add(r);
+ }
+ return rows.filter(r=>!collapsed.has(r));
+}
+
 async function collectArenaBoard(config:(typeof ARENA_CONFIG)[number]|typeof CREATIVE_WRITING_CONFIG,old?:Board):Promise<Board>{
   try{
    const r=await fetch(config.source,{signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('Arena unavailable');

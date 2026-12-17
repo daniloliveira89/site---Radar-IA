@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {parseArena,collectArena,collectCreativeWriting,parseArenaPrice,CREATIVE_WRITING_CONFIG} from '../lib/arena.ts';
+import {parseArena,collectArena,collectCreativeWriting,parseArenaPrice,groupStrengthVariants,CREATIVE_WRITING_CONFIG} from '../lib/arena.ts';
 import {selectComparisonRows} from '../lib/benchmark-selection.ts';
 import {costPerScore} from '../lib/benchmark-value.ts';
 import {freeOffer,initialFreeAccess} from '../lib/free-access.ts';
@@ -55,4 +55,25 @@ test('Arena text reference uses its own 50:50 per-million prices and rejects unk
 });
 test('Arena cost filters use their own candidate group, preserve missing costs and only admit verified free models',()=>{
  for(const b of snapshot.arenas){for(const mode of ['value','value-free']){const rows=selectComparisonRows(b.rows,mode,b.id);assert(rows.every(r=>b.rows.includes(r)));if(mode==='value')assert.equal(rows.length,b.id==='text'?20:10);else assert(rows.every(r=>freeOffer(r.company,r.model,initialFreeAccess.offers,b.id)));for(const [i,r] of rows.entries())if(i)assert((costPerScore(rows[i-1],b.id)??Infinity)<=(costPerScore(r,b.id)??Infinity));}}
+});
+
+test('arena strength rows collapse into variant dropdowns',()=>{
+ const row=(model,score,costUSD)=>({model,company:'X',score,preview:false,...(costUSD!==undefined?{costUSD,costUnit:'1m-tokens'}:{})});
+ const rows=groupStrengthVariants([
+  row('Claude Opus 4.6 (High)',1513,15),row('Claude Opus 4.6',1506,15),
+  row('Claude Opus 5 (Max)',1473,15),row('Claude Opus 5 (High)',1471,15),
+  row('Model (2507)',1400),row('Model (2506)',1390),
+  row('Gemini 4 Argon (High)',1523,6),
+ ]);
+ assert.equal(rows.length,5);
+ assert.deepEqual(rows[0].variants,[{label:'high',score:1513,costUSD:15},{label:'default',score:1506,costUSD:15}]);
+ assert.deepEqual(rows[1].variants.map(v=>v.label),['max','high']);
+ assert.equal(rows[2].variants,undefined);
+ assert.equal(rows.at(-1).variants,undefined);
+ const arena=snapshot.arenas[0],creative=snapshot.creativeWriting;
+ for(const board of [arena,creative]){
+  const dropdowns=board.rows.filter(r=>r.variants&&r.variants.length>1);
+  assert(dropdowns.length>=20,board.title);
+  for(const r of dropdowns)assert.equal(r.variants[0].score,r.score,r.model);
+ }
 });
