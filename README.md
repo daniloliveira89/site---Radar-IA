@@ -182,3 +182,7 @@ The Top results view in Language & reasoning now ranks 20 models instead of 15.
 ## v1.8.4 — Image generation ranks the Top 15
 
 The Top results view in Image generation now ranks 15 models instead of 20.
+
+## v1.8.5 — Header removed, preferences in the sidebar
+
+The top header bar is gone. The language switcher and light/dark theme toggle now sit in the sidebar, right below Sources (on mobile, inside the menu drawer, opened by a floating menu button).
