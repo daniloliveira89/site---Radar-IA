@@ -166,3 +166,7 @@ EQ-Bench adds Cost per score and Cost per score Free with the existing red/yello
 ## v1.8.0 — Model strength variants in Compare
 
 Compare no longer opens with a page heading. In Language & reasoning, models that Artificial Analysis evaluates at several reasoning strengths (low, medium, high, xhigh, max, persistent…) now expand inline, AA-style: the collapsed row shows the base name with its representative variant in gray and a chevron, and expanding lists every variant with its own score bar and, in cost modes, its own cost per task and cost per score. Several models can stay open at once. Variant scores and costs come from the same Artificial Analysis page collection as the main table; models with a single evaluated configuration keep a plain row, and other boards are unchanged.
+
+## v1.8.1 — Align Haiku and Carbon rows with Artificial Analysis
+
+Claude Haiku 5.5 (max) and Gemini 4 Carbon (high) main rows now match their dropdown variants (Haiku 37 / US$1.87 per task, Carbon US$7.76 per task), and both models now follow live Artificial Analysis data instead of the pinned snapshot values.

@@ -126,7 +126,7 @@
           "model": "Gemini 4 Carbon (high)",
           "company": "Google",
           "score": 60,
-          "costUSD": 5.48,
+          "costUSD": 7.76,
           "costUnit": "task",
           "preview": false,
           "variants": [
@@ -549,8 +549,8 @@
         {
           "model": "Claude Haiku 5.5 (max)",
           "company": "Anthropic",
-          "score": 36,
-          "costUSD": 0.41,
+          "score": 37,
+          "costUSD": 1.87,
           "costUnit": "task",
           "preview": false,
           "variants": [

@@ -93,3 +93,13 @@ test('published snapshot ships variants for multi-strength models',()=>{
  // No other board carries variants.
  for(const board of data.boards.filter(b=>b.id!=='text'))assert(board.rows.every(r=>r.variants===undefined));
 });
+
+test('snapshot main rows agree with their representative variant',()=>{
+ const data=JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json',import.meta.url)));
+ const text=data.boards.find(b=>b.id==='text');
+ for(const row of text.rows.filter(r=>r.variants&&r.variants.length)){
+  const top=row.variants[0];
+  assert.equal(row.score,top.score,`${row.model} score matches ${top.label} variant`);
+  if(row.costUSD!==undefined&&top.costUSD!==undefined)assert(Math.abs(row.costUSD-top.costUSD)<=0.01,`${row.model} cost matches ${top.label} variant`);
+ }
+});
