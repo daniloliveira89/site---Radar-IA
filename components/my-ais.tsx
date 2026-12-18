@@ -1,7 +1,8 @@
 'use client';
 import {useMemo,useState} from 'react';
 import {Search,X,ArrowUpRight,Sparkles,Cpu,Terminal,Check,Info,Zap,ExternalLink} from 'lucide-react';
-import {MY_ACCOUNTS,findLatestProviderRelease,type MyAccount} from '../lib/my-ais';
+import {MY_ACCOUNTS,findLatestProviderRelease,findUnsyncedFrontierModels,type MyAccount} from '../lib/my-ais';
+import initialBenchmarks from '../lib/initial-benchmarks.json';
 import type {Feed} from '../lib/feed';
 import Brand from './brand';
 import {useLanguage} from './language';
@@ -41,6 +42,7 @@ export default function MyAIs({feed}:{feed?:Feed}){
   },[query,filter]);
 
   const totalModels=useMemo(()=>MY_ACCOUNTS.reduce((sum,acc)=>sum+acc.models.length,0),[]);
+  const unsyncedFrontier=useMemo(()=>findUnsyncedFrontierModels(initialBenchmarks as never),[]);
 
   return (
     <section className="my-ais-panel" aria-label={t('My AIs and accounts','Minhas IAs e contas')}>
@@ -64,6 +66,23 @@ export default function MyAIs({feed}:{feed?:Feed}){
           </div>
         </div>
       </div>
+
+      {unsyncedFrontier.length>0&&(
+        <div className="frontier-sync-strip" role="status">
+          <h3><Zap size={14}/>{t('New frontier models in the latest collection','Novos modelos de fronteira na coleta mais recente')}</h3>
+          <p>{t('Auto-detected from the latest Artificial Analysis collection'+(unsyncedFrontier[0].checkedAt?' ('+clock(unsyncedFrontier[0].checkedAt)+', Brasília)':'')+'. These models belong to your providers but are not curated in the accounts below yet.','Detectados automaticamente na coleta mais recente da Artificial Analysis'+(unsyncedFrontier[0].checkedAt?' ('+clock(unsyncedFrontier[0].checkedAt)+', horário de Brasília)':'')+'. Estes modelos são dos seus provedores, mas ainda não foram incluídos nas contas abaixo.')}</p>
+          <div className="frontier-sync-list">
+            {unsyncedFrontier.map(m=>(
+              <a key={m.model} className="frontier-sync-chip" href={m.source} target="_blank" rel="noopener noreferrer" title={t('Open Artificial Analysis','Abrir Artificial Analysis')}>
+                <Brand name={m.company} small/>
+                <span>{m.model}</span>
+                <span className="sync-company">{m.company}</span>
+                <span className="score-val">{m.score} Index</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="my-ais-toolbar">
         <div className="my-ais-filter-group" role="group" aria-label={t('Filter accounts','Filtrar contas')}>

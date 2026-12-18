@@ -198,3 +198,7 @@ Arena (text) and Creative Writing list each reasoning strength as its own row; t
 ## v1.8.8 — Gemini Helium and live variant consistency
 
 Gemini Helium headlines from Google's official blog and AI Studio changelog are accepted as model launches and enter the News feed. Live Artificial Analysis rows no longer inherit stale variant data or pinned scores that disagreed with their dropdown variants, so main rows and representative variants stay in sync.
+
+## v1.8.9 — Wider model column, new palette, My AIs auto-sync
+
+The Company · Access column starts further right so full model names are no longer cut off in Compare. The palette is now violet/indigo-led with cyan, amber, and rose details; green is reserved for free-access and owned-plan details. Gemini Helium is curated in My AIs (Gemini Web and Google AI Studio) and ranked in My AI Ranking, and both sections now surface any new frontier model from the latest collection automatically until it is curated, so launches cannot pass unnoticed again.

@@ -73,6 +73,13 @@ export const MY_ACCOUNTS: MyAccount[] = [
         badge: 'Neon High · Multiagente'
       },
       {
+        name: 'Gemini Helium',
+        descriptionPt: 'Lançado em 18/12/2026 (55 AA Index em xhigh): inteligência de ponta com velocidade e eficiência para cargas de alto volume, subagentes paralelos e tarefas do dia a dia, janela de contexto unificada de 1M tokens e cinco níveis de thinking (minimal a xhigh). Sucedendo o Gemini 4 Hydrogen, com disponibilidade geral nas camadas gratuita e paga do AI Studio e da Gemini API.',
+        descriptionEn: 'Launched 12/18/2026 (55 AA Index at xhigh): best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and everyday tasks, a unified 1M-token context window, and five thinking levels (minimal to xhigh). Succeeding Gemini 4 Hydrogen, generally available on the free and paid tiers of AI Studio and the Gemini API.',
+        isLatest: true,
+        badge: 'Novo · 55 Index · GA'
+      },
+      {
         name: 'Gemini 4 Argon',
         descriptionPt: 'Modelo heavy-duty (51 AA Index · 1315 Elo Web Design) para raciocínio analítico profundo, matemática, ciências e fluxos agênticos complexos.',
         descriptionEn: 'Heavy-duty model (51 AA Index · 1315 Web Design Elo) for deep analytical reasoning, mathematics, science, and complex agentic workflows.',
@@ -144,6 +151,13 @@ export const MY_ACCOUNTS: MyAccount[] = [
         descriptionEn: 'Workhorse model up to 2.5x faster than 3.8 Flash, high capacity and throughput in the API, xhigh thinking and unified 1M context.',
         isLatest: true,
         badge: 'Alta Velocidade · GA'
+      },
+      {
+        name: 'Gemini Helium (gemini-helium)',
+        descriptionPt: 'Novo modelo (55 AA Index em xhigh), disponibilidade geral nas camadas gratuita e paga do AI Studio e da Gemini API (Interactions API e generateContent): inteligência de ponta com velocidade e eficiência para alto volume, subagentes paralelos, uso de computador, código e tarefas complexas do dia a dia; contexto unificado de 1M, cinco níveis de thinking e processamento de vídeo padrão automático.',
+        descriptionEn: 'New model (55 AA Index at xhigh), generally available on the free and paid tiers of AI Studio and the Gemini API (Interactions API and generateContent): best-in-class intelligence with speed and efficiency for high volume, parallel subagents, computer use, coding, and complex everyday tasks; unified 1M context, five thinking levels, and default automatic video processing.',
+        isLatest: true,
+        badge: 'Novo · GA · 55 Index'
       },
       {
         name: 'Orchestrator (Tool Retrieval & Multi-Agent)',
@@ -760,11 +774,51 @@ export const MY_ACCOUNTS: MyAccount[] = [
   }
 ];
 
+export type UnsyncedFrontierModel = {model:string;company:string;score:number;costUSD?:number;checkedAt?:string;source:string};
+
+export const frontierModelKey = (model:string) => model.replace(/\s*\([^()]*\)\s*$/,'').trim().toLowerCase().replace(/[^a-z0-9]/g,'');
+
+// Frontier models from the latest AA text collection that belong to a provider the
+// user has an account for, but are not yet curated in MY_ACCOUNTS. Shown in the UI
+// as an auto-sync notice so a new launch can never pass silently unnoticed.
+export function findUnsyncedFrontierModels(benchmarks?:Benchmarks|null,minScore=50,limit=6):UnsyncedFrontierModel[]{
+  const board=benchmarks?.boards?.find(b=>b.id==='text'&&b.evaluation!=='arena'&&b.evaluation!=='eq-bench');
+  if(!board?.rows?.length)return [];
+  const providerKeys=new Set<string>();
+  for(const acc of MY_ACCOUNTS){
+    const key=acc.company.toLowerCase().trim();
+    providerKeys.add(key);
+    if(key==='claude')providerKeys.add('anthropic');
+  }
+  const known=new Set<string>();
+  for(const acc of MY_ACCOUNTS){
+    for(const name of [...acc.models.map(m=>m.name),...acc.antigravity.models,...acc.codex.models])known.add(frontierModelKey(name));
+  }
+  const isKnown=(rowModel:string)=>{
+    const key=frontierModelKey(rowModel);
+    if(!key)return true;
+    for(const k of known){if(k===key||k.startsWith(key)||key.startsWith(k))return true;}
+    return false;
+  };
+  const byKey=new Map<string,UnsyncedFrontierModel>();
+  for(const row of board.rows){
+    if(!providerKeys.has(row.company.toLowerCase().trim()))continue;
+    if(row.score<minScore||isKnown(row.model))continue;
+    const base=row.model.replace(/\s*\([^()]*\)\s*$/,'').trim();
+    const key=frontierModelKey(base);
+    const prev=byKey.get(key);
+    if(prev&&prev.score>=row.score)continue;
+    byKey.set(key,{model:base,company:row.company,score:row.score,...(row.costUSD!==undefined?{costUSD:row.costUSD}:{}),...(board.checkedAt?{checkedAt:board.checkedAt}:{}),source:board.source});
+  }
+  return [...byKey.values()].sort((a,b)=>b.score-a.score).slice(0,limit);
+}
+
 export function hasUserPaidModel(company: string, model: string): string | null {
   const c = company.toLowerCase();
   const m = model.toLowerCase();
 
   if (c === 'google') {
+    if (/\bgemini\s*helium\b/.test(m)) return 'AI Pro Education · Google AI Studio';
     if (/\bgemini\s*4\s*(neon|carbon|hydrogen|argon)\b/.test(m)) return 'AI Pro Education · Antigravity';
     if (/\bgemini\s*(3\.8\s*flash|2\.5\s*pro|3\.1\s*pro)\b/.test(m)) return 'AI Pro Education';
     if (/\b(gemini\s*omni(?:\s*flash)?\s*1\.2|veo\s*(?:3\.1|2)|nano\s*banana\s*(?:pro|3)|imagen\s*3)\b/.test(m)) return 'AI Pro Education · Google Flow';
@@ -795,7 +849,7 @@ export function findLatestProviderRelease(company: string, feed?: Feed | null, b
       }
     }
     if (accountId === 'google-ai-studio') {
-      const studioArticle = feed.articles.find(a => a.company === company && (a.url.includes('ai.google.dev') || a.url.includes('aistudio') || /neon|carbon|hydrogen|argon|orchestrator/i.test(a.originalTitle)));
+      const studioArticle = feed.articles.find(a => a.company === company && (a.url.includes('ai.google.dev') || a.url.includes('aistudio') || /neon|carbon|hydrogen|argon|helium|orchestrator/i.test(a.originalTitle)));
       if (studioArticle) {
         return {
           modelName: studioArticle.title,

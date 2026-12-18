@@ -2,6 +2,8 @@
 import {useMemo,useState} from 'react';
 import {Trophy,Search,X,ArrowUpRight,Crown,Medal,Sparkles,Terminal,Zap,Check,Code2,Palette,FileText,Globe,Layers,Cpu,Atom,ShieldCheck,Video,Clapperboard} from 'lucide-react';
 import {RANKING_CATEGORIES,RANKED_AIS,type RankingCategory,type RankedAI} from '../lib/my-ranking';
+import {findUnsyncedFrontierModels,frontierModelKey} from '../lib/my-ais';
+import initialBenchmarks from '../lib/initial-benchmarks.json';
 import Brand from './brand';
 import {useLanguage} from './language';
 
@@ -43,6 +45,8 @@ export default function MyRanking(){
       return searchable.includes(q);
     });
   },[selectedCategory,variantFilter,query]);
+
+  const pendingFrontier=useMemo(()=>findUnsyncedFrontierModels(initialBenchmarks as never).filter(m=>!RANKED_AIS.some(r=>frontierModelKey(r.model)===frontierModelKey(m.model))),[]);
 
   const categoryGroups=useMemo(()=>{
     const groups:Record<string,RankedAI[]>={};
@@ -173,6 +177,23 @@ export default function MyRanking(){
           {query&&<button aria-label={t('Clear search','Limpar busca')} onClick={()=>setQuery('')}><X size={15}/></button>}
         </label>
       </div>
+
+      {pendingFrontier.length>0&&(
+        <div className="frontier-sync-strip" role="status">
+          <h3><Zap size={14}/>{t('Detected in the latest collection, awaiting ranking','Detectados na coleta mais recente, aguardando posicionamento no ranking')}</h3>
+          <p>{t('These frontier models from your providers appeared in the latest Artificial Analysis collection but are not positioned in the ranking below yet.','Estes modelos de fronteira dos seus provedores apareceram na coleta mais recente da Artificial Analysis, mas ainda não foram posicionados no ranking abaixo.')}</p>
+          <div className="frontier-sync-list">
+            {pendingFrontier.map(m=>(
+              <a key={m.model} className="frontier-sync-chip" href={m.source} target="_blank" rel="noopener noreferrer" title={t('Open Artificial Analysis','Abrir Artificial Analysis')}>
+                <Brand name={m.company} small/>
+                <span>{m.model}</span>
+                <span className="sync-company">{m.company}</span>
+                <span className="score-val">{m.score} Index</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
 
       {Object.keys(categoryGroups).length>0 ? (
         <div className="ranking-groups-container">

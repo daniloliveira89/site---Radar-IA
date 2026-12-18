@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {MY_ACCOUNTS,findLatestProviderRelease,hasUserPaidModel} from '../lib/my-ais.ts';
+import fs from 'node:fs';
+import {MY_ACCOUNTS,findLatestProviderRelease,findUnsyncedFrontierModels,hasUserPaidModel} from '../lib/my-ais.ts';
 
 test('my-ais accounts catalog contains all required user accounts including Google AI Studio, Antigravity and Codex', () => {
   const ids = MY_ACCOUNTS.map(a => a.id);
@@ -188,6 +189,7 @@ test('flow account includes Google Flow products and creative models', () => {
 });
 
 test('hasUserPaidModel identifies paid models covered by user active plans', () => {
+  assert.ok(hasUserPaidModel('Google', 'Gemini Helium (xhigh)'));
   assert.ok(hasUserPaidModel('Google', 'Gemini 4 Neon (xhigh)'));
   assert.ok(hasUserPaidModel('Google', 'Gemini 4 Carbon (high)'));
   assert.ok(hasUserPaidModel('Google', 'Gemini 4 Hydrogen (xhigh)'));
@@ -200,4 +202,39 @@ test('hasUserPaidModel identifies paid models covered by user active plans', () 
   assert.equal(hasUserPaidModel('Anthropic', 'Claude Fable 5.2 (max with fallback)'), null);
   assert.equal(hasUserPaidModel('OpenAI', 'GPT-6.3 Astra (max)'), null);
   assert.equal(hasUserPaidModel('Midjourney', 'Midjourney v7 (preview)'), null);
+});
+
+test('Gemini Helium is curated in Gemini Web and Google AI Studio after the latest collection', () => {
+  const gemini = MY_ACCOUNTS.find(a => a.id === 'gemini');
+  assert(gemini.models.some(m => m.name === 'Gemini Helium'), 'Gemini Web must include Gemini Helium');
+  const studio = MY_ACCOUNTS.find(a => a.id === 'google-ai-studio');
+  assert(studio.models.some(m => m.name === 'Gemini Helium (gemini-helium)'), 'Google AI Studio must include Gemini Helium (gemini-helium)');
+});
+
+test('unsynced frontier detection surfaces new provider models and ignores curated or weak rows', () => {
+  const synthetic = {boards:[{id:'text',source:'https://artificialanalysis.ai/leaderboards/models',checkedAt:'2026-12-18T23:40:51.008Z',rows:[
+    {model:'Gemini Unobtanium (max)',company:'Google',score:60,preview:false},
+    {model:'Gemini Helium (xhigh)',company:'Google',score:55,preview:false},
+    {model:'Gemini 4 Neon (xhigh)',company:'Google',score:59,preview:false},
+    {model:'Claude Fable 5.2 (max with fallback)',company:'Anthropic',score:62,preview:false},
+    {model:'Weak Google Model',company:'Google',score:10,preview:false},
+    {model:'Amazon Nova Premier (high)',company:'Amazon',score:52,preview:false},
+  ]}]};
+  const found = findUnsyncedFrontierModels(synthetic);
+  const names = found.map(m => m.model);
+  assert(names.includes('Gemini Unobtanium'), 'new Google frontier model must be surfaced');
+  assert(names.includes('Claude Fable 5.2'), 'new Anthropic frontier model must be surfaced');
+  assert(!names.includes('Gemini Helium'), 'curated Helium must not be reported unsynced');
+  assert(!names.includes('Gemini 4 Neon'), 'curated Neon must not be reported unsynced');
+  assert(!names.some(n => n.includes('Weak')), 'below-threshold rows must be ignored');
+  assert(!names.some(n => n.includes('Nova')), 'providers without a user account must be ignored');
+  assert.deepEqual(findUnsyncedFrontierModels(null), []);
+  assert.deepEqual(findUnsyncedFrontierModels({boards:[]}), []);
+});
+
+test('published benchmark snapshot has no unsynced Helium after curation', () => {
+  const benchmarks = JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json', import.meta.url)));
+  const found = findUnsyncedFrontierModels(benchmarks);
+  assert(!found.some(m => m.model.includes('Helium')), 'Helium must be synced in the published snapshot');
+  assert(found.every(m => m.score >= 50), 'all surfaced models must clear the frontier threshold');
 });
