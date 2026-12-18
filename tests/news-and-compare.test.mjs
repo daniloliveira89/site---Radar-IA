@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {selectComparisonRows,LANGUAGE_TOP_LIMIT,IMAGE_TOP_LIMIT} from '../lib/benchmark-selection.ts';
 import {newsBrief,conciseSourceText,newsCardSummary} from '../lib/news-brief.ts';
-import {parseRss,SOURCES,newsKind} from '../lib/feed.ts';
+import {parseRss,SOURCES,newsKind,classify} from '../lib/feed.ts';
 const data=JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json',import.meta.url)));
 test('language company view has 15 distinct providers with original scores',()=>{const b=data.boards[0],rows=selectComparisonRows(b.rows,'companies','text');assert.equal(rows.length,15);assert.equal(new Set(rows.map(r=>r.company)).size,15);for(const r of rows)assert(b.rows.includes(r));assert(rows.every((r,i)=>!i||rows[i-1].score>=r.score));});
 test('top view limits are 15 for text, 20 for image and 12 for video, with Language & reasoning at Top 20 and Image generation at Top 15',()=>{for(const [id,limit] of [['text',15],['image',20],['video',12]]){const {rows}=data.boards.find(b=>b.id===id);assert.equal(selectComparisonRows(rows,'top',id).length,Math.min(limit,rows.length));}assert.equal(selectComparisonRows(data.boards[0].rows.slice(0,3),'top','text').length,3);assert.equal(selectComparisonRows(data.boards[0].rows,'top','text',[],LANGUAGE_TOP_LIMIT).length,20);assert.equal(selectComparisonRows(data.boards.find(b=>b.id==='image').rows,'top','image',[],IMAGE_TOP_LIMIT).length,15);});
@@ -60,6 +60,22 @@ test('Google sources include Gemini Models and Innovation RSS and accept Nano Ba
  for (const title of headlines) {
   assert.equal(newsKind(title, '', 'Google'), 'Novo modelo', `Expected Novo modelo for: ${title}`);
  }
+});
+
+test('Google sources accept Gemini Helium launch headlines as new models', () => {
+ const excerpt='Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.';
+ for (const title of [
+  'Introducing Gemini Helium',
+  'Gemini Helium (gemini-helium) generally available (GA)'
+ ]) {
+  assert.equal(newsKind(title, excerpt, 'Google'), 'Novo modelo', `Expected Novo modelo for: ${title}`);
+  assert.equal(classify(title, excerpt, 'Google').category, 'Modelos', `Expected Modelos for: ${title}`);
+ }
+ assert.equal(classify('Gemini Helium (gemini-helium) generally available (GA)','Helium adds default "auto" video processing and PDF page-image extraction.','Google').category,'Modelos');
+ const xml=`<rss><channel><item><title>Introducing Gemini Helium</title><link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link><description>${excerpt}</description><pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate></item></channel></rss>`;
+ const article=parseRss(xml,SOURCES.find(s=>s.id==='google-gemini-models'))[0];
+ assert.equal(article.newsKind,'Novo modelo');
+ assert.equal(article.category,'Modelos');
 });
 
 test('regional rollouts are filtered out of the news feed',()=>{

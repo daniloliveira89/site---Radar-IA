@@ -1,14 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {selectComparisonRows} from '../lib/benchmark-selection.ts';
+import {selectComparisonRows,MIN_LANGUAGE_FREE_SCORE} from '../lib/benchmark-selection.ts';
 import {freeOffer,modelKey,parseFreeRouter,parseFreeGoogle,collectFreeAccess,initialFreeAccess,parseFreeOpenAI,parseFreeClaude,parseFreeFlowImages,withFlowImageAccess,FLOW_IMAGE_SOURCE} from '../lib/free-access.ts';
 import {modelAccess} from '../lib/model-access.ts';
 const data=JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json',import.meta.url)));
 test('free ranking preserves verified distinct models and source scores',()=>{
  const b=data.boards[0],offers=(data.freeAccess||initialFreeAccess).offers,rows=selectComparisonRows(b.rows,'free','text',offers);assert(rows.length<=10);assert.equal(new Set(rows.map(r=>modelKey(r.model))).size,rows.length);
  assert(rows.some(r=>r.company==='Anthropic'&&r.model.includes('Claude Sonnet 5.5')),'Claude Sonnet 5.5 must be in Top 10 free');
- assert(rows.some(r=>r.company==='OpenAI'&&r.model.includes('GPT-6 Luna')),'GPT-6 Luna must be in Top 10 free');
+ assert(rows.some(r=>r.company==='OpenAI'&&r.model.includes('GPT-6.1 Terra')),'GPT-6.1 Terra must be in Top 10 free');
+ assert(rows.every(r=>r.score>=MIN_LANGUAGE_FREE_SCORE),'Free ranking must enforce the score cutoff');
  for(const [i,r] of rows.entries()){assert(b.rows.includes(r));assert(freeOffer(r.company,r.model,offers));if(i)assert(rows[i-1].score>=r.score);}
 });
 test('language models with intensity have them formatted in parentheses',()=>{
@@ -93,11 +94,14 @@ test('OpenRouter free routes match exact EQ-Bench IDs without mixing versions',(
  assert.deepEqual(selectComparisonRows([row],'free','text',[offer]),[row]);
 });
 
-test('language cost per score free enforces minimum cutoff score of 27, including GPT-6 Luna and excluding models below 27', () => {
+test('language cost per score free enforces minimum cutoff score of 27 and excludes models below it', () => {
  const b = data.boards[0], offers = (data.freeAccess || initialFreeAccess).offers;
  const valueFree = selectComparisonRows(b.rows, 'value-free', 'text', offers);
  assert(valueFree.length > 0, 'Must have free value rows');
- assert(valueFree.every(r => r.score >= 27), 'All language cost per score free rows must have score >= 27');
- assert(valueFree.some(r => r.model.includes('GPT-6 Luna')), 'GPT-6 Luna (score 28) must be included');
- assert(!valueFree.some(r => r.score < 27), 'No models with score < 27 can appear in free cost per score');
+ assert(valueFree.every(r => r.score >= MIN_LANGUAGE_FREE_SCORE), 'All language cost per score free rows must have score >= 27');
+ assert(valueFree.some(r => r.model.includes('Claude Sonnet 5.5')), 'Claude Sonnet 5.5 must be included');
+ const luna = b.rows.find(r => r.model.includes('GPT-6 Luna'));
+ assert(luna && luna.score < MIN_LANGUAGE_FREE_SCORE, 'GPT-6 Luna snapshot score is below the cutoff');
+ assert(!valueFree.some(r => r.model.includes('GPT-6 Luna')), 'Models below 27 cannot appear in free cost per score');
+ assert(!valueFree.some(r => r.score < MIN_LANGUAGE_FREE_SCORE), 'No models with score < 27 can appear in free cost per score');
 });

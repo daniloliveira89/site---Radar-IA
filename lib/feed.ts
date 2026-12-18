@@ -42,7 +42,7 @@ export function newsKind(title:string,excerpt:string,company:string):NewsKind|un
   if(isRegionalRollout(title))return;
   if(/\b(?:how to|how .* uses|how .* is using|tutorial|guide|tips|vs\.?|compared|comparison|benchmark|case study|safety|safely|policy|funding|investing|fund|partnership|partner network|economic|report|hiring|research paper|scaling storage|cyber mission|verification program)\b/i.test(title))return;
   if(/\b(?:free trial|trial credits|try .{0,60} for free|free (?:access|credits|trial)|(?:days|months|weeks) (?:of .{0,20})?free|teste gr[aá]tis|cr[eé]ditos gr[aá]tis)\b/i.test(text))return 'Teste grátis';
-  const named=/\b(?:gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?\d|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|flux[ .-]?\d|gen-\d|veo[ -]?\d|sora[ -]?\d|ray[ -]?\d|lyria[ -]?\d|seedance[ -]?\d|kling[ -]?\d|qwen[- ]?[\d]|mistral (?:large|medium|small)|nano banana|wan[ -]?\d|astra|sol[ -]?\d)\b/i.test(title);
+  const named=/\b(?:gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?(?:\d|helium)|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|flux[ .-]?\d|gen-\d|veo[ -]?\d|sora[ -]?\d|ray[ -]?\d|lyria[ -]?\d|seedance[ -]?\d|kling[ -]?\d|qwen[- ]?[\d]|mistral (?:large|medium|small)|nano banana|wan[ -]?\d|astra|sol[ -]?\d)\b/i.test(title);
   const launch=/\b(?:introducing|meet|launch(?:es|ed|ing)?|releas(?:e|es|ed|ing)|unveil(?:s|ed|ing)?|announc(?:e|es|ed|ing)|now available|available now|available in|now in|comes to|brings|our best .{0,25}model|new model|preview|is here|debuts|new .{0,30}model)\b/i.test(title);
   const releaseHeadline=(company==='Z AI'&&/^GLM[- ](?:\d+(?:\.\d+)*(?:[A-Z]|-[\w]+)*|image|ocr|asr|tts)\s*[:：–—-]/i.test(title))||(company==='Midjourney'&&/^Midjourney (?:V|Niji )\d+(?:\.\d+)*$/i.test(title));
   if(releaseHeadline||named&&(launch||(/^[A-Z0-9]/.test(title)&&title.length<115&&!/\b(?:using|with|wins|achieves|scores|evaluation|performance|costs|benchmark|tips)\b/i.test(title))))return 'Novo modelo';
@@ -74,12 +74,13 @@ export function findDate(s: string): string | null {
 export function classify(title: string, excerpt: string, company: string) {
   const text = (title + ' ' + excerpt).toLowerCase();
   let category: Category = 'Empresas';
-  if (/\b(video|veo|sora|ray[ -]?\d|kling|seedance|aleph|gen-\d)\b/.test(text)) category = 'Vídeo';
+  if (/\bgemini[ -]?helium\b/i.test(title)) category = 'Modelos';
+  else if (/\b(video|veo|sora|ray[ -]?\d|kling|seedance|aleph|gen-\d)\b/.test(text)) category = 'Vídeo';
   else if (/\b(audio|voice|speech|music|sound|lyria|sfx|whisper)\b/.test(text)) category = 'Áudio';
   else if (/\b(image|imagen|flux|midjourney|photo|banana|upscal|background removal|foreground)/.test(text) || company === 'Midjourney') category = 'Imagem';
-  else if (/\b(gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?\d|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|glm[- ]?\d|model|llm|gemma|astra|sol)\b/.test(text)) category = 'Modelos';
+  else if (/\b(gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?(?:\d|helium)|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|glm[- ]?\d|model|llm|gemma|astra|sol)\b/.test(text)) category = 'Modelos';
   else if (/\b(chatgpt|codex|agent|app|studio|canvas|search|workspace|flow|tool|mode|playground|games|dots)\b/.test(text)) category = 'Aplicativos';
-  const version = /\b(gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?\d|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|flux[ .-]?\d|gen-\d|veo[ -]?\d|sora[ -]?\d|ray[ -]?\d|v\d+(?:\.\d+)?|astra|sol[ -]?\d)\b/i.test(title);
+  const version = /\b(gpt[- ‑]?(?:\d|astra|sol)|claude (?:opus|sonnet|haiku|mythos|fable)|gemini[ -]?(?:\d|helium)|deepseek[- ]?[vr]\d|kimi k\d|grok[ -]?\d|flux[ .-]?\d|gen-\d|veo[ -]?\d|sora[ -]?\d|ray[ -]?\d|v\d+(?:\.\d+)?|astra|sol[ -]?\d)\b/i.test(title);
   const launch = /\b(introducing|introduce|launch|launches|launched|releasing|released|release|unveiling|announcing|announces|new model|new features|now available|price|pricing|cheaper|free|available to everyone|for everyone)\b/i.test(title);
   const noise = /\b(benchmark|bench|study|research|report|safety|safely|policy|hiring|investment|fund|economic|education|university|quantum|peptide|forest types|matches senior|cuts model costs|how we|how .* uses|how .* is using|vs\.?|best .*generators|comparison|guide|tutorial|prompts for|tips for|case study)\b/i.test(title);
   const important = !noise && (version || launch || /\b(devday|i\/o|new .*agent|new .*video|new .*image)\b/i.test(title) || (['Runway','Luma','Midjourney'].includes(company)&&category!=='Empresas'&&/\b\d+(?:\.\d+)+\b/.test(title)));
@@ -268,7 +269,9 @@ export async function collectFeed(): Promise<Feed> {
   const unique=new Map<string,Article>();
   for(const a of all.values()){
     const key=a.company+':'+a.originalTitle.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g,'');
-    if(!unique.has(key))unique.set(key,a);
+    const prev=unique.get(key);
+    const date=a.date?Date.parse(a.date):0, prevDate=prev?.date?Date.parse(prev.date):0;
+    if(!prev||date>prevDate||(date===prevDate&&!prev.excerpt&&!!a.excerpt))unique.set(key,a);
   }
   const articles = [...unique.values()].sort((a,b)=>+(new Date(b.date||0)) - +(new Date(a.date||0)));
   return {articles,sources:batches.map(b=>b.status),fetchedAt:checkedAt,nextCheckAt:new Date(+new Date(checkedAt)+SIX_HOURS).toISOString()};
