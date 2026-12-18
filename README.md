@@ -202,3 +202,7 @@ Gemini Helium headlines from Google's official blog and AI Studio changelog are 
 ## v1.8.9 — Wider model column, new palette, My AIs auto-sync
 
 The Company · Access column starts further right so full model names are no longer cut off in Compare. The palette is now violet/indigo-led with cyan, amber, and rose details; green is reserved for free-access and owned-plan details. Gemini Helium is curated in My AIs (Gemini Web and Google AI Studio) and ranked in My AI Ranking, and both sections now surface any new frontier model from the latest collection automatically until it is curated, so launches cannot pass unnoticed again.
+
+## v1.8.10 — Snapshot-independent input tests
+
+The free-access tests no longer pin model names, scores, or specific headlines from the live Artificial Analysis snapshot. They validate the rules with fixtures and invariants (cutoff, verified free offer, sorting, uniqueness, parentheses formatting), so routine source refreshes do not break the scheduled workflow when rankings change.

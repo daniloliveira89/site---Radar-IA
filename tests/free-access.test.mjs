@@ -2,22 +2,26 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {selectComparisonRows,MIN_LANGUAGE_FREE_SCORE} from '../lib/benchmark-selection.ts';
+import {parseBoard} from '../lib/benchmarks.ts';
 import {freeOffer,modelKey,parseFreeRouter,parseFreeGoogle,collectFreeAccess,initialFreeAccess,parseFreeOpenAI,parseFreeClaude,parseFreeFlowImages,withFlowImageAccess,FLOW_IMAGE_SOURCE} from '../lib/free-access.ts';
 import {modelAccess} from '../lib/model-access.ts';
 const data=JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json',import.meta.url)));
 test('free ranking preserves verified distinct models and source scores',()=>{
- const b=data.boards[0],offers=(data.freeAccess||initialFreeAccess).offers,rows=selectComparisonRows(b.rows,'free','text',offers);assert(rows.length<=10);assert.equal(new Set(rows.map(r=>modelKey(r.model))).size,rows.length);
- assert(rows.some(r=>r.company==='Anthropic'&&r.model.includes('Claude Sonnet 5.5')),'Claude Sonnet 5.5 must be in Top 10 free');
- assert(rows.some(r=>r.company==='OpenAI'&&r.model.includes('GPT-6.1 Terra')),'GPT-6.1 Terra must be in Top 10 free');
+ const b=data.boards[0],offers=(data.freeAccess||initialFreeAccess).offers,rows=selectComparisonRows(b.rows,'free','text',offers);
+ assert(rows.length>0,'Free ranking must include verified free models');
+ assert(rows.length<=10);
+ assert.equal(new Set(rows.map(r=>modelKey(r.model))).size,rows.length);
  assert(rows.every(r=>r.score>=MIN_LANGUAGE_FREE_SCORE),'Free ranking must enforce the score cutoff');
  for(const [i,r] of rows.entries()){assert(b.rows.includes(r));assert(freeOffer(r.company,r.model,offers));if(i)assert(rows[i-1].score>=r.score);}
 });
 test('language models with intensity have them formatted in parentheses',()=>{
- const b=data.boards[0];
- const expectedWithParentheses=['Claude Fable 5.2 (max with fallback)','Gemini 4 Carbon (high)','GPT-6 Astra (max)','Claude Sonnet 5.5 (max with fallback)','Gemini 4 Hydrogen (xhigh)','GPT-6 Luna (max)'];
- for(const name of expectedWithParentheses){
-  assert(b.rows.some(r=>r.model===name),`Expected model with parentheses: ${name}`);
- }
+ const html=`<table><thead><tr><th>Model</th><th>Creator</th><th>Artificial Analysis Intelligence Index</th></tr></thead><tbody>
+<tr><td><img alt="Anthropic logo"/>Claude Test <span>Max, Default Fallback</span></td><td>Anthropic</td><td>65</td></tr>
+<tr><td>Gemini Test <span>Xhigh</span></td><td>Google</td><td>62</td></tr>
+<tr><td>GPT Test <span>High</span></td><td>OpenAI</td><td>60</td></tr>
+</tbody></table>`;
+ const rows=parseBoard(html,'text');
+ assert.deepEqual(rows.map(r=>r.model),['Claude Test (max with fallback)','Gemini Test (xhigh)','GPT Test (high)']);
 });
 test('free selection excludes trials and unknown models and does not pad or repeat efforts',()=>{
  const rows=[{model:'Unknown paid model',company:'Google',score:99},{model:'Gemini 3.8 Flash (high)',company:'Google',score:41},{model:'Gemini 3.8 Flash (medium)',company:'Google',score:40}].map(r=>({...r,preview:false}));
@@ -99,9 +103,17 @@ test('language cost per score free enforces minimum cutoff score of 27 and exclu
  const valueFree = selectComparisonRows(b.rows, 'value-free', 'text', offers);
  assert(valueFree.length > 0, 'Must have free value rows');
  assert(valueFree.every(r => r.score >= MIN_LANGUAGE_FREE_SCORE), 'All language cost per score free rows must have score >= 27');
- assert(valueFree.some(r => r.model.includes('Claude Sonnet 5.5')), 'Claude Sonnet 5.5 must be included');
- const luna = b.rows.find(r => r.model.includes('GPT-6 Luna'));
- assert(luna && luna.score < MIN_LANGUAGE_FREE_SCORE, 'GPT-6 Luna snapshot score is below the cutoff');
- assert(!valueFree.some(r => r.model.includes('GPT-6 Luna')), 'Models below 27 cannot appear in free cost per score');
+ assert(valueFree.every(r => freeOffer(r.company, r.model, offers)), 'Every free value row must carry a verified free offer');
  assert(!valueFree.some(r => r.score < MIN_LANGUAGE_FREE_SCORE), 'No models with score < 27 can appear in free cost per score');
+
+ const synthetic = [
+  { model: 'Below cutoff', company: 'Test', score: MIN_LANGUAGE_FREE_SCORE - 1, preview: false, costUSD: 1 },
+  { model: 'At cutoff', company: 'Test', score: MIN_LANGUAGE_FREE_SCORE, preview: false, costUSD: 10 },
+  { model: 'Above cutoff', company: 'Test', score: MIN_LANGUAGE_FREE_SCORE + 10, preview: false, costUSD: 1 },
+ ];
+ const syntheticOffers = synthetic.map(r => ({ model: r.model, company: r.company, route: 'api', url: 'https://example.com/', source: 'https://example.com/', checkedAt: '2026-10-30' }));
+ const selected = selectComparisonRows(synthetic, 'value-free', 'text', syntheticOffers);
+ assert(!selected.some(r => r.model === 'Below cutoff'), 'Models below 27 cannot appear in free cost per score');
+ assert(selected.some(r => r.model === 'At cutoff'), 'Models at the cutoff 27 must be eligible');
+ assert(selected.some(r => r.model === 'Above cutoff'), 'Models above the cutoff must be eligible');
 });
