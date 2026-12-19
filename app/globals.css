@@ -1438,3 +1438,56 @@ footer {
   color: var(--muted);
   white-space: nowrap;
 }
+
+/* MacBook Air layout: slightly narrower sidebar and single-line modality tabs */
+@media (min-width: 1201px) {
+  .sidebar {
+    width: 208px;
+    padding: 24px 12px 16px;
+  }
+  .main-shell {
+    margin-left: 208px;
+    width: calc(100% - 208px);
+  }
+  main {
+    padding: 30px 28px 24px;
+  }
+  .logo {
+    margin: 0 8px 26px;
+  }
+  .nav-item {
+    padding: 9px 11px;
+    gap: 10px;
+  }
+}
+
+.comparison-toolbar {
+  gap: 10px;
+}
+
+.modality-tabs {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  gap: 2px;
+  padding: 3px;
+  min-width: 0;
+}
+
+.modality-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.modality-tabs button {
+  padding: 8px 11px;
+  gap: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ranking-source-link,
+.arena-source-link {
+  font-size: 11px;
+  white-space: nowrap;
+}
