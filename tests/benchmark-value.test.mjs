@@ -125,3 +125,14 @@ test('language cost per score enforces minimum cutoff score of 30, excluding K2 
  assert(valueRows.every(r => r.score >= 30), 'All value rows must have score >= 30');
  assert(!valueRows.some(r => r.model.includes('K2 Horizon')), 'K2 Horizon must not appear in language cost per score');
 });
+
+
+test('language cost view selects the top 30 scored models before sorting by value',()=>{
+ const rows=Array.from({length:35},(_,i)=>row('Model '+i,50-i,i+1));
+ const selected=selectComparisonRows(rows,'value','text',[],20,30);
+ assert.equal(selected.length,30);
+ assert(selected.every(model=>rows.slice(0,30).includes(model)));
+ assert(selected.some(model=>model.score<30));
+ assert.equal(selectComparisonRows(rows.slice(0,12),'value','text',[],20,30).length,12);
+ assert.equal(selectComparisonRows(rows,'top','text',[],20,30).length,20);
+});

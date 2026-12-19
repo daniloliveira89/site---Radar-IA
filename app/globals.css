@@ -1066,3 +1066,7 @@ footer {
 .ai-hours-page .ah-sources{margin-top:14px}
 .ai-hours-page a{color:var(--ah-peak)}
 .ai-hours-page small{color:var(--ah-mute)}
+
+/* Keep pointer focus clean and provide an inset keyboard focus indicator. */
+.comparison-filters select:focus { outline: none; }
+.comparison-filters select:focus-visible { box-shadow: inset 0 0 0 2px var(--green); border-radius: 7px; }

@@ -103,7 +103,7 @@ export default function Comparisons({onSourceChange}:{onSourceChange?:(source:Bo
   if(isWeb){
    return webMode==='free'?selectComparisonRows(board.rows,'free','text',offers).slice(0,10):board.rows.slice(0,WEB_DESIGN_LIMIT);
   }
-  return selectComparisonRows(board.rows,viewMode,board.id,offers,!isArena&&active==='text'?LANGUAGE_TOP_LIMIT:!isArena&&active==='image'?IMAGE_TOP_LIMIT:undefined);
+  return selectComparisonRows(board.rows,viewMode,board.id,offers,!isArena&&active==='text'?LANGUAGE_TOP_LIMIT:!isArena&&active==='image'?IMAGE_TOP_LIMIT:undefined,!isArena&&active==='text'?30:undefined);
  },[board,is3D,threeDMode,isWeb,webMode,viewMode,offers]);
  const expandedLanguageValue=active==='text'&&!isArena&&viewMode==='value'&&hideRed;
  const rows=useMemo(()=>board?(expandedLanguageValue?selectNonRedLanguageValueRows(board.rows):filterRedValueRows(selectedRows,board.id,valueMode&&hideRed)):[],[board,selectedRows,valueMode,hideRed,expandedLanguageValue]);

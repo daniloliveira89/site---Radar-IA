@@ -21,9 +21,10 @@ export function selectNonRedLanguageValueRows(rows:BenchmarkRow[]):BenchmarkRow[
  return filterRedValueRows(priced,'text',true).sort((a,b)=>b.score-a.score||sortByValue(a,b,'text'))
   .slice(0,NON_RED_LANGUAGE_LIMIT).sort((a,b)=>sortByValue(a,b,'text'));
 }
-export function selectComparisonRows(rows:BenchmarkRow[],mode:string,id:Board['id'],offers:FreeOffer[]=initialFreeAccess.offers,topLimit?:number):BenchmarkRow[]{
+export function selectComparisonRows(rows:BenchmarkRow[],mode:string,id:Board['id'],offers:FreeOffer[]=initialFreeAccess.offers,topLimit?:number,valueLimit?:number):BenchmarkRow[]{
  const ordered=[...rows].sort((a,b)=>b.score-a.score);
  if(mode==='value'){
+  if(valueLimit!==undefined)return ordered.slice(0,valueLimit).sort((a,b)=>sortByValue(a,b,id));
   const eligible=id==='text'?ordered.filter(r=>r.score>=MIN_LANGUAGE_SCORE):ordered;
   const candidates=eligible.length>=costComparisonLimit(id)?eligible:(eligible.length>0?eligible:ordered);
   return candidates.slice(0,costComparisonLimit(id)).sort((a,b)=>sortByValue(a,b,id));
