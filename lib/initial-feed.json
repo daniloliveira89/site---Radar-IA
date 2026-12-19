@@ -73,7 +73,7 @@
       "company": "Google",
       "title": "Gemini 4 Argon deprecation",
       "originalTitle": "Gemini 4 Argon deprecation",
-      "excerpt": "gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini 4 Carbon rates. New projects cannot call gemini-4-argon. Update your model string to gemini-4-carbon, or use gemini-4-neon for faster responses. Review the Gemini 4 Carbon migration guide.",
+      "excerpt": "gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon at Gemini Carbon rates. New projects cannot call gemini-4-argon. Update your model string to gemini-4-carbon, or use gemini-4-neon for faster responses. Review the Gemini Carbon migration guide.",
       "url": "https://ai.google.dev/docs/deprecations",
       "date": "2026-12-15T12:00:00.000Z",
       "category": "Modelos",
@@ -354,22 +354,6 @@
       "newsKind": "Novo modelo"
     },
     {
-      "id": "Luma:https://lumalabs.ai/news/midjourney-pricing",
-      "company": "Luma",
-      "title": "Midjourney Pricing 2027: Plans, Costs, and Whether There Is a Free Trial",
-      "originalTitle": "Midjourney Pricing 2027: Plans, Costs, and Whether There Is a Free Trial",
-      "excerpt": "Compare Midjourney's 2027 pricing, plans, GPU hours, free trial limits, and commercial licensing rules to choose the right AI image tool for creative work fast.",
-      "url": "https://lumalabs.ai/news/midjourney-pricing",
-      "date": "2026-11-22T07:26:22.589Z",
-      "category": "Imagem",
-      "important": true,
-      "topics": [
-        "custos e preços"
-      ],
-      "summary": "Anúncio sobre criação e edição de imagens. Entre os temas citados pela fonte: custos e preços.",
-      "newsKind": "Teste grátis"
-    },
-    {
       "id": "Google:https://deepmind.google/blog/introducing-gemini-4-neon",
       "company": "Google",
       "title": "Conheça Gemini 4 Neon",
@@ -414,9 +398,9 @@
     {
       "id": "Google:https://ai.google.dev/docs/models/gemini-4-neon",
       "company": "Google",
-      "title": "Gemini 4 Neon (gemini-4-neon) disponibilidade geral (GA)",
-      "originalTitle": "Gemini 4 Neon (gemini-4-neon) generally available (GA)",
-      "excerpt": "Released Gemini 4 Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. Available on the paid tier at pricing of $3.00 per 1M input tokens and $15.00 per 1M output tokens, gemini-4-neon supports four thinking levels (low, medium, default high, and xhigh), a unified 1M-token context window, and long decode up to 1M tokens. See What's new in Gemini 4 Neon to get started.",
+      "title": "Gemini Neon (gemini-4-neon) disponibilidade geral (GA)",
+      "originalTitle": "Gemini Neon (gemini-4-neon) generally available (GA)",
+      "excerpt": "Released Gemini Neon (gemini-4-neon), bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows. Available on the paid tier at pricing of $3.00 per 1M input tokens and $15.00 per 1M output tokens, gemini-4-neon supports four thinking levels (low, medium, default high, and xhigh), a unified 1M-token context window, and long decode up to 1M tokens. See What's new in Gemini Neon to get started.",
       "url": "https://ai.google.dev/docs/models/gemini-4-neon",
       "date": "2026-11-18T12:00:00.000Z",
       "category": "Modelos",
@@ -570,9 +554,9 @@
     {
       "id": "Google:https://ai.google.dev/docs/models/gemini-4-hydrogen",
       "company": "Google",
-      "title": "Gemini 4 Hydrogen (gemini-4-hydrogen) disponibilidade geral (GA)",
-      "originalTitle": "Gemini 4 Hydrogen (gemini-4-hydrogen) generally available (GA)",
-      "excerpt": "Released Gemini 4 Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. Available on the free tier and at paid-tier pricing of $1.50 per 1M input tokens and $7.50 per 1M output tokens, gemini-4-hydrogen introduces a fourth xhigh thinking level alongside low, medium, and default high, and is now the default model for the Antigravity agent in Gemini Managed Agents. See What's new in Gemini 4 Hydrogen for API changes and migration guidance from Gemini 3.8 Flash.",
+      "title": "Gemini Hydrogen (gemini-4-hydrogen) disponibilidade geral (GA)",
+      "originalTitle": "Gemini Hydrogen (gemini-4-hydrogen) generally available (GA)",
+      "excerpt": "Released Gemini Hydrogen (gemini-4-hydrogen), bringing cutting-edge intelligence to everyone, with speed and efficiency for everyday coding and agentic workflows. Available on the free tier and at paid-tier pricing of $1.50 per 1M input tokens and $7.50 per 1M output tokens, gemini-4-hydrogen introduces a fourth xhigh thinking level alongside low, medium, and default high, and is now the default model for the Antigravity agent in Gemini Managed Agents. See What's new in Gemini Hydrogen for API changes and migration guidance from Gemini 3.8 Flash.",
       "url": "https://ai.google.dev/docs/models/gemini-4-hydrogen",
       "date": "2026-11-12T12:00:00.000Z",
       "category": "Modelos",
@@ -657,9 +641,9 @@
     {
       "id": "Google:https://ai.google.dev/docs/models/gemini-4-carbon",
       "company": "Google",
-      "title": "Gemini 4 Carbon (gemini-4-carbon) disponibilidade geral (GA)",
-      "originalTitle": "Gemini 4 Carbon (gemini-4-carbon) generally available (GA)",
-      "excerpt": "Released Gemini 4 Carbon (gemini-4-carbon), our most capable reasoning model built for sustained agentic coding, multimodal knowledge work, scientific reasoning, and cybersecurity defense, available at introductory pricing of $2.00 per 1M input tokens and $10.00 per 1M output tokens through November 30, 2026. See What's new in Gemini 4 Carbon to get started.",
+      "title": "Gemini Carbon (gemini-4-carbon) disponibilidade geral (GA)",
+      "originalTitle": "Gemini Carbon (gemini-4-carbon) generally available (GA)",
+      "excerpt": "Released Gemini Carbon (gemini-4-carbon), our most capable reasoning model built for sustained agentic coding, multimodal knowledge work, scientific reasoning, and cybersecurity defense, available at introductory pricing of $2.00 per 1M input tokens and $10.00 per 1M output tokens through November 30, 2026. See What's new in Gemini Carbon to get started.",
       "url": "https://ai.google.dev/docs/models/gemini-4-carbon",
       "date": "2026-11-10T12:00:00.000Z",
       "category": "Modelos",
@@ -872,7 +856,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 12,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "deepmind",
@@ -881,7 +865,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "google",
@@ -890,7 +874,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "google-gemini-models",
@@ -899,7 +883,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 7,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "google-innovation",
@@ -908,7 +892,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "google-dev",
@@ -917,7 +901,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "google-aistudio",
@@ -926,16 +910,17 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 19,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "anthropic",
       "company": "Anthropic",
       "name": "Anthropic · Claude",
       "url": "https://www.anthropic.com/news",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-19T06:21:50.882Z",
+      "error": "fetch failed"
     },
     {
       "id": "anthropic-models",
@@ -944,7 +929,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "deepseek",
@@ -953,7 +938,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "xai",
@@ -962,7 +947,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-18T23:44:28.090Z",
+      "checkedAt": "2026-12-19T06:21:50.882Z",
       "error": "HTTP 403"
     },
     {
@@ -972,16 +957,17 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "z-ai",
       "company": "Z AI",
       "name": "Z.ai · GLM",
       "url": "https://www.zhipuai.cn/en/research",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-19T06:21:50.882Z",
+      "error": "fetch failed"
     },
     {
       "id": "bfl",
@@ -990,7 +976,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "runway",
@@ -999,7 +985,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 5,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "luma",
@@ -1007,8 +993,8 @@
       "name": "Luma AI News",
       "url": "https://lumalabs.ai/news",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "count": 0,
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "midjourney",
@@ -1017,7 +1003,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-18T23:44:28.090Z",
+      "checkedAt": "2026-12-19T06:21:50.882Z",
       "error": "HTTP 403"
     },
     {
@@ -1027,7 +1013,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "meta",
@@ -1036,7 +1022,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     },
     {
       "id": "mistral",
@@ -1045,9 +1031,9 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-18T23:44:28.090Z"
+      "checkedAt": "2026-12-19T06:21:50.882Z"
     }
   ],
-  "fetchedAt": "2026-12-18T23:44:28.090Z",
-  "nextCheckAt": "2026-12-19T05:44:28.090Z"
+  "fetchedAt": "2026-12-19T06:21:50.882Z",
+  "nextCheckAt": "2026-12-19T12:21:50.882Z"
 }
