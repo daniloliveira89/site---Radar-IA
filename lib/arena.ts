@@ -1,5 +1,7 @@
 import {clean} from './feed.ts';
 import type {Board,BenchmarkRow} from './benchmarks.ts';
+import {withLongformPrices} from './longform-pricing.ts';
+import type {RouterCatalogue} from './openrouter.ts';
 
 export const ARENA_CONFIG=[
  {id:'text' as const,title:'Text Arena · English',metric:'Arena · English · human preference',scope:'English',source:'https://arena.ai/leaderboard/chat/text/english'},
@@ -91,6 +93,80 @@ async function collectArenaBoard(config:(typeof ARENA_CONFIG)[number]|typeof CRE
 export async function collectArena(fallback:Board[]=[]):Promise<Board[]>{
  return Promise.all(ARENA_CONFIG.map(config=>collectArenaBoard(config,fallback.find(b=>b.id===config.id))));
 }
-export function collectCreativeWriting(fallback?:Board):Promise<Board>{
- return collectArenaBoard(CREATIVE_WRITING_CONFIG,fallback?.scope===CREATIVE_WRITING_CONFIG.scope?fallback:undefined);
+export const ARENA_DATASET='https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset';
+const DATASET_API='https://datasets-server.huggingface.co/filter';
+const PAGE_SIZE=100;
+const ORGANIZATIONS:Record<string,string>={
+ google:'Google',openai:'OpenAI',anthropic:'Anthropic',meta:'Meta',alibaba:'Alibaba',xai:'xAI',
+ moonshot:'Kimi',zai:'Z AI',xiaomi:'Xiaomi',deepseek:'DeepSeek',minimax:'MiniMax',baidu:'Baidu',
+ tencent:'Tencent',stepfun:'StepFun',bytedance:'ByteDance',mistral:'Mistral',nvidia:'NVIDIA',
+ amazon:'Amazon',cohere:'Cohere',ai21:'AI21 Labs','ai21-labs':'AI21 Labs',microsoft:'Microsoft',
+};
+
+type DatasetRow={
+ model_name:string;organization:string;rating:number;rating_lower:number;rating_upper:number;
+ vote_count:number;rank:number;category:string;leaderboard_publish_date:string;
+};
+type DatasetPage={rows:{row:DatasetRow;truncated_cells:string[]}[];num_rows_total:number;partial:boolean};
+
+async function readWritingPage(offset:number,signal:AbortSignal):Promise<DatasetPage>{
+ const query=new URLSearchParams({
+  dataset:'lmarena-ai/leaderboard-dataset',config:'text_style_control',split:'latest',
+  where:`"category"='creative_writing'`,offset:String(offset),length:String(PAGE_SIZE),
+ });
+ const response=await fetch(`${DATASET_API}?${query}`,{signal});
+ if(!response.ok)throw Error('Arena dataset unavailable');
+ const page:DatasetPage=await response.json();
+ if(page.partial!==false||!Array.isArray(page.rows)||!Number.isInteger(page.num_rows_total)
+   ||page.num_rows_total<15||page.num_rows_total>5000
+   ||page.rows.length!==Math.min(PAGE_SIZE,page.num_rows_total-offset)
+   ||page.rows.some(item=>!item.row||item.truncated_cells?.length)){
+  throw Error('Arena dataset page incomplete');
+ }
+ return page;
+}
+
+async function collectWritingDataset():Promise<Board>{
+ const signal=AbortSignal.timeout(15000);
+ const first=await readWritingPage(0,signal);
+ const offsets=Array.from({length:Math.ceil(first.num_rows_total/PAGE_SIZE)-1},(_,i)=>(i+1)*PAGE_SIZE);
+ const pages=[first,...await Promise.all(offsets.map(offset=>readWritingPage(offset,signal)))];
+ if(pages.some(page=>page.num_rows_total!==first.num_rows_total))throw Error('Arena dataset changed during collection');
+ const entries=pages.flatMap(page=>page.rows.map(item=>item.row));
+ const publishedAt=entries[0].leaderboard_publish_date;
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(publishedAt)||!Number.isFinite(Date.parse(publishedAt)))throw Error('Arena edition date missing');
+ const models=new Set<string>(),ranks=new Set<number>();
+ const rows=entries.sort((a,b)=>a.rank-b.rank).map(entry=>{
+  const model=entry.model_name?.trim(),organization=entry.organization?.trim();
+  const {rating,rating_lower:low,rating_upper:high,vote_count:samples,rank}=entry;
+  const key=model?.toLowerCase();
+  if(entry.category!=='creative_writing'||entry.leaderboard_publish_date!==publishedAt||!key||!organization
+    ||models.has(key)||ranks.has(rank)||!Number.isInteger(rank)||rank<1||rank>first.num_rows_total
+    ||!Number.isFinite(rating)||rating<100||rating>2500||!Number.isFinite(low)||!Number.isFinite(high)||low>rating||high<rating
+    ||!Number.isInteger(samples)||samples<1){
+   throw Error('Invalid Arena dataset row');
+  }
+  models.add(key);
+  ranks.add(rank);
+  const company=ORGANIZATIONS[organization]??organization;
+  return {model,company,score:Math.round(rating),low:Math.round(low),high:Math.round(high),samples,preview:/\bpreview|beta|experimental/i.test(model)};
+ });
+ return {...CREATIVE_WRITING_CONFIG,evaluation:'arena',description:'Human preference in the Arena Creative Writing category.',
+  methodology:'https://arena.ai/how-it-works',dataset:ARENA_DATASET,publishedAt,checkedAt:new Date().toISOString(),status:'live',rows};
+}
+
+export async function collectCreativeWriting(fallback?:Board,router?:Promise<RouterCatalogue|undefined>):Promise<Board>{
+ const saved=fallback?.scope===CREATIVE_WRITING_CONFIG.scope?fallback:undefined;
+ try{
+  const board=await collectWritingDataset();
+  if(saved?.publishedAt&&board.publishedAt!<saved.publishedAt.slice(0,10))throw Error('Arena dataset predates saved edition');
+  const priced=withLongformPrices(board,await router,board.checkedAt,saved);
+  return {...priced,rows:groupStrengthVariants(priced.rows)};
+ }catch{
+  const board=await collectArenaBoard(CREATIVE_WRITING_CONFIG,saved);
+  if(board.status==='live'&&saved?.publishedAt&&(!board.publishedAt||Date.parse(board.publishedAt)<Date.parse(saved.publishedAt))){
+   return {...saved,status:'saved',error:'Arena returned an older edition. Showing the saved edition.'};
+  }
+  return board;
+ }
 }

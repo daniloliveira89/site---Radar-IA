@@ -3,8 +3,10 @@ import type {RouterCatalogue} from './openrouter.ts';
 
 const namespaces:Record<string,string>={Anthropic:'anthropic',OpenAI:'openai',Google:'google',Kimi:'moonshotai','Z AI':'z-ai',DeepSeek:'deepseek',xAI:'x-ai',Meta:'meta',Alibaba:'qwen',Mistral:'mistralai',MiniMax:'minimax',Xiaomi:'xiaomi',NVIDIA:'nvidia',Microsoft:'microsoft',ByteDance:'bytedance',Amazon:'amazon'};
 const equivalentId=(id:string)=>id.toLowerCase().trim().replace(/^(anthropic\/claude-(?:opus|sonnet|haiku|fable)-)(\d)-(\d)(?=-|$)/,'$1$2.$3');
-function modelIds(row:BenchmarkRow):string[]{
- const name=row.model.toLowerCase().replace(/:free$/,'');
+function modelIds(row:BenchmarkRow,arenaDataset:boolean):string[]{
+ const name=arenaDataset
+  ?row.model.toLowerCase().replace(/\s+\((?:max|xhigh|high|medium|low|minimal|thinking|non-thinking|reasoning|non-reasoning|instant)\)$/,'').replace(/\s+/g,'-')
+  :row.model.toLowerCase().replace(/:free$/,'');
  const namespace=namespaces[row.company];
  // EQ-Bench sometimes gives the HF publisher rather than the API namespace.
  // Match the full source ID or the exact model name under its known provider.
@@ -17,7 +19,7 @@ function numberPrice(value:unknown):number|undefined{
 }
 export function withLongformPrices(board:Board,catalogue:RouterCatalogue|undefined,checkedAt:string,fallback?:Board):Board{
  if(!catalogue?.data){
-  const previous=fallback?.evaluation==='eq-bench'?fallback:undefined;
+  const previous=fallback?.evaluation===board.evaluation&&fallback?.dataset===board.dataset?fallback:undefined;
   const byId=new Map(previous?.rows.map(r=>[r.company+'\0'+r.model,r])||[]);
   return {...board,priceCheckedAt:previous?.priceCheckedAt,rows:board.rows.map(row=>{
    const prior=byId.get(row.company+'\0'+row.model);
@@ -32,7 +34,7 @@ export function withLongformPrices(board:Board,catalogue:RouterCatalogue|undefin
  }
  const rows=board.rows.map(row=>{
   const {costUSD:_oldCost,costUnit:_oldUnit,...score}=row;
-  const route=modelIds(row).map(id=>routes.get(id)).find(Boolean);
+  const route=modelIds(row,Boolean(board.dataset)).map(id=>routes.get(id)).find(Boolean);
   const input=numberPrice(route?.pricing?.prompt),output=numberPrice(route?.pricing?.completion);
   return input===undefined||output===undefined?score:{...score,costUSD:(input+output)*500_000,costUnit:'1m-tokens' as const};
  });

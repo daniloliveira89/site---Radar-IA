@@ -11,14 +11,7 @@ test('sentence cleanup preserves decimal model names and removes RSS boilerplate
 test('Kimi brief replaces the old cut-off fragment in both languages',()=>{const article={company:'Kimi',url:'https://www.kimi.com/en/blog/kimi-k3-1-pro',excerpt:'Introducing Kimi K3.1 Pro, our most capable 3T-class open-weight model with 1M-token context and major advances in coding, 3D modeling, and financial'};for(const language of ['en','pt']){const b=newsBrief(article,language);assert(b.summary&&b.evolution);assert.match(b.summary,/1 milh|one-million/);assert.notEqual(b.summary,b.evolution);assert(!newsCardSummary(article,language).includes('financial…'));}});
 test('full source metadata is retained instead of cutting it after 22 words',()=>{const description='A new model with a large context window and multimodal capabilities for complex work across documents and applications, with improved coding and detailed financial research.';const xml=`<rss><channel><item><title>Introducing GPT-6.1 Terra</title><link>https://openai.com/index/introducing-gpt-6-1-terra/</link><description>${description}</description><pubDate>Thu, 29 Oct 2026 12:00:00 GMT</pubDate></item></channel></rss>`;const a=parseRss(xml,SOURCES[0])[0];assert.equal(a.excerpt,description);});
 
-test('Qwen4-Max appears in comparative tables and news feed with editorial briefs', () => {
- const benchmarks = JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json', import.meta.url)));
- const textBoard = benchmarks.boards.find(b => b.id === 'text');
- const qwenText = textBoard.rows.find(r => r.model.includes('Qwen4-Max'));
- assert(qwenText, 'Qwen4-Max must appear in Language & reasoning table');
- assert.equal(qwenText.company, 'Alibaba');
- assert.equal(qwenText.score, 48);
-
+test('Qwen4-Max news includes editorial briefs in both languages', () => {
  const feed = JSON.parse(fs.readFileSync(new URL('../lib/initial-feed.json', import.meta.url)));
  const qwenNews = feed.articles.find(a => a.id.includes('qwen4-max') || a.title.includes('Qwen4-Max'));
  assert(qwenNews, 'Qwen4-Max must appear in news feed');
@@ -28,21 +21,6 @@ test('Qwen4-Max appears in comparative tables and news feed with editorial brief
   const brief = newsBrief(qwenNews, lang);
   assert(brief.summary && brief.summary.length > 0);
   assert(brief.evolution && brief.evolution.length > 0);
- }
-});
-
-test('Compare Video Generators includes key tracked models sorted by descending score', () => {
- const benchmarks = JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json', import.meta.url)));
- const videoBoard = benchmarks.boards.find(b => b.id === 'video');
- assert(videoBoard && videoBoard.rows.length >= 12, 'Video board must have at least 12 models');
-
- const requiredModels = [/Kling 4/i, /Seedance 2\.5/i, /MiniMax H3/i, /Seedance 2\.0/i, /Wan 3/i, /FLUX/i, /Omni/i, /Grok/i];
- for (const pattern of requiredModels) {
-  assert(videoBoard.rows.some(r => pattern.test(r.model)), `Video board must include model matching ${pattern}`);
- }
-
- for (let i = 1; i < videoBoard.rows.length; i++) {
-  assert(videoBoard.rows[i - 1].score >= videoBoard.rows[i].score, 'Video scores must be sorted in descending order');
  }
 });
 

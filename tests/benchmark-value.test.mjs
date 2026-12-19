@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {parseBoard,parseBenchmarkCost,collectBenchmarks} from '../lib/benchmarks.ts';
+import {BOARD_CONFIG,parseBoard,parseBenchmarkCost,collectBenchmarks} from '../lib/benchmarks.ts';
 import {costPerScore,isBelowAnyAbove,highestScoreAbove,isTiedWithBestAbove,filterRedValueRows} from '../lib/benchmark-value.ts';
 import {selectComparisonRows,DEFAULT_COMPARISON_MODE,selectNonRedLanguageValueRows} from '../lib/benchmark-selection.ts';
 
@@ -27,6 +27,43 @@ test('source parsing locates the named price column instead of mistaking speed o
 test('all snapshot modalities have enough real prices and retain their original scored rows',()=>{
  const data=JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json',import.meta.url)));
  for(const board of data.boards){const rows=selectComparisonRows(board.rows,'value',board.id);assert.equal(rows.length,board.id==='text'?20:10);const group=[...board.rows].sort((a,b)=>b.score-a.score).slice(0,rows.length);assert(rows.every(r=>group.includes(r)));for(const [i,r] of rows.entries()){assert(board.rows.includes(r));if(i)assert((costPerScore(rows[i-1],board.id)??Infinity)<=(costPerScore(r,board.id)??Infinity));}}
+});
+test('a successful collection uses only the models, scores and prices from the current source',async()=>{
+ const original=globalThis.fetch;
+ const names={text:'Kimi K3.1 Pro',image:'Test Image',video:'Kling 4.0'};
+ const scores={text:43,image:1250,video:1200};
+ const units={text:'',image:' /1k imgs',video:' /min'};
+ const fallback={boards:BOARD_CONFIG.map(board=>({...board,checkedAt:'2026-01-01',status:'live',rows:[
+  row(names[board.id],scores[board.id]+5,99),row('Retired model',50,1),
+ ]}))};
+ globalThis.fetch=async url=>{
+  const config=BOARD_CONFIG.find(board=>board.source===url);
+  if(!config)throw Error('offline');
+  const {id}=config;
+  const score=id==='text'?'Artificial Analysis Intelligence Index':'Elo';
+  const price=id==='text'?'Cost per Task USD':'Pricing 1';
+  return new Response(`<table><tr><th>Model</th><th>${score}</th><th>${price}</th></tr>
+   <tr><td>${names[id]}</td><td>${scores[id]}</td><td>--</td></tr>
+   <tr><td>New model</td><td>25</td><td>$4.59${units[id]}</td></tr>
+   <tr><td>Another model</td><td>21</td><td>--</td></tr>
+   <tr><td>Unscored model</td><td>--</td><td>--</td></tr></table>`);
+ };
+ try{
+  const {boards}=await collectBenchmarks(fallback);
+  for(const board of boards){
+   assert.equal(board.status,'live');
+   assert.deepEqual(board.rows.map(r=>r.model),[names[board.id],'New model','Another model']);
+   assert.equal(board.rows[0].score,scores[board.id]);
+   assert.equal(board.rows[0].costUSD,undefined);
+   assert.equal(board.rows[1].costUSD,4.59);
+  }
+ }finally{globalThis.fetch=original;}
+});
+
+test('source parsing rejects duplicate models and unrelated score columns',()=>{
+ const board='<table><tr><th>Model</th><th>Elo</th></tr><tr><td>First</td><td>1200</td></tr><tr><td>Second</td><td>1190</td></tr><tr><td>First</td><td>1180</td></tr></table>';
+ assert.throws(()=>parseBoard(board,'video'),/duplicado/);
+ assert.throws(()=>parseBoard(board.replace('Elo','Speed'),'video'),/Colunas/);
 });
 test('offline refresh preserves saved prices and source verification dates',async()=>{
  const original=globalThis.fetch,data=JSON.parse(fs.readFileSync(new URL('../lib/initial-benchmarks.json',import.meta.url)));globalThis.fetch=async()=>{throw Error('offline');};

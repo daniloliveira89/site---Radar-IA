@@ -28,6 +28,43 @@ test('Creative Writing uses its own Arena category and preserves its dated data 
   assert.equal(saved.status,'saved');assert.equal(saved.checkedAt,live.checkedAt);assert.deepEqual(saved.rows,live.rows);
  }finally{globalThis.fetch=original;}
 });
+test('Creative Writing loads every page of the official Arena edition and preserves it when a page fails',async()=>{
+ const original=globalThis.fetch;
+ const total=101;
+ const offsets=[];
+ let incomplete=false;
+ try{
+  globalThis.fetch=async input=>{
+   const url=new URL(input);
+   assert.equal(url.origin,'https://datasets-server.huggingface.co');
+   assert.equal(url.searchParams.get('where'),'"category"=\'creative_writing\'');
+   const offset=Number(url.searchParams.get('offset'));
+   offsets.push(offset);
+   const rows=Array.from({length:Math.min(100,total-offset)},(_,index)=>{
+    const rank=offset+index+1;
+    return {row:{
+     model_name:rank===1?'GPT-6.3 Astra (Max)':`Writer ${rank}`,
+     organization:'openai',rating:1547.2-rank,rating_lower:1537.2-rank,rating_upper:1557.2-rank,
+     vote_count:240,rank,category:'creative_writing',leaderboard_publish_date:'2026-12-15',
+    },truncated_cells:[]};
+   });
+   return new Response(JSON.stringify({rows,num_rows_total:total,partial:incomplete&&offset===100}));
+  };
+  const catalogue=Promise.resolve({data:[{id:'openai/gpt-6.3-astra',pricing:{prompt:'0.000002',completion:'0.00001'}}]});
+  const board=await collectCreativeWriting(undefined,catalogue);
+  assert.deepEqual(offsets,[0,100]);
+  assert.equal(board.status,'live');
+  assert.equal(board.publishedAt,'2026-12-15');
+  assert.equal(board.rows.length,total);
+  assert.deepEqual(board.rows[0],{model:'GPT-6.3 Astra (Max)',company:'OpenAI',score:1546,low:1536,high:1556,samples:240,preview:false,costUSD:6,costUnit:'1m-tokens'});
+  assert.equal(board.rows[1].costUSD,undefined);
+  incomplete=true;
+  const saved=await collectCreativeWriting(board,catalogue);
+  assert.equal(saved.status,'saved');
+  assert.equal(saved.publishedAt,board.publishedAt);
+  assert.deepEqual(saved.rows,board.rows);
+ }finally{globalThis.fetch=original;}
+});
 test('the bundled Creative Writing data can supply the Top 15 without using Language results',()=>{
  const board=snapshot.creativeWriting;
  assert.equal(board.source,CREATIVE_WRITING_CONFIG.source);assert.equal(board.scope,'Creative Writing');assert(Number.isFinite(Date.parse(board.publishedAt)));

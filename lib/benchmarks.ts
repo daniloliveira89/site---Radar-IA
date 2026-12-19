@@ -10,7 +10,7 @@ import initialThreeD from './initial-3d.json' with {type:'json'};
 export type CostUnit='task'|'1k-images'|'minute'|'1m-tokens'|'month';
 export type BenchmarkVariant={label:string;score:number;costUSD?:number};
 export type BenchmarkRow={model:string;company:string;score:number;low?:number;high?:number;samples?:number;preview:boolean;costUSD?:number;costUnit?:CostUnit;variants?:BenchmarkVariant[]};
-export type Board={id:'text'|'image'|'video';title:string;metric:string;description:string;source:string;methodology:string;checkedAt:string;rows:BenchmarkRow[];status:'live'|'saved';error?:string;evaluation?:'aa'|'arena'|'eq-bench'|'design-arena';scope?:string;publishedAt?:string;priceCheckedAt?:string};
+export type Board={id:'text'|'image'|'video';title:string;metric:string;description:string;source:string;methodology:string;checkedAt:string;rows:BenchmarkRow[];status:'live'|'saved';error?:string;evaluation?:'aa'|'arena'|'eq-bench'|'design-arena';scope?:string;publishedAt?:string;priceCheckedAt?:string;dataset?:string};
 export type Benchmarks={boards:Board[];arenas?:Board[];creativeWriting?:Board;creativeWritingLongform?:Board;webDesign?:Board;threeD?:Board;freeAccess?:FreeAccess};
 export const BOARD_CONFIG=[
  {id:'text' as const,title:'Texto e raciocínio',metric:'AA Intelligence Index',description:'Desempenho agregado nas avaliações da Artificial Analysis. Configuração de raciocínio preservada no nome.',source:'https://artificialanalysis.ai/leaderboards/models',methodology:'https://artificialanalysis.ai/methodology/intelligence-benchmarking'},
@@ -89,32 +89,36 @@ export function parseBoard(html:string,id:Board['id']):BenchmarkRow[]{
  const headers=[...(headerRows.at(-1)?.[1]||'').matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map(m=>clean(m[1]));
  const costColumn=headers.findIndex(h=>id==='text'?/^Cost per Task\s+USD$/i.test(h):/^Pricing(?:\s+\d+)?$/i.test(h));
  const modelCol=headers.findIndex(h=>/^Model$/i.test(h));
- const mCol=modelCol>=0?modelCol:(id==='text'?0:2);
- const scoreCol=headers.findIndex(h=>/Intelligence Index|Elo/i.test(h));
- const sCol=scoreCol>=0?scoreCol:(id==='text'?1:3);
+ const scoreCol=headers.findIndex(h=>id==='text'?/Intelligence Index$/i.test(h):/^Elo$/i.test(h));
+ if(modelCol<0||scoreCol<0)throw Error('Colunas oficiais da fonte não reconhecidas');
+ const samplesCol=headers.findIndex(h=>/^Samples$/i.test(h));
  const creatorCol=headers.findIndex(h=>/^(?:Creator|Company|Provider)$/i.test(h));
  const rows:BenchmarkRow[]=[];
+ const models=new Set<string>();
  for(const tr of table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)){
   const raw=[...tr[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map(m=>m[1]),cells=raw.map(clean);
-  let model=cells[mCol];
-  if(id==='text'&&raw[mCol]){
-   const spanMatch=raw[mCol].match(/<span\b[^>]*>([\s\S]*?)<\/span>/i);
+  let model=cells[modelCol];
+  if(id==='text'&&raw[modelCol]){
+   const spanMatch=raw[modelCol].match(/<span\b[^>]*>([\s\S]*?)<\/span>/i);
    if(spanMatch){
     const intensity=clean(spanMatch[1]).replace(/,\s*default fallback/i,' with fallback').toLowerCase();
-    const baseName=clean(raw[mCol].replace(/<span\b[\s\S]*?<\/span>/gi,''));
+    const baseName=clean(raw[modelCol].replace(/<span\b[\s\S]*?<\/span>/gi,''));
     model=`${baseName} (${intensity})`;
    }
   }
-  const scoreText=cells[sCol];
+  const scoreText=cells[scoreCol];
   if(!model||!scoreText||scoreText.includes('*'))continue;
   const score=Number(scoreText.match(/^\s*(\d+(?:\.\d+)?)/)?.[1]);if(!Number.isFinite(score)||score<=0||score>(id==='text'?100:2500))continue;
-  const imgAlt=raw[mCol]?.match(/alt="([^"]+)"/i)?.[1]||raw.map(r=>r.match(/alt="([^"]+)"/i)?.[1]).find(Boolean);
+  const imgAlt=raw[modelCol]?.match(/alt="([^"]+)"/i)?.[1]||raw.map(r=>r.match(/alt="([^"]+)"/i)?.[1]).find(Boolean);
   let provider=imgAlt?imgAlt.replace(/\s+logo$/i,'').trim():'';
   if(!provider&&creatorCol>=0)provider=cells[creatorCol]||'';
   if(!provider&&cells[2]&&!/^\$|^\d/.test(cells[2]))provider=cells[2];
   const company=provider.replace('SpaceXAI','xAI').replace('SpaceXSI','xAI').replace('Microsoft AI','Microsoft').replace('Luma Labs','Luma').replace('Bytedance','ByteDance').replace('ByteDance Seed','ByteDance').replace('Alibaba-ATH','Alibaba').replace('KlingAI','Kling');
   const interval=scoreText.match(/interval\s+(\d+)\s+to\s+(\d+)/i);
-  rows.push({model,company:company||'Não informado',score,...(costColumn>=0?parseBenchmarkCost(cells[costColumn]||'',id):{}),...(interval?{low:Number(interval[1]),high:Number(interval[2])}:{}),...(id!=='text'?{samples:Number(cells[4]?.replace(/[^0-9]/g,''))||0}:{}),preview:/\bpreview|beta|experimental/i.test(model)});
+  const key=model.toLowerCase();
+  if(models.has(key))throw Error('Modelo duplicado na tabela da fonte');
+  models.add(key);
+  rows.push({model,company:company||'Não informado',score,...(costColumn>=0?parseBenchmarkCost(cells[costColumn]||'',id):{}),...(interval?{low:Number(interval[1]),high:Number(interval[2])}:{}),...(samplesCol>=0?{samples:Number(cells[samplesCol]?.replace(/[^0-9]/g,''))||0}:{}),preview:/\bpreview|beta|experimental/i.test(model)});
  }
  if(rows.length<3)throw Error('A fonte retornou poucos resultados');
  const sorted=rows.sort((a,b)=>b.score-a.score);
@@ -125,11 +129,20 @@ export async function collectBenchmarks(fallback:Benchmarks):Promise<Benchmarks>
  const router=fetchRouterCatalogue().catch(()=>undefined);
  const freeAccess=collectFreeAccess(fallback.freeAccess||initialFreeAccess,router);
  const arenas=collectArena(fallback.arenas);
- const creativeWriting=collectCreativeWriting(fallback.creativeWriting);
+ const creativeWriting=collectCreativeWriting(fallback.creativeWriting,router);
  const webDesign=collectWebDesign((fallback.webDesign?.rows.length??0)>=WEB_DESIGN_LIMIT?fallback.webDesign:initialWebDesign as Board);
  const creativeWritingLongform=Promise.all([collectLongform(fallback.creativeWritingLongform),router]).then(([board,prices])=>withLongformPrices(board,prices,new Date().toISOString(),fallback.creativeWritingLongform));
  const boards=await Promise.all(BOARD_CONFIG.map(async config=>{
-  try{const response=await fetch(config.source,{headers:{'User-Agent':'Mozilla/5.0 (compatible; RadarIA/2.0)'},signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('Fonte indisponível');const html=await response.text();if(html.length>5_000_000)throw Error('Resposta muito grande');const liveRows=parseBoard(html,config.id);const fb=fallback.boards.find(b=>b.id===config.id);if(!fb)return {...config,checkedAt:new Date().toISOString(),rows:liveRows,status:'live' as const};const liveModels=new Set(liveRows.map(r=>r.model.toLowerCase().trim()));const missingFromLive=fb.rows.filter(r=>!liveModels.has(r.model.toLowerCase().trim()));let rows=liveRows.map(r=>{const fbRow=fb.rows.find(f=>f.model.toLowerCase().trim()===r.model.toLowerCase().trim());if(fbRow)return {...r,costUSD:r.costUSD!==undefined?r.costUSD:fbRow.costUSD,costUnit:r.costUnit||fbRow.costUnit};return r;}).concat(missingFromLive);if(config.id==='text'){const fbMap=new Map(fb.rows.map(r=>[r.model.toLowerCase().trim(),r]));const required=new Set(['qwen4-max','mimo-v2.6-pro','deepseek v4.1 flash 1017 (max)','muse ember (max)','kimi k3.1 pro','gpt-6.1 sol (max)','gpt-6 astra (max)']);rows=rows.map(r=>{const k=r.model.toLowerCase().trim();if(required.has(k)&&fbMap.has(k))return {...fbMap.get(k)!,variants:r.variants??fbMap.get(k)!.variants};return r;});}if(config.id==='video'){const fbMap=new Map(fb.rows.map(r=>[r.model.toLowerCase().trim(),r]));const requiredVideo=new Set(['kling 4.0','dreamina seedance 2.5','minimax h3 (768p)','dreamina seedance 2.0','wan 3.0','flux 3 max','gemini omni flash 1.2','grok imagine video 1.5','runway gen-3 alpha','utopai x','higgsfield cinema','higgsfield dop','openai sora','luma dream machine (ray 2)','tencent hunyuanvideo']);rows=rows.map(r=>{const k=r.model.toLowerCase().trim();if(requiredVideo.has(k)&&fbMap.has(k))return fbMap.get(k)!;return r;});}return {...config,checkedAt:new Date().toISOString(),rows:rows.sort((a,b)=>b.score-a.score),status:'live' as const};}
-  catch{return {...fallback.boards.find(b=>b.id===config.id)!,status:'saved' as const,error:'Não foi possível atualizar esta avaliação. Exibindo a coleta identificada abaixo.'};}
+  try{
+   const response=await fetch(config.source,{headers:{'User-Agent':'Mozilla/5.0 (compatible; RadarIA/2.0)'},signal:AbortSignal.timeout(15000)});
+   if(!response.ok)throw Error('Fonte indisponível');
+   const html=await response.text();
+   if(html.length>5_000_000)throw Error('Resposta muito grande');
+   const rows=parseBoard(html,config.id);
+   return {...config,checkedAt:new Date().toISOString(),rows,status:'live' as const};
+  }catch{
+   const saved=fallback.boards.find(b=>b.id===config.id);
+   return {...config,checkedAt:saved?.checkedAt??'',rows:saved?.rows??[],status:'saved' as const,error:'Não foi possível atualizar esta avaliação. Exibindo a última coleta salva.'};
+  }
  }));return {boards,arenas:await arenas,creativeWriting:await creativeWriting,creativeWritingLongform:await creativeWritingLongform,webDesign:await webDesign,threeD:fallback.threeD||(initialThreeD as Board),freeAccess:await freeAccess};
 }
