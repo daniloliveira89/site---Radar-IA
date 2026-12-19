@@ -95,7 +95,15 @@ export default function Comparisons({onSourceChange}:{onSourceChange?:(source:Bo
  const boards=isArena?(data.arenas||[]):data.boards;
  const writingBoard=isLongform?'creativeWritingLongform':'creativeWriting';
  const board=is3D?(data.threeD||(initialThreeD as Board)):isWeb?data.webDesign:isWriting?(data[writingBoard]||(initial as Benchmarks)[writingBoard]):boards.find(b=>b.id===active)||boards[0];
- const companies=useMemo(()=>[...new Set((board?.rows||[]).map(row=>row.company).filter(company=>company&&company!=='Não informado'))].sort((a,b)=>a.localeCompare(b)),[board]);
+ const companies=useMemo(()=>{
+  const best=new Map<string,number>();
+  for(const row of board?.rows||[]){
+   if(!row.company||row.company==='Não informado')continue;
+   const prev=best.get(row.company);
+   if(prev===undefined||row.score>prev)best.set(row.company,row.score);
+  }
+  return [...best.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,10).map(([name])=>name);
+ },[board]);
  const selectedCompany=companies.includes(companyFilter)?companyFilter:'';
  const filteredRows=useMemo(()=>active==='text'&&selectedCompany?(board?.rows||[]).filter(row=>row.company===selectedCompany):board?.rows||[],[board,active,selectedCompany]);
  const viewMode=is3D?threeDMode:isWeb?webMode:isLongform?longformMode:isWriting?writingMode:isImage?imageMode:isVideo?videoMode:mode,valueMode=viewMode==='value'||viewMode==='value-free',freeMode=viewMode==='free'||viewMode==='value-free';
