@@ -103,7 +103,7 @@ export default function AIHours(){
     {AI_DEMAND_ESTIMATE.map((value,hour)=><div key={hour} className={hour===mh?'now':''} style={{height:`${value}%`}} title={pad(hour)}/>)}
    </div>
    <div className="ah-ticks">
-    {Array.from({length:24},(_,hour)=><span key={hour}>{hour%3===0?hour:''}</span>)}
+    {Array.from({length:24},(_,hour)=><span key={hour}>{String(hour).padStart(2,'0')}</span>)}
    </div>
   </section>
 

@@ -6,11 +6,11 @@ import type {Pricing} from '../lib/pricing';
 import {useLanguage} from './language';
 import Brand from './brand';
 export default function Plans(){
- const {t,language,locale}=useLanguage();const [data,setData]=useState<Pricing>(initial as Pricing),[loading,setLoading]=useState(false),[query,setQuery]=useState(''),[category,setCategory]=useState('all'),[free,setFree]=useState(false);
+ const {t,language,locale,timeZone}=useLanguage();const [data,setData]=useState<Pricing>(initial as Pricing),[loading,setLoading]=useState(false),[query,setQuery]=useState(''),[category,setCategory]=useState('all'),[free,setFree]=useState(false);
  async function refresh(manual=false){setLoading(true);try{const r=await fetch(import.meta.env.BASE_URL+'data/pricing.json'+(manual?'?v='+Date.now():''),{cache:'no-store'});if(!r.ok)throw Error();const p=await r.json() as Pricing;if(Array.isArray(p.services))setData(p);}catch{setData(p=>({services:p.services.map(s=>({...s,status:s.automatic?'saved':'manual'}))}));}finally{setLoading(false);}}
  useEffect(()=>{refresh();},[]);
  const money=(v:number)=>new Intl.NumberFormat(locale,{style:'currency',currency:'USD',maximumFractionDigits:2}).format(v);
- const date=(v:string)=>new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeZone:'America/Sao_Paulo'}).format(new Date(v));
+ const date=(v:string)=>new Intl.DateTimeFormat(locale,{dateStyle:'medium',timeZone}).format(new Date(v));
  const services=data.services.filter(s=>(category==='all'||s.category===category)&&(!free||s.plans.some(p=>p.monthly===0))&&(`${s.name} ${s.company} ${s.plans.map(p=>p.name).join(' ')}`).toLowerCase().includes(query.toLowerCase()));
  return <section className="pricing-panel">
  <div className="pricing-toolbar"><span className="currency-label">USD</span><button className={'refresh-button compact-refresh '+(loading?'refreshing':'')} disabled={loading} onClick={()=>refresh(true)} aria-label={t('Check prices','Consultar preços')} title={t('Check prices','Consultar preços')}><RefreshCw size={16}/></button><div className="pricing-categories">{[['all',t('All services','Todos')],['assistant',t('Assistants','Assistentes')],['creative',t('Image & video','Imagem e vídeo')],['api',t('API & usage','API e consumo')]].map(([id,label])=><button key={id} className={category===id?'active':''} onClick={()=>setCategory(id)}>{label}</button>)}</div><label className="search-box"><Search size={16}/><input aria-label={t('Search plans','Buscar planos')} placeholder={t('Search a service or plan…','Buscar serviço ou plano…')} value={query} onChange={e=>setQuery(e.target.value)}/></label><label className="free-filter"><input type="checkbox" checked={free} onChange={e=>setFree(e.target.checked)}/>{t('Has a free option','Tem opção grátis')}</label></div>

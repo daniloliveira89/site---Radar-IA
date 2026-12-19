@@ -8,11 +8,11 @@ import Brand from './brand';
 import {useLanguage} from './language';
 
 export default function MyAIs({feed}:{feed?:Feed}){
-  const {t,language,locale}=useLanguage();
+  const {t,language,locale,timeZone}=useLanguage();
   const [query,setQuery]=useState('');
   const [filter,setFilter]=useState<string>('all');
 
-  const clock=(v:string)=>new Intl.DateTimeFormat(locale,{dateStyle:'short',timeStyle:'short',timeZone:'America/Sao_Paulo'}).format(new Date(v));
+  const clock=(v:string)=>new Intl.DateTimeFormat(locale,{dateStyle:'short',timeStyle:'short',timeZone}).format(new Date(v));
 
   const filteredAccounts=useMemo(()=>{
     const q=query.toLowerCase().trim();
