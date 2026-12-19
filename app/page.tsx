@@ -2,6 +2,8 @@
 import {Suspense,lazy,useEffect,useMemo,useRef,useState} from 'react';
 import {Radar,ArrowUpRight,ArrowRight,Bookmark,Check,CheckCheck,Circle,Search,RefreshCw,X,Globe2,Layers3,Sparkles,Image as ImageIcon,Video,AudioLines,AppWindow,ChevronDown,ExternalLink,Info,Smartphone,Moon,Sun,Rss,WifiOff,Menu,Network,BarChart3,Wallet,Bot,Trophy,Clock} from 'lucide-react';
 import initialFeed from '../lib/initial-feed.json';
+import initialResets from '../lib/initial-antigravity-resets.json';
+import type {ResetData} from '../lib/antigravity-resets';
 import {COMPANIES,isNewsEligible,newsKind,type Feed,type Article} from '../lib/feed';
 import Brand from '../components/brand';
 import {useLanguage,useLabels} from '../components/language';
@@ -22,6 +24,7 @@ export default function Home(){
  const [feed,setFeed]=useState<Feed>(initialFeed as Feed),[loading,setLoading]=useState(false),[offline,setOffline]=useState(false),[snapshot,setSnapshot]=useState(true);
  const [view,setView]=useState('Novidades'),[company,setCompany]=useState('Todas'),[category,setCategory]=useState('Todas'),[query,setQuery]=useState(''),[kind,setKind]=useState('Todos');
  const [reads,setReads]=useState<string[]>([]),[saved,setSaved]=useState<Article[]>([]),[ready,setReady]=useState(false),[dark,setDark]=useState(true),[mobileMenu,setMobileMenu]=useState(false),[limit,setLimit]=useState(18);
+ const [resets,setResets]=useState<ResetData>(initialResets as ResetData);
  const [help,setHelp]=useState(false),[toast,setToast]=useState('');
  const [comparisonSource,setComparisonSource]=useState<Board|null>(null);
  const helpDialog=useRef<HTMLDialogElement>(null);
@@ -36,7 +39,7 @@ export default function Home(){
  useEffect(()=>{setLimit(18);},[view,company,category,query,kind]);
  useEffect(()=>{if(help)helpDialog.current?.showModal();else helpDialog.current?.close();},[help]);
  useEffect(()=>{if(!toast)return;const timer=setTimeout(()=>setToast(''),3500);return()=>clearTimeout(timer);},[toast]);
- async function refresh(manual:boolean){setLoading(true);try{const r=await fetch(import.meta.env.BASE_URL+'data/news.json',{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json() as Feed;if(!Array.isArray(data.articles)||!Array.isArray(data.sources))throw Error();setFeed(data);setOffline(false);setSnapshot(false);try{localStorage.setItem('radar-feed-v3',JSON.stringify(data));}catch{}if(manual)setToast(t('Collection checked: ','Coleta consultada: ')+clock(data.fetchedAt));}catch{setOffline(true);if(manual)setToast(t('Connection unavailable. Showing the saved edition.','Sem conexão. Exibindo a edição salva.'));}finally{setLoading(false);}}
+ async function refresh(manual:boolean){setLoading(true);fetch(import.meta.env.BASE_URL+'data/antigravity-resets.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>setResets(data as ResetData)).catch(()=>setResets(previous=>({...previous,status:'saved'}))); try{const r=await fetch(import.meta.env.BASE_URL+'data/news.json',{cache:'no-store'});if(!r.ok)throw Error();const data=await r.json() as Feed;if(!Array.isArray(data.articles)||!Array.isArray(data.sources))throw Error();setFeed(data);setOffline(false);setSnapshot(false);try{localStorage.setItem('radar-feed-v3',JSON.stringify(data));}catch{}if(manual)setToast(t('Collection checked: ','Coleta consultada: ')+clock(data.fetchedAt));}catch{setOffline(true);if(manual)setToast(t('Connection unavailable. Showing the saved edition.','Sem conexão. Exibindo a edição salva.'));}finally{setLoading(false);}}
  function navigate(next:string){window.scrollTo({top:0});setView(next);setMobileMenu(false);setCompany('Todas');setCategory('Todas');setQuery('');setKind('Todos');}
  function toggleSave(a:Article){setSaved(p=>p.some(x=>x.id===a.id)?p.filter(x=>x.id!==a.id):[a,...p]);setToast(savedSet.has(a.id)?t('Removed from saved.','Removida dos salvos.'):t('Saved in this browser.','Salva neste navegador.'));}
  function markAsRead(id:string){setReads(p=>p.includes(id)?p:[id,...p].slice(0,3000));}
@@ -54,6 +57,12 @@ export default function Home(){
  {mobileMenu&&<button className="menu-scrim" onClick={()=>setMobileMenu(false)} aria-label={t('Close menu','Fechar menu')}/>}
  <div className="main-shell"><button className="mobile-menu-fab icon-button" onClick={()=>setMobileMenu(true)} aria-label={t('Open menu','Abrir menu')}><Menu size={21}/></button>
  <main>{view!=='Comparativos'&&view!=='Horários'&&<div className="page-heading"><div><h1>{headings[view]}</h1></div>{showCollection&&<div className="page-heading-actions"><div className="update-line"><span className="tiny-dot"/>{snapshot?t('Saved collection','Coleta salva'):t('Last collection','Última coleta')}: {clock(feed.fetchedAt)} <span className="update-divider">·</span><span>{t('Brasília time','Horário de Brasília')}</span><button onClick={()=>navigate('Fontes')} aria-label={t('How updates work','Como as atualizações funcionam')}><Info size={13}/></button></div><button className={'refresh-button '+(loading?'refreshing':'')} onClick={()=>refresh(true)} disabled={loading}><RefreshCw size={16}/><span>{loading?t('Checking…','Consultando…'):t('Refresh','Atualizar')}</span></button></div>}</div>}
+ {newsView&&resets.event&&<aside className="antigravity-reset-notice" aria-label={t('Antigravity reset announcements','Anúncios de reset do Antigravity')}>
+ <div><strong>{t('Antigravity · latest extra reset','Antigravity · último reset extra')}</strong><span>{clock(resets.event.date)} · {t('Brasília time','Horário de Brasília')}</span></div>
+ <p>{resets.event.title}</p>
+ <small>{t('Reported by the independent GeminiReset tracker. Check the original announcement for affected models and accounts.','Informado pelo rastreador independente GeminiReset. Confira no anúncio original os modelos e contas contemplados.')} {resets.status==='saved'&&t('Showing saved data.','Exibindo dados salvos.')}</small>
+ <div className="antigravity-reset-links"><a href={resets.event.announcement} target="_blank" rel="noopener noreferrer">{t('Original announcement','Anúncio original')} <ArrowUpRight size={14}/></a><a href={resets.event.url} target="_blank" rel="noopener noreferrer">GeminiReset <ArrowUpRight size={14}/></a></div>
+ </aside>}
  {(showCollection&&offline||newsView&&failures.length>0)&&<div className="notice" role="status">{offline?<WifiOff size={17}/>:<Info size={17}/>}<span>{offline?t('Offline · saved edition.','Sem conexão · edição salva.'):t(`${failures.length} sources unavailable.`,`${failures.length} fontes indisponíveis.`)}</span>{newsView&&<button onClick={()=>navigate('Fontes')}>{t('View sources','Ver fontes')} <ArrowRight size={14}/></button>}</div>}
  {view==='Ecossistemas'||view==='Comparativos'||view==='Planos'||view==='Horários'||view==='Minhas IAs'||view==='Ranking IAs'?<Suspense fallback={<p className="compact-status">{t('Loading section…','Carregando seção…')}</p>}>{view==='Ecossistemas'?<Ecosystems/>:view==='Comparativos'?<Comparisons onSourceChange={setComparisonSource}/>:view==='Planos'?<Plans/>:view==='Horários'?<AIHours/>:view==='Minhas IAs'?<MyAIs feed={feed}/>:<MyRanking/>}</Suspense>:view==='Fontes'?<>
  <p className="compact-status source-summary">{t(`${healthy} of ${feed.sources.length} sources available.`,`${healthy} de ${feed.sources.length} fontes disponíveis.`)}</p>
