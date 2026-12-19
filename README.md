@@ -206,3 +206,7 @@ The Company · Access column starts further right so full model names are no lon
 ## v1.8.10 — Snapshot-independent input tests
 
 The free-access tests no longer pin model names, scores, or specific headlines from the live Artificial Analysis snapshot. They validate the rules with fixtures and invariants (cutoff, verified free offer, sorting, uniqueness, parentheses formatting), so routine source refreshes do not break the scheduled workflow when rankings change.
+
+## v1.8.11 — AI hours guide in Spain time
+
+A new **AI hours** (`Horários`) section brings the standalone "horários-ia" page into the site. It shows a 24-hour chart of DeepSeek API peak and off-peak prices converted to Spain time (CET in winter, CEST in summer), with weekday/weekend and season toggles, a live status line, the next price change, the estimated overall AI demand curve, and provider cards linking to official pricing pages. Only DeepSeek ties its discount to the clock; OpenAI, Anthropic and Google keep the Standard rate flat around the day and discount through batch, flex, background or priority modes. The guide is an editorial snapshot verified on Dec 19, 2026, not a live feed.
