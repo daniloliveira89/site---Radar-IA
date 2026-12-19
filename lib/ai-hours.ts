@@ -3,22 +3,16 @@
 
 export type Season = 'winter' | 'summer';
 export type DayType = 'weekday' | 'weekend';
-export type Tone = 'full' | 'discount' | 'premium' | 'flat';
 
 export type ClockHour = {hour: number; peak: boolean; factor: 1 | 0.5};
 export type Zone = {start: number; end: number; peak: boolean};
 export type PeakWindow = {start: number; end: number};
-
-/** Date shown as "checked on" for the provider comparison. */
-export const HOURS_CHECKED_AT = '2026-12-19';
 
 /** DeepSeek API peak windows, in minutes from midnight UTC, Monday to Friday. */
 export const DEEPSEEK_PEAK_UTC: ReadonlyArray<PeakWindow> = [
   {start: 1 * 60, end: 4 * 60},
   {start: 6 * 60, end: 10 * 60},
 ];
-
-export const DEEPSEEK_PRICING_URL = 'https://api-docs.deepseek.com/quick_start/pricing';
 
 export const MADRID_TZ = 'Europe/Madrid';
 
@@ -107,102 +101,3 @@ export function nextDeepSeekChange(now: Date): {at: Date; toPeak: boolean} {
   }
   throw new Error('No DeepSeek price transition found within ten days.');
 }
-
-export type ProviderRate = {
-  label: string;
-  labelPt: string;
-  value?: string;
-  tone: Tone;
-};
-
-export type ProviderGuide = {
-  id: string;
-  company: string;
-  name: string;
-  clock: boolean;
-  lead: string;
-  leadPt: string;
-  rows: ProviderRate[];
-  note: string;
-  notePt: string;
-  source: string;
-  sourceLabel: string;
-  sourceLabelPt: string;
-};
-
-/** Editorial snapshot of official pricing pages checked on HOURS_CHECKED_AT. */
-export const PROVIDER_GUIDES: ReadonlyArray<ProviderGuide> = [
-  {
-    id: 'deepseek',
-    company: 'DeepSeek',
-    name: 'DeepSeek API',
-    clock: true,
-    lead: 'The only major API we checked with a clock-based price. Off-peak costs half of the peak rate.',
-    leadPt: 'O único grande API que verificamos com preço por horário. Fora de pico custa metade do preço de pico.',
-    rows: [
-      {label: 'Peak (full price)', labelPt: 'Pico (preço cheio)', value: '100%', tone: 'full'},
-      {label: 'Off-peak', labelPt: 'Fora de pico', value: '50%', tone: 'discount'},
-      {label: 'Weekends & Chinese public holidays', labelPt: 'Fins de semana e feriados na China', value: '50%', tone: 'discount'},
-    ],
-    note: 'Peak: 01:00–04:00 and 06:00–10:00 UTC, Monday to Friday, excluding Chinese public holidays.',
-    notePt: 'Pico: 01:00–04:00 e 06:00–10:00 UTC, de segunda a sexta, exceto feriados públicos na China.',
-    source: DEEPSEEK_PRICING_URL,
-    sourceLabel: 'DeepSeek official pricing',
-    sourceLabelPt: 'Tabela oficial do DeepSeek',
-  },
-  {
-    id: 'openai',
-    company: 'OpenAI',
-    name: 'OpenAI API',
-    clock: false,
-    lead: 'The Standard price is the same at any hour. Savings depend on the processing mode, not on the clock.',
-    leadPt: 'O preço Standard é o mesmo a qualquer hora. O desconto depende do modo de processamento, não do relógio.',
-    rows: [
-      {label: 'Standard (interactive use)', labelPt: 'Standard (uso interativo)', value: '100%', tone: 'full'},
-      {label: 'Batch API', labelPt: 'Batch API', value: '−50%', tone: 'discount'},
-      {label: 'Background: 2h / 8h window', labelPt: 'Background: janela de 2h / 8h', value: '−30% / −40%', tone: 'discount'},
-    ],
-    note: 'Fast and Ultrafast modes cost more. Discounted background windows are in public beta on selected models.',
-    notePt: 'Fast e Ultrafast custam mais caro. As janelas de background com desconto estão em beta público em modelos selecionados.',
-    source: 'https://platform.openai.com/docs/pricing',
-    sourceLabel: 'OpenAI official pricing',
-    sourceLabelPt: 'Tabela oficial da OpenAI',
-  },
-  {
-    id: 'anthropic',
-    company: 'Anthropic',
-    name: 'Claude API',
-    clock: false,
-    lead: 'Standard rates do not change by time of day. Batch processing halves the token price.',
-    leadPt: 'As tarifas Standard não mudam com o horário. O processamento em lote reduz o preço dos tokens pela metade.',
-    rows: [
-      {label: 'Standard', labelPt: 'Standard', value: '100%', tone: 'full'},
-      {label: 'Batch API', labelPt: 'Batch API', value: '−50%', tone: 'discount'},
-      {label: 'Fast mode', labelPt: 'Fast mode', tone: 'premium'},
-    ],
-    note: 'Chat subscriptions (Pro, Max) have a fixed monthly price.',
-    notePt: 'Assinaturas de chat (Pro, Max) têm preço mensal fixo.',
-    source: 'https://platform.claude.com/docs/en/about-claude/pricing',
-    sourceLabel: 'Anthropic official pricing',
-    sourceLabelPt: 'Tabela oficial da Anthropic',
-  },
-  {
-    id: 'google',
-    company: 'Google',
-    name: 'Gemini API',
-    clock: false,
-    lead: 'The Standard price is flat across the day. Batch and Flex cut the rate in half; Priority costs more.',
-    leadPt: 'O preço Standard é fixo ao longo do dia. Batch e Flex reduzem a tarifa pela metade; Priority custa mais caro.',
-    rows: [
-      {label: 'Standard', labelPt: 'Standard', value: '100%', tone: 'full'},
-      {label: 'Batch API', labelPt: 'Batch API', value: '−50%', tone: 'discount'},
-      {label: 'Flex', labelPt: 'Flex', value: '−50%', tone: 'discount'},
-      {label: 'Priority', labelPt: 'Priority', tone: 'premium'},
-    ],
-    note: 'No clock-based discount is published for the Gemini API.',
-    notePt: 'Não há desconto por horário publicado para a Gemini API.',
-    source: 'https://ai.google.dev/gemini-api/docs/pricing',
-    sourceLabel: 'Google Gemini official pricing',
-    sourceLabelPt: 'Tabela oficial do Google Gemini',
-  },
-];

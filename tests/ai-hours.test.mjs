@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  AI_DEMAND_ESTIMATE,DEEPSEEK_PEAK_UTC,HOURS_CHECKED_AT,PROVIDER_GUIDES,
+  AI_DEMAND_ESTIMATE,DEEPSEEK_PEAK_UTC,
   isDeepSeekPeak,isSpainWeekend,nextDeepSeekChange,scheduleZones,seasonForDate,spainDaySchedule,spainOffsetMinutes,spainWeekday
 } from '../lib/ai-hours.ts';
 
@@ -100,16 +100,15 @@ test('estimated AI demand covers 24 hours and peaks late afternoon',()=>{
   assert.equal(AI_DEMAND_ESTIMATE.indexOf(max),16,'Demand estimate should peak at 16:00 Spain time');
 });
 
-test('provider guide keeps only DeepSeek as clock-based and links official sources',()=>{
-  assert.equal(PROVIDER_GUIDES.length,4);
-  assert.deepEqual(PROVIDER_GUIDES.filter(p=>p.clock).map(p=>p.id),['deepseek']);
-  assert.deepEqual(PROVIDER_GUIDES.map(p=>p.id),['deepseek','openai','anthropic','google']);
-  for(const p of PROVIDER_GUIDES){
-    assert.match(p.source,/^https:\/\//,p.id);
-    assert(p.lead&&p.leadPt&&p.note&&p.notePt&&p.sourceLabel&&p.sourceLabelPt,p.id);
-    assert(p.rows.length>=3,p.id);
+test('weekend and Chinese holiday mode is off-peak for all 24 hours in both seasons',()=>{
+  for(const season of ['winter','summer']){
+    const schedule=spainDaySchedule(season,'weekend');
+    assert.equal(schedule.length,24);
+    assert(schedule.every(h=>h.peak===false&&h.factor===0.5));
   }
-  const openai=PROVIDER_GUIDES.find(p=>p.id==='openai');
-  assert(openai.rows.some(r=>r.value==='−50%')&&openai.rows.some(r=>r.value==='−30% / −40%'));
-  assert.match(HOURS_CHECKED_AT,/^2026-12-19$/);
+});
+
+test('demand estimate matches the source page values used for the bars and ticks',()=>{
+  assert.deepEqual(AI_DEMAND_ESTIMATE,[35,25,18,15,15,18,25,35,50,65,75,82,80,78,82,92,100,98,90,80,72,65,55,45]);
+  assert.equal(AI_DEMAND_ESTIMATE[16],100,'Peak estimate is 100% at 16:00 Spain time');
 });

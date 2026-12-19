@@ -210,3 +210,7 @@ The free-access tests no longer pin model names, scores, or specific headlines f
 ## v1.8.11 — AI hours guide in Spain time
 
 A new **AI hours** (`Horários`) section brings the standalone "horários-ia" page into the site. It shows a 24-hour chart of DeepSeek API peak and off-peak prices converted to Spain time (CET in winter, CEST in summer), with weekday/weekend and season toggles, a live status line, the next price change, the estimated overall AI demand curve, and provider cards linking to official pricing pages. Only DeepSeek ties its discount to the clock; OpenAI, Anthropic and Google keep the Standard rate flat around the day and discount through batch, flex, background or priority modes. The guide is an editorial snapshot verified on Dec 19, 2026, not a live feed.
+
+## v1.8.12 — Faithful horários-ia layout
+
+The **AI hours** (`Horários`) tab was rebuilt to match the newer standalone `horarios-ia` page from Downloads as closely as possible. The DeepSeek hourly strip now labels every hour (00–23) directly under its bar, the estimated-load chart keeps its 3-hour ticks (0, 3, 6 … 21), and the page keeps the original status line, winter/summer and weekday/weekend-or-Chinese-holiday toggles, peak/off-peak range summaries, demand estimate and notes with the original source links. The site shell, EN/PT switch and light/dark themes are preserved.
