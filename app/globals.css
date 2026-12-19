@@ -1491,3 +1491,137 @@ footer {
   font-size: 11px;
   white-space: nowrap;
 }
+
+/* Multi-select company filter dropdown with checkboxes */
+.company-multi-select {
+  position: relative;
+  display: inline-flex;
+}
+
+.company-multi-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 11px 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background .16s ease, border-color .16s ease, color .16s ease;
+}
+
+.company-multi-trigger:hover,
+.company-multi-trigger.is-filtered {
+  background: var(--soft);
+  border-color: color-mix(in srgb, var(--green) 42%, var(--line));
+}
+
+.company-multi-trigger.is-filtered {
+  color: var(--green);
+  font-weight: 600;
+}
+
+.company-multi-trigger svg {
+  color: var(--muted);
+  transition: transform .16s ease;
+}
+
+.company-multi-trigger svg.is-open {
+  transform: rotate(180deg);
+}
+
+.company-multi-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 220px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.24);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.company-multi-clear {
+  align-self: flex-end;
+  padding: 4px 8px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.company-multi-clear:hover {
+  background: var(--soft);
+}
+
+.company-multi-option {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 9px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  color: var(--text);
+  cursor: pointer;
+  transition: background .14s ease;
+}
+
+.company-multi-option:hover {
+  background: var(--side);
+}
+
+.company-multi-option.is-checked {
+  background: var(--soft);
+  font-weight: 600;
+}
+
+.company-multi-option input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--green);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Cost column spacing in non-value Compare views */
+.score-chart-cost table {
+  min-width: 760px;
+}
+
+.score-chart-cost .score-model-col {
+  width: 40%;
+}
+
+.score-chart-cost .score-access-col {
+  width: 39%;
+}
+
+.score-chart-cost .score-price,
+.score-chart-value .score-price {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 700px) {
+  .company-multi-menu {
+    left: 0;
+    right: auto;
+  }
+}
