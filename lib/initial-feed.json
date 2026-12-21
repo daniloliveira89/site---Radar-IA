@@ -856,7 +856,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 12,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "deepmind",
@@ -865,7 +865,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "google",
@@ -874,7 +874,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "google-gemini-models",
@@ -883,7 +883,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 7,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "google-innovation",
@@ -892,7 +892,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "google-dev",
@@ -901,7 +901,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "google-aistudio",
@@ -910,7 +910,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 19,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "anthropic",
@@ -919,7 +919,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "anthropic-models",
@@ -928,7 +928,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "deepseek",
@@ -937,7 +937,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "xai",
@@ -946,7 +946,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z",
+      "checkedAt": "2026-12-21T07:20:28.783Z",
       "error": "HTTP 403"
     },
     {
@@ -956,16 +956,17 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "z-ai",
       "company": "Z AI",
       "name": "Z.ai · GLM",
       "url": "https://www.zhipuai.cn/en/research",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-21T07:20:28.783Z",
+      "error": "fetch failed"
     },
     {
       "id": "bfl",
@@ -974,7 +975,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "runway",
@@ -983,7 +984,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 5,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "luma",
@@ -992,7 +993,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "midjourney",
@@ -1001,7 +1002,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z",
+      "checkedAt": "2026-12-21T07:20:28.783Z",
       "error": "HTTP 403"
     },
     {
@@ -1011,7 +1012,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "meta",
@@ -1020,7 +1021,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     },
     {
       "id": "mistral",
@@ -1029,13 +1030,13 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-20T23:39:29.359Z"
+      "checkedAt": "2026-12-21T07:20:28.783Z"
     }
   ],
-  "fetchedAt": "2026-12-20T23:39:29.359Z",
-  "nextCheckAt": "2026-12-21T05:39:29.359Z",
+  "fetchedAt": "2026-12-21T07:20:28.783Z",
+  "nextCheckAt": "2026-12-21T13:20:28.783Z",
   "antigravityResets": {
-    "checkedAt": "2026-12-20T23:39:30.375Z",
+    "checkedAt": "2026-12-21T07:20:30.030Z",
     "status": "live",
     "event": {
       "title": "Resetting Gemini quota for everyone!",
