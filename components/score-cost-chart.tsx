@@ -8,13 +8,15 @@ const COLORS:Record<string,string>={Anthropic:'#c4785c',OpenAI:'var(--text)',Goo
 const color=(company:string)=>COLORS[company]??'#8f9b52';
 
 type Point={x:number;y:number;id:string;company:string;name:string;effort?:string};
+// Companies visible when the chart opens. The others are one click away in the legend.
+const DEFAULT_COMPANIES=new Set(['Anthropic','OpenAI','Google','Kimi','Meta','DeepSeek']);
 
 export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
  const {t,locale}=useLanguage();
  const box=useRef<HTMLDivElement>(null);
  const [width,setWidth]=useState(900);
  const [hover,setHover]=useState<Point|null>(null);
- const [hidden,setHidden]=useState<ReadonlySet<string>>(new Set());
+ const [flipped,setFlipped]=useState<ReadonlySet<string>>(new Set());
  const [showPareto,setShowPareto]=useState(true);
  useEffect(()=>{
   if(!box.current)return;
@@ -35,17 +37,27 @@ export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
  if(!plotted.length)return null;
  const all=plotted.flatMap(s=>s.points);
  // Scales use every model, so the axes stay put when some are hidden.
+ // If a site filter leaves none of the default companies, show everything.
+ const hasDefault=plotted.some(s=>DEFAULT_COMPANIES.has(s.company));
+ const offByDefault=(company:string)=>hasDefault&&!DEFAULT_COMPANIES.has(company);
+ const hidden=new Set(plotted.filter(s=>offByDefault(s.company)!==flipped.has(s.id)).map(s=>s.id));
  const visible=plotted.filter(s=>!hidden.has(s.id));
  const shown=visible.flatMap(s=>s.points);
- const off=plotted.filter(s=>hidden.has(s.id));
+ // Chips only for models removed one by one; hidden companies stay in the legend.
+ const off=plotted.filter(s=>hidden.has(s.id)&&!offByDefault(s.company));
  const toggle=(ids:string[])=>{
   setHover(null);
-  setHidden(previous=>{
-   const next=new Set(previous),restore=ids.every(id=>next.has(id));
-   for(const id of ids){if(restore)next.delete(id);else next.add(id);}
+  const restore=ids.every(id=>hidden.has(id));
+  setFlipped(previous=>{
+   const next=new Set(previous);
+   for(const id of ids){
+    if(hidden.has(id)!==restore)continue;
+    if(next.has(id))next.delete(id);else next.add(id);
+   }
    return next;
   });
  };
+ const showAll=()=>setFlipped(new Set(plotted.filter(s=>offByDefault(s.company)).map(s=>s.id)));
  const best=plotted.map(s=>s.points.reduce((a,b)=>b.y>a.y?b:a));
 
  const height=Math.round(Math.min(580,Math.max(440,width*.56)));
@@ -91,16 +103,13 @@ export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
  return <figure className="sc-chart">
   <figcaption>
    <h4>{t('Score vs. cost per task','Score × custo por tarefa','Puntuación × coste por tarea')}</h4>
-   <p>{t(`Top ${rows.length} models by score. Each line joins the effort levels of one model.`,`${rows.length} melhores modelos por score. Cada linha liga os níveis de esforço de um modelo.`,`Los ${rows.length} mejores modelos por puntuación. Cada línea une los niveles de esfuerzo de un modelo.`)}</p>
   </figcaption>
   <div className="sc-legend">
-   <span><i className="sc-key-quad"/>{t('Above median score, below median cost','Score acima e custo abaixo da mediana','Puntuación sobre y coste bajo la mediana')}</span>
    <button type="button" className={showPareto?'':'sc-off'} aria-pressed={showPareto} onClick={()=>setShowPareto(!showPareto)}><i className="sc-key-pareto"/>{t('Pareto line','Linha de Pareto','Línea de Pareto')}</button>
   </div>
   <div className="sc-legend">{companies.map(c=>{const ids=plotted.filter(s=>s.company===c).map(s=>s.id),isOff=ids.every(id=>hidden.has(id));return <button key={c} type="button" className={isOff?'sc-off':''} aria-pressed={!isOff} onClick={()=>toggle(ids)}><i style={{background:color(c)}}/>{c}</button>;})}</div>
-  <p className="sc-note">{t('Click a model or company to hide it.','Clique num modelo ou empresa para apagar do gráfico.','Haz clic en un modelo o empresa para ocultarlo.')}</p>
-  {off.length>0&&<div className="sc-legend">
-   <button type="button" onClick={()=>setHidden(new Set())}><strong>{t('Show all','Mostrar todos','Mostrar todos')}</strong></button>
+  {hidden.size>0&&<div className="sc-legend">
+   <button type="button" onClick={showAll}><strong>{t('Show all','Mostrar todos','Mostrar todos')}</strong></button>
    {off.map(s=><button key={s.id} type="button" className="sc-chip" onClick={()=>toggle([s.id])}>+ {s.name}</button>)}
   </div>}
   <div className="sc-scroll" ref={box}>
