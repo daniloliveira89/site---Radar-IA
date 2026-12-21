@@ -5,6 +5,7 @@ import initialFeed from '../lib/initial-feed.json';
 import initialResets from '../lib/initial-antigravity-resets.json';
 import type {ResetData} from '../lib/antigravity-resets';
 import {COMPANIES,isNewsEligible,newsKind,type Feed,type Article} from '../lib/feed';
+import ResetNotifications from '../components/reset-notifications';
 import Brand from '../components/brand';
 import {useLanguage,useLabels,LanguageFlags} from '../components/language';
 import {newsCardSummary} from '../lib/news-brief';
@@ -64,6 +65,7 @@ export default function Home(){
  <div className="antigravity-reset-row"><p>{resets.event.title}</p><div className="antigravity-reset-links"><a href={resets.event.announcement} target="_blank" rel="noopener noreferrer">{t('Original announcement','Anúncio original','Anuncio original')} <ArrowUpRight size={14}/></a><a href={resets.event.url} target="_blank" rel="noopener noreferrer">GeminiReset <ArrowUpRight size={14}/></a></div></div>
  <small className="antigravity-reset-tooltip" role="tooltip">{resetHoverNote}</small>
  </aside>}
+ {newsView&&<ResetNotifications/>}
  {(showCollection&&offline||newsView&&unexpectedFailures.length>0)&&<div className="notice" role="status">{offline?<WifiOff size={17}/>:<Info size={17}/>}<span>{offline?t('Offline · saved edition.','Sem conexão · edição salva.'):t(`${unexpectedFailures.length} ${unexpectedFailures.length===1?'source':'sources'} unavailable.`,`${unexpectedFailures.length} ${unexpectedFailures.length===1?'fonte indisponível':'fontes indisponíveis'}.`)}</span>{newsView&&<button onClick={()=>navigate('Fontes')}>{t('View sources','Ver fontes')} <ArrowRight size={14}/></button>}</div>}
  {view==='Ecossistemas'||view==='Comparativos'||view==='Planos'||view==='Horários'||view==='Minhas IAs'||view==='Ranking IAs'?<Suspense fallback={<p className="compact-status">{t('Loading section…','Carregando seção…')}</p>}>{view==='Ecossistemas'?<Ecosystems/>:view==='Comparativos'?<Comparisons onSourceChange={setComparisonSource}/>:view==='Planos'?<Plans/>:view==='Horários'?<AIHours/>:view==='Minhas IAs'?<MyAIs feed={feed}/>:<MyRanking/>}</Suspense>:view==='Fontes'?<>
  <p className="compact-status source-summary">{t(`${healthy} of ${feed.sources.length} sources available.`,`${healthy} de ${feed.sources.length} fontes disponíveis.`)}</p>

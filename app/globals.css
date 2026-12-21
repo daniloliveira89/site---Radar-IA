@@ -1625,3 +1625,9 @@ footer {
     right: auto;
   }
 }
+
+.reset-push {margin: 4px 0 16px; font-size: 13px;}
+.reset-push summary, .reset-push button, .reset-push a {min-height: 44px; align-items: center;}
+.reset-push a {display: inline-flex; padding-inline: 8px;}
+.reset-push p {line-height: 1.5; overflow-wrap: anywhere;}
+.reset-push textarea {display: block; width: 100%; font-size: 16px;}

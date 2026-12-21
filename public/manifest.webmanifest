@@ -3,6 +3,7 @@
   "short_name": "Radar AI",
   "lang": "en",
   "description": "Your AI observatory. Model launches, ecosystems, comparisons and plans.",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
