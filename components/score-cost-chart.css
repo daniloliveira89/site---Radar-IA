@@ -3,7 +3,9 @@
 .sc-chart figcaption p,.sc-note{margin:0;font-size:11px;color:var(--muted);line-height:1.7}
 .sc-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:11px;color:var(--muted)}
 .sc-legend>*{display:flex;align-items:center;gap:6px;padding:0;font-size:11px}
-.sc-legend button[aria-pressed=true]{color:var(--text);font-weight:700}
+.sc-legend button[aria-pressed=false]{opacity:.4;text-decoration:line-through}
+.sc-legend .sc-chip{padding:2px 8px;border:1px solid var(--line);border-radius:5px}
+.sc-pointing,.sc-hit{cursor:pointer}
 .sc-legend i{width:8px;height:8px;border-radius:50%}
 .sc-legend .sc-key-quad{width:14px;height:10px;border-radius:2px;background:#34a85326}
 .sc-legend .sc-key-pareto{width:16px;height:0;border-radius:0;border-top:2px dotted var(--text)}
