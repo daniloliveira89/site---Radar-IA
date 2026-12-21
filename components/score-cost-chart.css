@@ -1,0 +1,20 @@
+.sc-chart{margin:18px 0 24px;padding:0}
+.sc-chart h4{margin:0 0 4px;font-size:16px}
+.sc-chart figcaption p,.sc-note{margin:0;font-size:11px;color:var(--muted);line-height:1.7}
+.sc-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:11px;color:var(--muted)}
+.sc-legend>*{display:flex;align-items:center;gap:6px;padding:0;font-size:11px}
+.sc-legend button[aria-pressed=true]{color:var(--text);font-weight:700}
+.sc-legend i{width:8px;height:8px;border-radius:50%}
+.sc-legend .sc-key-quad{width:14px;height:10px;border-radius:2px;background:#34a85326}
+.sc-legend .sc-key-pareto{width:16px;height:0;border-radius:0;border-top:2px dotted var(--text)}
+.sc-scroll{overflow-x:auto;margin-top:10px}
+.sc-stage{position:relative}
+.sc-stage svg{display:block}
+.sc-quad{fill:#34a85318}
+.sc-grid{stroke:var(--line)}
+.sc-tick{font-size:10px;fill:var(--muted)}
+.sc-axis{font-size:11px;fill:var(--text)}
+.sc-label{font-size:11px;fill:var(--text);paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.sc-leader{stroke:var(--muted);opacity:.5}
+.sc-pareto{fill:none;stroke:var(--text);stroke-width:2.5;stroke-dasharray:0 6;stroke-linecap:round;pointer-events:none}
+.sc-tip{position:absolute;pointer-events:none;display:flex;flex-direction:column;gap:3px;padding:8px 10px;max-width:200px;font-size:11px;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 20px #0002}

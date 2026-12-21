@@ -13,6 +13,7 @@ import {modelAccess} from '../lib/model-access';
 import {hasUserPaidModel} from '../lib/my-ais';
 import {initialFreeAccess,withFlowImageAccess,writingChatAccess,webDesignChatAccess,type FreeOffer} from '../lib/free-access';
 import Brand from './brand';
+import ScoreCostChart from './score-cost-chart';
 import {useLanguage} from './language';
 import {comparisonLimit,freeComparisonLimit,selectComparisonRows,DEFAULT_COMPARISON_MODE,selectNonRedLanguageValueRows,LANGUAGE_TOP_LIMIT,IMAGE_TOP_LIMIT} from '../lib/benchmark-selection';
 import {costPerScore,highestScoreAbove,isBelowAnyAbove,isTiedWithBestAbove,filterRedValueRows} from '../lib/benchmark-value';
@@ -222,6 +223,7 @@ export default function Comparisons({onSourceChange}:{onSourceChange?:(source:Bo
  {valueMode&&(isLongform||board.dataset)&&<p className="free-value-note">{t('API price reference:','Referência de preço da API:')} <a href="https://openrouter.ai/models" target="_blank" rel="noopener noreferrer">OpenRouter</a> · {t('1M tokens (50% input, 50% output). Missing prices show —.','1 milhão de tokens (50% entrada, 50% saída). Preços ausentes aparecem como —.')}</p>}
  {valueMode&&isArena&&!board.dataset&&<p className="free-value-note">{board.id==='text'?t('API reference: 1M tokens, 50% input + 50% output. Compare within this source only.','Referência de API: 1M tokens, 50% entrada + 50% saída. Compare apenas nesta fonte.'):t('Arena publishes no comparable API price for this board. Cost per score is unavailable (—); models remain ordered by score.','A Arena não publica preço de API comparável nesta tabela. Custo por ponto indisponível (—); modelos permanecem ordenados por nota.')}</p>}
  {valueMode&&freeMode&&<p className="free-value-note">{t('Free quotas apply. The API price shown is separate from free access.','Há cotas grátis. O preço de API exibido é separado do acesso grátis.')}</p>}
+ {active==='text'&&!isArena&&!freeMode&&<ScoreCostChart rows={selectComparisonRows(filteredRows,'top','text',offers,LANGUAGE_TOP_LIMIT)}/>}
  {rows.length>0?<Plot board={board} rows={rows} offers={offers} valueMode={valueMode} is3D={is3D}/>:<div className="empty-state">{is3D?t('3D modeling comparison is currently unavailable.','O comparativo 3D está indisponível.'):isWeb?t('The DesignArena ranking is temporarily unavailable.','O ranking do DesignArena está temporariamente indisponível.'):isLongform&&!freeMode?t('EQ-Bench Longform is currently unavailable. Try refreshing later.','O EQ-Bench Longform está indisponível. Tente atualizar mais tarde.'):isArena&&!freeMode?t('Arena is currently unavailable. Try refreshing later.','A Arena está indisponível. Tente atualizar mais tarde.'):valueMode?t('No published API prices in this edition.','Nenhum preço de API publicado nesta edição.'):t('No verified free models in this edition.','Nenhum modelo grátis verificado nesta edição.')}</div>}
  
  {is3D&&<div className="three-d-plans-container" style={{marginTop:'28px',paddingTop:'22px',borderTop:'1px solid var(--line)'}}>
