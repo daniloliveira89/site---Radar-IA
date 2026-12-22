@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "id": "Luma:https://lumalabs.ai/news/introducing-luma-build",
+      "company": "Luma",
+      "title": "Conheça Luma Build: the app store for creatives",
+      "originalTitle": "Introducing Luma Build: the app store for creatives",
+      "excerpt": "",
+      "url": "https://lumalabs.ai/news/introducing-luma-build",
+      "date": "2026-12-21T20:45:39.232Z",
+      "category": "Aplicativos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da Luma sobre aplicativos e ferramentas de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
+      "newsKind": "Ecossistema"
+    },
+    {
       "id": "Anthropic:https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "company": "Anthropic",
       "title": "Conheça Claude Opus 5.6 and Claude Sonnet 5.6",
@@ -14,6 +28,36 @@
         "programação"
       ],
       "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: programação.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "Kimi:https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "company": "Kimi",
+      "title": "Kimi K3.2 Flash",
+      "originalTitle": "Kimi K3.2 Flash",
+      "excerpt": "Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs.",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "date": "2026-12-21T12:00:00.000Z",
+      "category": "Vídeo",
+      "important": true,
+      "topics": [
+        "janela de contexto"
+      ],
+      "summary": "Anúncio sobre geração e edição de vídeo. Entre os temas citados pela fonte: janela de contexto.",
+      "newsKind": "Novo modelo"
+    },
+    {
+      "id": "OpenAI:https://openai.com/index/introducing-gpt-6-2-cyber",
+      "company": "OpenAI",
+      "title": "Conheça GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21T00:00:00.000Z",
+      "category": "Modelos",
+      "important": true,
+      "topics": [],
+      "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
       "newsKind": "Novo modelo"
     },
     {
@@ -829,23 +873,6 @@
       "newsKind": "Novo modelo"
     },
     {
-      "id": "OpenAI:https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "company": "OpenAI",
-      "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "originalTitle": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
-      "excerpt": "CodeRabbit uses GPT-6.1 Sol to investigate security risks across complex codebases. Its security agent helps developers review findings and proposed fixes.",
-      "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "date": "2026-10-26T13:45:00.000Z",
-      "category": "Modelos",
-      "important": true,
-      "topics": [
-        "programação",
-        "agentes e ferramentas"
-      ],
-      "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: programação, agentes e ferramentas.",
-      "newsKind": "Novo modelo"
-    },
-    {
       "id": "Kimi:https://www.kimi.com/en/blog/kimi-k3-1-pro",
       "company": "Kimi",
       "title": "Kimi K3.1 Pro",
@@ -872,7 +899,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 12,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "deepmind",
@@ -881,7 +908,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "google",
@@ -890,7 +917,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "google-gemini-models",
@@ -899,7 +926,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 7,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "google-innovation",
@@ -908,7 +935,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "google-dev",
@@ -917,7 +944,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "google-aistudio",
@@ -926,7 +953,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 19,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "anthropic",
@@ -935,7 +962,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "anthropic-models",
@@ -944,7 +971,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "deepseek",
@@ -953,7 +980,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "xai",
@@ -962,7 +989,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z",
+      "checkedAt": "2026-12-22T02:11:19.737Z",
       "error": "HTTP 403"
     },
     {
@@ -971,8 +998,8 @@
       "name": "Kimi · Moonshot",
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "count": 2,
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "z-ai",
@@ -981,7 +1008,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "bfl",
@@ -990,7 +1017,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "runway",
@@ -999,7 +1026,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 5,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "luma",
@@ -1007,8 +1034,8 @@
       "name": "Luma AI News",
       "url": "https://lumalabs.ai/news",
       "status": "ok",
-      "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "count": 1,
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "midjourney",
@@ -1017,7 +1044,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z",
+      "checkedAt": "2026-12-22T02:11:19.737Z",
       "error": "HTTP 403"
     },
     {
@@ -1027,7 +1054,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "meta",
@@ -1036,7 +1063,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     },
     {
       "id": "mistral",
@@ -1045,13 +1072,13 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-21T19:50:42.342Z"
+      "checkedAt": "2026-12-22T02:11:19.737Z"
     }
   ],
-  "fetchedAt": "2026-12-21T19:50:42.342Z",
-  "nextCheckAt": "2026-12-22T01:50:42.342Z",
+  "fetchedAt": "2026-12-22T02:11:19.737Z",
+  "nextCheckAt": "2026-12-22T08:11:19.737Z",
   "antigravityResets": {
-    "checkedAt": "2026-12-21T19:50:43.864Z",
+    "checkedAt": "2026-12-22T02:11:21.495Z",
     "status": "live",
     "event": {
       "title": "Resetting Gemini quota for everyone!",

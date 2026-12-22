@@ -7,8 +7,43 @@
       "description": "Desempenho agregado nas avaliações da Artificial Analysis. Configuração de raciocínio preservada no nome.",
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "methodology": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-      "checkedAt": "2026-12-21T19:50:43.541Z",
+      "checkedAt": "2026-12-22T02:11:21.106Z",
       "rows": [
+        {
+          "model": "Claude Opus 5.6 (max with fallback)",
+          "company": "Anthropic",
+          "score": 65,
+          "costUSD": 11.56,
+          "costUnit": "task",
+          "preview": false,
+          "variants": [
+            {
+              "label": "max with fallback",
+              "score": 65,
+              "costUSD": 11.5578
+            },
+            {
+              "label": "xhigh with fallback",
+              "score": 62,
+              "costUSD": 3.4771
+            },
+            {
+              "label": "high with fallback",
+              "score": 61,
+              "costUSD": 2.1985
+            },
+            {
+              "label": "medium with fallback",
+              "score": 59,
+              "costUSD": 1.6224
+            },
+            {
+              "label": "low with fallback",
+              "score": 59,
+              "costUSD": 1.4432
+            }
+          ]
+        },
         {
           "model": "Claude Fable 5.2 (max with fallback)",
           "company": "Anthropic",
@@ -80,6 +115,41 @@
           ]
         },
         {
+          "model": "Claude Sonnet 5.6 (max with fallback)",
+          "company": "Anthropic",
+          "score": 59,
+          "costUSD": 7.89,
+          "costUnit": "task",
+          "preview": false,
+          "variants": [
+            {
+              "label": "max with fallback",
+              "score": 59,
+              "costUSD": 7.8862
+            },
+            {
+              "label": "xhigh with fallback",
+              "score": 57,
+              "costUSD": 2.829
+            },
+            {
+              "label": "high with fallback",
+              "score": 54,
+              "costUSD": 1.4246
+            },
+            {
+              "label": "medium with fallback",
+              "score": 49,
+              "costUSD": 0.741
+            },
+            {
+              "label": "low with fallback",
+              "score": 46,
+              "costUSD": 0.5562
+            }
+          ]
+        },
+        {
           "model": "Gemini 4 Neon (xhigh)",
           "company": "Google",
           "score": 59,
@@ -106,41 +176,6 @@
               "label": "low",
               "score": 39,
               "costUSD": 1.0164
-            }
-          ]
-        },
-        {
-          "model": "Claude Opus 5.5 (max with fallback)",
-          "company": "Anthropic",
-          "score": 55,
-          "costUSD": 12.22,
-          "costUnit": "task",
-          "preview": false,
-          "variants": [
-            {
-              "label": "max with fallback",
-              "score": 55,
-              "costUSD": 12.2221
-            },
-            {
-              "label": "xhigh with fallback",
-              "score": 54,
-              "costUSD": 7.398
-            },
-            {
-              "label": "high with fallback",
-              "score": 48,
-              "costUSD": 4.1666
-            },
-            {
-              "label": "medium with fallback",
-              "score": 45,
-              "costUSD": 2.9117
-            },
-            {
-              "label": "low with fallback",
-              "score": 32,
-              "costUSD": 1.1643
             }
           ]
         },
@@ -240,41 +275,6 @@
           ]
         },
         {
-          "model": "Claude Sonnet 5.5 (max with fallback)",
-          "company": "Anthropic",
-          "score": 52,
-          "costUSD": 12.25,
-          "costUnit": "task",
-          "preview": false,
-          "variants": [
-            {
-              "label": "max with fallback",
-              "score": 52,
-              "costUSD": 12.2482
-            },
-            {
-              "label": "xhigh with fallback",
-              "score": 46,
-              "costUSD": 4.9636
-            },
-            {
-              "label": "high with fallback",
-              "score": 38,
-              "costUSD": 1.9796
-            },
-            {
-              "label": "medium with fallback",
-              "score": 28,
-              "costUSD": 0.9412
-            },
-            {
-              "label": "low with fallback",
-              "score": 23,
-              "costUSD": 0.6284
-            }
-          ]
-        },
-        {
           "model": "Gemini 4 Hydrogen (xhigh)",
           "company": "Google",
           "score": 50,
@@ -351,7 +351,7 @@
           "preview": false
         },
         {
-          "model": "Kimi K3.1 Pro",
+          "model": "Kimi K3.1 Pro (max)",
           "company": "Kimi",
           "score": 43,
           "costUSD": 4.59,
@@ -460,7 +460,24 @@
           "score": 37,
           "costUSD": 0.0882,
           "costUnit": "task",
-          "preview": false
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 37,
+              "costUSD": 0.0882
+            },
+            {
+              "label": "xhigh",
+              "score": 35,
+              "costUSD": 0.0733
+            },
+            {
+              "label": "high",
+              "score": 34,
+              "costUSD": 0.063
+            }
+          ]
         },
         {
           "model": "Mistral 5 Flash (max)",
@@ -742,7 +759,7 @@
       "description": "Geração de imagem a partir de texto. Preferências humanas em comparações cegas; não mede edição de imagem.",
       "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "methodology": "https://artificialanalysis.ai/methodology/image",
-      "checkedAt": "2026-12-21T19:50:43.596Z",
+      "checkedAt": "2026-12-22T02:11:21.120Z",
       "rows": [
         {
           "model": "GPT Image 2.6 Sunburst (max)",
@@ -1701,7 +1718,7 @@
       "description": "Geração de vídeo com áudio a partir de texto. Não mistura resultados de imagem para vídeo ou vídeo sem áudio.",
       "source": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
       "methodology": "https://artificialanalysis.ai/video/methodology",
-      "checkedAt": "2026-12-21T19:50:43.573Z",
+      "checkedAt": "2026-12-22T02:11:21.157Z",
       "rows": [
         {
           "model": "Muse Video 2 (720p)",
@@ -1711,7 +1728,7 @@
           "costUnit": "minute",
           "low": 1247,
           "high": 1273,
-          "samples": 6090,
+          "samples": 6154,
           "preview": false
         },
         {
@@ -1722,7 +1739,7 @@
           "costUnit": "minute",
           "low": 1196,
           "high": 1222,
-          "samples": 5755,
+          "samples": 5811,
           "preview": false
         },
         {
@@ -1733,27 +1750,27 @@
           "costUnit": "minute",
           "low": 1183,
           "high": 1211,
-          "samples": 4154,
+          "samples": 4211,
           "preview": false
         },
         {
           "model": "Agnes Video 3.0 Preview",
           "company": "Sapiens AI",
-          "score": 1174,
+          "score": 1172,
           "costUSD": 4.8,
           "costUnit": "minute",
-          "low": 1162,
-          "high": 1186,
-          "samples": 7273,
+          "low": 1160,
+          "high": 1184,
+          "samples": 7325,
           "preview": true
         },
         {
           "model": "Utopai X",
           "company": "Utopai Studios",
-          "score": 1171,
-          "low": 1160,
-          "high": 1182,
-          "samples": 10173,
+          "score": 1172,
+          "low": 1161,
+          "high": 1183,
+          "samples": 10236,
           "preview": false
         },
         {
@@ -1764,18 +1781,18 @@
           "costUnit": "minute",
           "low": 1158,
           "high": 1180,
-          "samples": 10785,
+          "samples": 10857,
           "preview": false
         },
         {
           "model": "MiniMax H3 (768p)",
           "company": "MiniMax",
-          "score": 1161,
+          "score": 1160,
           "costUSD": 4.8,
           "costUnit": "minute",
-          "low": 1150,
-          "high": 1172,
-          "samples": 10907,
+          "low": 1149,
+          "high": 1171,
+          "samples": 10975,
           "preview": false
         },
         {
@@ -1786,7 +1803,7 @@
           "costUnit": "minute",
           "low": 1144,
           "high": 1168,
-          "samples": 7531,
+          "samples": 7595,
           "preview": false
         },
         {
@@ -1797,7 +1814,7 @@
           "costUnit": "minute",
           "low": 1140,
           "high": 1162,
-          "samples": 10831,
+          "samples": 10898,
           "preview": false
         },
         {
@@ -1808,18 +1825,18 @@
           "costUnit": "minute",
           "low": 1137,
           "high": 1161,
-          "samples": 7233,
+          "samples": 7303,
           "preview": false
         },
         {
           "model": "MAGI-2",
           "company": "Sand.ai",
-          "score": 1149,
+          "score": 1148,
           "costUSD": 4.8,
           "costUnit": "minute",
-          "low": 1137,
-          "high": 1161,
-          "samples": 7020,
+          "low": 1136,
+          "high": 1160,
+          "samples": 7086,
           "preview": false
         },
         {
@@ -1830,7 +1847,7 @@
           "costUnit": "minute",
           "low": 1136,
           "high": 1160,
-          "samples": 7235,
+          "samples": 7295,
           "preview": false
         },
         {
@@ -1841,7 +1858,7 @@
           "costUnit": "minute",
           "low": 1137,
           "high": 1159,
-          "samples": 8349,
+          "samples": 8419,
           "preview": false
         },
         {
@@ -1852,18 +1869,18 @@
           "costUnit": "minute",
           "low": 1135,
           "high": 1157,
-          "samples": 9875,
+          "samples": 9944,
           "preview": false
         },
         {
           "model": "Kling 4.0",
           "company": "Kling",
-          "score": 1143,
+          "score": 1142,
           "costUSD": 12.6,
           "costUnit": "minute",
-          "low": 1130,
-          "high": 1156,
-          "samples": 5527,
+          "low": 1129,
+          "high": 1155,
+          "samples": 5585,
           "preview": false
         },
         {
@@ -1874,18 +1891,18 @@
           "costUnit": "minute",
           "low": 1124,
           "high": 1146,
-          "samples": 9894,
+          "samples": 9972,
           "preview": false
         },
         {
           "model": "FLUX 3",
           "company": "Black Forest Labs",
-          "score": 1135,
+          "score": 1134,
           "costUSD": 14.4,
           "costUnit": "minute",
-          "low": 1124,
-          "high": 1146,
-          "samples": 9895,
+          "low": 1123,
+          "high": 1145,
+          "samples": 9941,
           "preview": false
         },
         {
@@ -1896,40 +1913,40 @@
           "costUnit": "minute",
           "low": 1122,
           "high": 1144,
-          "samples": 8225,
+          "samples": 8300,
           "preview": false
         },
         {
           "model": "P-Video-2-Pro",
           "company": "Pruna AI",
-          "score": 1126,
+          "score": 1125,
           "costUSD": 5.7,
           "costUnit": "minute",
-          "low": 1114,
-          "high": 1138,
-          "samples": 6762,
+          "low": 1113,
+          "high": 1137,
+          "samples": 6820,
           "preview": false
         },
         {
           "model": "Gemini Omni Flash 1.1",
           "company": "Google",
-          "score": 1120,
+          "score": 1119,
           "costUSD": 9.12,
           "costUnit": "minute",
-          "low": 1109,
-          "high": 1131,
-          "samples": 11236,
+          "low": 1108,
+          "high": 1130,
+          "samples": 11292,
           "preview": false
         },
         {
           "model": "Pika H3 Flex",
           "company": "Pika Art",
-          "score": 1119,
+          "score": 1118,
           "costUSD": 2.1,
           "costUnit": "minute",
-          "low": 1108,
-          "high": 1130,
-          "samples": 7829,
+          "low": 1107,
+          "high": 1129,
+          "samples": 7905,
           "preview": false
         },
         {
@@ -1940,7 +1957,7 @@
           "costUnit": "minute",
           "low": 1104,
           "high": 1130,
-          "samples": 4845,
+          "samples": 4919,
           "preview": false
         },
         {
@@ -1949,9 +1966,9 @@
           "score": 1095,
           "costUSD": 13.2,
           "costUnit": "minute",
-          "low": 1080,
-          "high": 1110,
-          "samples": 3680,
+          "low": 1081,
+          "high": 1109,
+          "samples": 3732,
           "preview": false
         },
         {
@@ -1962,7 +1979,7 @@
           "costUnit": "minute",
           "low": 1056,
           "high": 1078,
-          "samples": 8719,
+          "samples": 8782,
           "preview": false
         },
         {
@@ -1973,7 +1990,7 @@
           "costUnit": "minute",
           "low": 1037,
           "high": 1059,
-          "samples": 8781,
+          "samples": 8849,
           "preview": false
         },
         {
@@ -1984,7 +2001,7 @@
           "costUnit": "minute",
           "low": 1033,
           "high": 1055,
-          "samples": 10237,
+          "samples": 10301,
           "preview": false
         },
         {
@@ -1995,16 +2012,16 @@
           "costUnit": "minute",
           "low": 1029,
           "high": 1055,
-          "samples": 5079,
+          "samples": 5132,
           "preview": false
         },
         {
           "model": "MAGI-2 Preview",
           "company": "Sand.ai",
-          "score": 1034,
-          "low": 1023,
-          "high": 1045,
-          "samples": 10377,
+          "score": 1033,
+          "low": 1022,
+          "high": 1044,
+          "samples": 10454,
           "preview": true
         },
         {
@@ -2015,7 +2032,7 @@
           "costUnit": "minute",
           "low": 1019,
           "high": 1041,
-          "samples": 9445,
+          "samples": 9509,
           "preview": false
         },
         {
@@ -2026,7 +2043,7 @@
           "costUnit": "minute",
           "low": 1018,
           "high": 1040,
-          "samples": 8604,
+          "samples": 8659,
           "preview": false
         },
         {
@@ -2037,7 +2054,7 @@
           "costUnit": "minute",
           "low": 1000,
           "high": 1022,
-          "samples": 8333,
+          "samples": 8395,
           "preview": false
         },
         {
@@ -2046,18 +2063,18 @@
           "score": 1000,
           "costUSD": 10.08,
           "costUnit": "minute",
-          "samples": 9553,
+          "samples": 9614,
           "preview": false
         },
         {
           "model": "Grok Imagine Video 1.5 Lite",
           "company": "xAI",
-          "score": 987,
+          "score": 986,
           "costUSD": 8.4,
           "costUnit": "minute",
-          "low": 976,
-          "high": 998,
-          "samples": 11006,
+          "low": 975,
+          "high": 997,
+          "samples": 11066,
           "preview": false
         },
         {
@@ -2068,7 +2085,7 @@
           "costUnit": "minute",
           "low": 960,
           "high": 986,
-          "samples": 5262,
+          "samples": 5326,
           "preview": false
         },
         {
@@ -2079,7 +2096,7 @@
           "costUnit": "minute",
           "low": 950,
           "high": 974,
-          "samples": 8027,
+          "samples": 8101,
           "preview": false
         },
         {
@@ -2090,7 +2107,7 @@
           "costUnit": "minute",
           "low": 938,
           "high": 962,
-          "samples": 8964,
+          "samples": 9021,
           "preview": false
         },
         {
@@ -2101,7 +2118,7 @@
           "costUnit": "minute",
           "low": 937,
           "high": 961,
-          "samples": 7956,
+          "samples": 8006,
           "preview": false
         },
         {
@@ -2112,7 +2129,7 @@
           "costUnit": "minute",
           "low": 920,
           "high": 944,
-          "samples": 7854,
+          "samples": 7919,
           "preview": false
         },
         {
@@ -2123,7 +2140,7 @@
           "costUnit": "minute",
           "low": 919,
           "high": 943,
-          "samples": 7725,
+          "samples": 7777,
           "preview": false
         },
         {
@@ -2134,18 +2151,18 @@
           "costUnit": "minute",
           "low": 916,
           "high": 940,
-          "samples": 8668,
+          "samples": 8739,
           "preview": false
         },
         {
           "model": "Vidu Q3 Turbo",
           "company": "Vidu",
-          "score": 900,
+          "score": 899,
           "costUSD": 3.9,
           "costUnit": "minute",
-          "low": 888,
-          "high": 912,
-          "samples": 8272,
+          "low": 887,
+          "high": 911,
+          "samples": 8328,
           "preview": false
         },
         {
@@ -2156,7 +2173,7 @@
           "costUnit": "minute",
           "low": 864,
           "high": 890,
-          "samples": 8317,
+          "samples": 8376,
           "preview": false
         },
         {
@@ -2167,7 +2184,7 @@
           "costUnit": "minute",
           "low": 813,
           "high": 839,
-          "samples": 8051,
+          "samples": 8110,
           "preview": false
         },
         {
@@ -2178,7 +2195,7 @@
           "costUnit": "minute",
           "low": 809,
           "high": 837,
-          "samples": 7752,
+          "samples": 7824,
           "preview": false
         }
       ],
@@ -12224,7 +12241,7 @@
         "company": "DeepSeek",
         "score": 75.6,
         "preview": false,
-        "costUSD": 1.185735,
+        "costUSD": 1.198194,
         "costUnit": "1m-tokens"
       },
       {
@@ -12884,7 +12901,7 @@
         "company": "OpenAI",
         "score": 35.8,
         "preview": false,
-        "costUSD": 0.1035,
+        "costUSD": 0.22499999999999998,
         "costUnit": "1m-tokens"
       },
       {
@@ -12918,7 +12935,7 @@
         "company": "Google",
         "score": 34.4,
         "preview": false,
-        "costUSD": 0.075,
+        "costUSD": 0.045,
         "costUnit": "1m-tokens"
       },
       {
@@ -13034,9 +13051,9 @@
         "preview": false
       }
     ],
-    "checkedAt": "2026-12-21T19:50:44.197Z",
+    "checkedAt": "2026-12-22T02:11:21.409Z",
     "status": "live",
-    "priceCheckedAt": "2026-12-21T19:50:44.197Z"
+    "priceCheckedAt": "2026-12-22T02:11:21.409Z"
   },
   "webDesign": {
     "id": "text",
@@ -13287,7 +13304,7 @@
         "route": "api",
         "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "prime-intellect/intellect-4",
           "prime-intellect/intellect-4-20261218"
@@ -13299,7 +13316,7 @@
         "route": "api",
         "url": "https://openrouter.ai/scaledown/toolcall-fast:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "scaledown/toolcall-fast",
           "scaledown/toolcall-fast-20261215"
@@ -13311,7 +13328,7 @@
         "route": "api",
         "url": "https://openrouter.ai/~recursive/flint-latest:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "~recursive/flint-latest",
           "~recursive/flint-latest"
@@ -13323,7 +13340,7 @@
         "route": "api",
         "url": "https://openrouter.ai/recursive/flint-v1.1:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "recursive/flint-v1.1",
           "recursive/flint-v1.1-20261202"
@@ -13335,7 +13352,7 @@
         "route": "api",
         "url": "https://openrouter.ai/scaledown/toolcall:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "scaledown/toolcall",
           "scaledown/toolcall-20261201"
@@ -13347,7 +13364,7 @@
         "route": "api",
         "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "liquid/lfm-3-1.7b",
           "liquid/lfm-3-1.7b-20261106"
@@ -13359,7 +13376,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "nvidia/nemotron-3.5-super-vl",
           "nvidia/nemotron-3.5-super-vl-20261015"
@@ -13371,7 +13388,7 @@
         "route": "api",
         "url": "https://openrouter.ai/~z-ai/glm-latest:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "~z-ai/glm-latest",
           "~z-ai/glm-latest"
@@ -13383,7 +13400,7 @@
         "route": "api",
         "url": "https://openrouter.ai/z-ai/glm-5.3:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "z-ai/glm-5.3",
           "z-ai/glm-5.3-20260816"
@@ -13395,7 +13412,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "nvidia/nemotron-3.5-lightning",
           "nvidia/nemotron-3.5-lightning-20260807"
@@ -13407,7 +13424,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "nvidia/nemotron-3-ultra-550b-a55b",
           "nvidia/nemotron-3-ultra-550b-a55b-20260604"
@@ -13419,7 +13436,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428"
@@ -13431,7 +13448,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "google/gemma-4-26b-a4b-it",
           "google/gemma-4-26b-a4b-it-20260403"
@@ -13443,7 +13460,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "modelIds": [
           "google/gemma-4-31b-it",
           "google/gemma-4-31b-it-20260402"
@@ -13583,7 +13600,7 @@
         "route": "chat",
         "url": "https://chat.deepseek.com/",
         "source": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-21T19:50:42.418Z"
+        "checkedAt": "2026-12-22T02:11:19.794Z"
       },
       {
         "model": "GPT-6.1 Terra",
@@ -13615,7 +13632,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-21T19:50:42.420Z",
+        "checkedAt": "2026-12-22T02:11:19.795Z",
         "scope": "family"
       },
       {
@@ -13624,7 +13641,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-21T19:50:42.420Z",
+        "checkedAt": "2026-12-22T02:11:19.795Z",
         "scope": "family"
       },
       {
@@ -13746,7 +13763,7 @@
         "limitsEn": "Daily credits; queues, resolution and account/region limits apply.",
         "limitsPt": "Créditos diários; filas e limites de resolução, conta e região.",
         "source": "https://dreamina.capcut.com/pt-br/resource/seedream-4-5",
-        "checkedAt": "2026-12-21T19:50:42.424Z"
+        "checkedAt": "2026-12-22T02:11:19.798Z"
       },
       {
         "model": "Dreamina Seedance 2.5",
@@ -13761,7 +13778,7 @@
           "Dreamina Seedance 2.5 (720p)"
         ],
         "source": "https://dreamina.capcut.com/pt-br/seedance/seedance-2-5",
-        "checkedAt": "2026-12-21T19:50:42.425Z"
+        "checkedAt": "2026-12-22T02:11:19.798Z"
       },
       {
         "model": "Dreamina Seedance 2.0",
@@ -13776,7 +13793,7 @@
           "Dreamina Seedance 2.0 (720p)"
         ],
         "source": "https://dreamina.capcut.com/tools/seedance-2-0",
-        "checkedAt": "2026-12-21T19:50:42.425Z"
+        "checkedAt": "2026-12-22T02:11:19.799Z"
       },
       {
         "model": "Nano Banana Pro",
@@ -13800,7 +13817,7 @@
       {
         "id": "router",
         "url": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-21T19:50:42.417Z",
+        "checkedAt": "2026-12-22T02:11:19.793Z",
         "status": "live"
       },
       {
@@ -13812,7 +13829,7 @@
       {
         "id": "deepseek",
         "url": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-21T19:50:42.418Z",
+        "checkedAt": "2026-12-22T02:11:19.794Z",
         "status": "live"
       },
       {
@@ -13824,7 +13841,7 @@
       {
         "id": "anthropic",
         "url": "https://claude.com/pricing",
-        "checkedAt": "2026-12-21T19:50:42.420Z",
+        "checkedAt": "2026-12-22T02:11:19.795Z",
         "status": "live"
       },
       {
@@ -13987,7 +14004,7 @@
             "limitsPt": "Créditos diários; filas e limites de resolução, conta e região."
           }
         ],
-        "checkedAt": "2026-12-21T19:50:42.424Z",
+        "checkedAt": "2026-12-22T02:11:19.798Z",
         "status": "live"
       },
       {
@@ -14014,7 +14031,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-21T19:50:42.425Z",
+        "checkedAt": "2026-12-22T02:11:19.798Z",
         "status": "live"
       },
       {
@@ -14041,7 +14058,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-21T19:50:42.425Z",
+        "checkedAt": "2026-12-22T02:11:19.799Z",
         "status": "live"
       },
       {
