@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "Kimi:https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "company": "Kimi",
+      "title": "Kimi K3.2 Flash",
+      "originalTitle": "Kimi K3.2 Flash",
+      "excerpt": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "date": "2026-12-22T12:00:00.000Z",
+      "category": "Vídeo",
+      "important": true,
+      "topics": [
+        "raciocínio",
+        "programação",
+        "janela de contexto",
+        "agentes e ferramentas"
+      ],
+      "summary": "Anúncio sobre geração e edição de vídeo. Entre os temas citados pela fonte: raciocínio, programação, janela de contexto.",
+      "newsKind": "Novo modelo"
+    },
+    {
       "id": "Luma:https://lumalabs.ai/news/introducing-luma-build",
       "company": "Luma",
       "title": "Conheça Luma Build: the app store for creatives",
@@ -28,22 +47,6 @@
         "programação"
       ],
       "summary": "Anúncio sobre modelos de IA. Entre os temas citados pela fonte: programação.",
-      "newsKind": "Novo modelo"
-    },
-    {
-      "id": "Kimi:https://www.kimi.com/en/blog/kimi-k3-2-flash",
-      "company": "Kimi",
-      "title": "Kimi K3.2 Flash",
-      "originalTitle": "Kimi K3.2 Flash",
-      "excerpt": "Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs.",
-      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
-      "date": "2026-12-21T12:00:00.000Z",
-      "category": "Vídeo",
-      "important": true,
-      "topics": [
-        "janela de contexto"
-      ],
-      "summary": "Anúncio sobre geração e edição de vídeo. Entre os temas citados pela fonte: janela de contexto.",
       "newsKind": "Novo modelo"
     },
     {
@@ -859,20 +862,6 @@
       "newsKind": "Novo modelo"
     },
     {
-      "id": "OpenAI:https://openai.com/index/introducing-gpt-6-1-terra",
-      "company": "OpenAI",
-      "title": "Conheça GPT-6.1 Terra",
-      "originalTitle": "Introducing GPT-6.1 Terra",
-      "excerpt": "Delivering fast and capable computer use at scale",
-      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "date": "2026-10-26T18:00:00.000Z",
-      "category": "Modelos",
-      "important": true,
-      "topics": [],
-      "summary": "Publicação da OpenAI sobre modelos de IA. Abra o anúncio para conferir os recursos e as condições de acesso.",
-      "newsKind": "Novo modelo"
-    },
-    {
       "id": "Kimi:https://www.kimi.com/en/blog/kimi-k3-1-pro",
       "company": "Kimi",
       "title": "Kimi K3.1 Pro",
@@ -898,8 +887,8 @@
       "name": "OpenAI News",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "count": 12,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "count": 11,
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "deepmind",
@@ -908,7 +897,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "google",
@@ -917,7 +906,7 @@
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "google-gemini-models",
@@ -926,7 +915,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
       "count": 7,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "google-innovation",
@@ -935,7 +924,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "google-dev",
@@ -944,7 +933,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "google-aistudio",
@@ -953,7 +942,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 19,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "anthropic",
@@ -962,7 +951,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "anthropic-models",
@@ -971,7 +960,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "deepseek",
@@ -980,7 +969,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "xai",
@@ -989,7 +978,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-22T02:11:19.737Z",
+      "checkedAt": "2026-12-22T17:35:09.484Z",
       "error": "HTTP 403"
     },
     {
@@ -999,16 +988,17 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "z-ai",
       "company": "Z AI",
       "name": "Z.ai · GLM",
       "url": "https://www.zhipuai.cn/en/research",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "status": "error",
+      "count": 0,
+      "checkedAt": "2026-12-22T17:35:09.484Z",
+      "error": "fetch failed"
     },
     {
       "id": "bfl",
@@ -1017,7 +1007,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "runway",
@@ -1026,7 +1016,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 5,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "luma",
@@ -1035,7 +1025,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "midjourney",
@@ -1044,7 +1034,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-22T02:11:19.737Z",
+      "checkedAt": "2026-12-22T17:35:09.484Z",
       "error": "HTTP 403"
     },
     {
@@ -1054,7 +1044,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "meta",
@@ -1063,7 +1053,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     },
     {
       "id": "mistral",
@@ -1072,13 +1062,13 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-22T02:11:19.737Z"
+      "checkedAt": "2026-12-22T17:35:09.484Z"
     }
   ],
-  "fetchedAt": "2026-12-22T02:11:19.737Z",
-  "nextCheckAt": "2026-12-22T08:11:19.737Z",
+  "fetchedAt": "2026-12-22T17:35:09.484Z",
+  "nextCheckAt": "2026-12-22T23:35:09.484Z",
   "antigravityResets": {
-    "checkedAt": "2026-12-22T02:11:21.495Z",
+    "checkedAt": "2026-12-22T17:35:11.454Z",
     "status": "live",
     "event": {
       "title": "Resetting Gemini quota for everyone!",
