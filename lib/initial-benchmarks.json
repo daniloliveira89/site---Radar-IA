@@ -7,7 +7,7 @@
       "description": "Desempenho agregado nas avaliações da Artificial Analysis. Configuração de raciocínio preservada no nome.",
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "methodology": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-      "checkedAt": "2026-12-23T00:31:43.140Z",
+      "checkedAt": "2026-12-23T07:19:06.116Z",
       "rows": [
         {
           "model": "Claude Opus 5.6 (max with fallback)",
@@ -769,7 +769,7 @@
       "description": "Geração de imagem a partir de texto. Preferências humanas em comparações cegas; não mede edição de imagem.",
       "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "methodology": "https://artificialanalysis.ai/methodology/image",
-      "checkedAt": "2026-12-23T00:31:43.204Z",
+      "checkedAt": "2026-12-23T07:19:06.159Z",
       "rows": [
         {
           "model": "GPT Image 2.6 Sunburst (max)",
@@ -1728,8 +1728,19 @@
       "description": "Geração de vídeo com áudio a partir de texto. Não mistura resultados de imagem para vídeo ou vídeo sem áudio.",
       "source": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
       "methodology": "https://artificialanalysis.ai/video/methodology",
-      "checkedAt": "2026-12-23T00:31:43.173Z",
+      "checkedAt": "2026-12-23T07:19:06.147Z",
       "rows": [
+        {
+          "model": "Kling 4.5 Preview",
+          "company": "Kling",
+          "score": 1269,
+          "costUSD": 14.76,
+          "costUnit": "minute",
+          "low": 1254,
+          "high": 1284,
+          "samples": 4842,
+          "preview": true
+        },
         {
           "model": "Muse Video 2 (720p)",
           "company": "Meta",
@@ -7895,7 +7906,7 @@
     "methodology": "https://arena.ai/how-it-works",
     "dataset": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
     "publishedAt": "2026-12-20",
-    "checkedAt": "2026-12-23T00:31:43.592Z",
+    "checkedAt": "2026-12-23T07:19:06.642Z",
     "status": "live",
     "rows": [
       {
@@ -8285,7 +8296,7 @@
         "high": 1470,
         "samples": 3186,
         "preview": false,
-        "costUSD": 4.610400000000001,
+        "costUSD": 4.2485,
         "costUnit": "1m-tokens"
       },
       {
@@ -8398,7 +8409,7 @@
         "high": 1458,
         "samples": 10709,
         "preview": false,
-        "costUSD": 1.1658,
+        "costUSD": 1.52,
         "costUnit": "1m-tokens"
       },
       {
@@ -8516,13 +8527,13 @@
         "high": 1454,
         "samples": 9476,
         "preview": false,
-        "costUSD": 1.110223,
+        "costUSD": 1.198194,
         "costUnit": "1m-tokens",
         "variants": [
           {
             "label": "default",
             "score": 1446,
-            "costUSD": 1.110223
+            "costUSD": 1.198194
           },
           {
             "label": "high",
@@ -8658,7 +8669,7 @@
         "high": 1443,
         "samples": 16417,
         "preview": false,
-        "costUSD": 0.355,
+        "costUSD": 0.16249999999999998,
         "costUnit": "1m-tokens"
       },
       {
@@ -12018,7 +12029,7 @@
         "preview": false
       }
     ],
-    "priceCheckedAt": "2026-12-23T00:31:43.592Z"
+    "priceCheckedAt": "2026-12-23T07:19:06.642Z"
   },
   "creativeWritingLongform": {
     "id": "text",
@@ -12175,7 +12186,7 @@
         "company": "Kimi",
         "score": 79.9,
         "preview": false,
-        "costUSD": 4.610400000000001,
+        "costUSD": 4.2485,
         "costUnit": "1m-tokens"
       },
       {
@@ -12239,7 +12250,7 @@
         "company": "Z AI",
         "score": 77.9,
         "preview": false,
-        "costUSD": 1.1658,
+        "costUSD": 1.52,
         "costUnit": "1m-tokens"
       },
       {
@@ -12263,7 +12274,7 @@
         "company": "DeepSeek",
         "score": 75.6,
         "preview": false,
-        "costUSD": 1.110223,
+        "costUSD": 1.198194,
         "costUnit": "1m-tokens"
       },
       {
@@ -12731,7 +12742,7 @@
         "company": "Google",
         "score": 50.7,
         "preview": false,
-        "costUSD": 0.1275,
+        "costUSD": 0.15,
         "costUnit": "1m-tokens"
       },
       {
@@ -13011,7 +13022,7 @@
         "company": "Não informado",
         "score": 31.4,
         "preview": false,
-        "costUSD": 0.061875000000000006,
+        "costUSD": 0.15,
         "costUnit": "1m-tokens"
       },
       {
@@ -13069,9 +13080,9 @@
         "preview": false
       }
     ],
-    "checkedAt": "2026-12-23T00:31:43.461Z",
+    "checkedAt": "2026-12-23T07:19:06.313Z",
     "status": "live",
-    "priceCheckedAt": "2026-12-23T00:31:43.461Z"
+    "priceCheckedAt": "2026-12-23T07:19:06.313Z"
   },
   "webDesign": {
     "id": "text",
@@ -13322,7 +13333,7 @@
         "route": "api",
         "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "prime-intellect/intellect-4",
           "prime-intellect/intellect-4-20261218"
@@ -13334,7 +13345,7 @@
         "route": "api",
         "url": "https://openrouter.ai/~recursive/flint-latest:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "~recursive/flint-latest",
           "~recursive/flint-latest"
@@ -13346,7 +13357,7 @@
         "route": "api",
         "url": "https://openrouter.ai/recursive/flint-v1.1:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "recursive/flint-v1.1",
           "recursive/flint-v1.1-20261202"
@@ -13358,7 +13369,7 @@
         "route": "api",
         "url": "https://openrouter.ai/scaledown/toolcall:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "scaledown/toolcall",
           "scaledown/toolcall-20261201"
@@ -13370,7 +13381,7 @@
         "route": "api",
         "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "liquid/lfm-3-1.7b",
           "liquid/lfm-3-1.7b-20261106"
@@ -13382,7 +13393,7 @@
         "route": "api",
         "url": "https://openrouter.ai/particle-ai/particle-1:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "particle-ai/particle-1",
           "particle-ai/particle-1-20261027"
@@ -13394,7 +13405,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "nvidia/nemotron-3.5-super-vl",
           "nvidia/nemotron-3.5-super-vl-20261015"
@@ -13406,7 +13417,7 @@
         "route": "api",
         "url": "https://openrouter.ai/~z-ai/glm-latest:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "~z-ai/glm-latest",
           "~z-ai/glm-latest"
@@ -13418,7 +13429,7 @@
         "route": "api",
         "url": "https://openrouter.ai/z-ai/glm-5.3:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "z-ai/glm-5.3",
           "z-ai/glm-5.3-20260816"
@@ -13430,7 +13441,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "nvidia/nemotron-3.5-lightning",
           "nvidia/nemotron-3.5-lightning-20260807"
@@ -13442,7 +13453,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "nvidia/nemotron-3-ultra-550b-a55b",
           "nvidia/nemotron-3-ultra-550b-a55b-20260604"
@@ -13454,7 +13465,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428"
@@ -13466,7 +13477,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "google/gemma-4-26b-a4b-it",
           "google/gemma-4-26b-a4b-it-20260403"
@@ -13478,7 +13489,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "modelIds": [
           "google/gemma-4-31b-it",
           "google/gemma-4-31b-it-20260402"
@@ -13618,7 +13629,7 @@
         "route": "chat",
         "url": "https://chat.deepseek.com/",
         "source": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-23T00:31:42.290Z"
+        "checkedAt": "2026-12-23T07:19:04.781Z"
       },
       {
         "model": "GPT-6.1 Terra",
@@ -13650,7 +13661,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-23T00:31:42.292Z",
+        "checkedAt": "2026-12-23T07:19:04.784Z",
         "scope": "family"
       },
       {
@@ -13659,7 +13670,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-23T00:31:42.292Z",
+        "checkedAt": "2026-12-23T07:19:04.784Z",
         "scope": "family"
       },
       {
@@ -13781,7 +13792,7 @@
         "limitsEn": "Daily credits; queues, resolution and account/region limits apply.",
         "limitsPt": "Créditos diários; filas e limites de resolução, conta e região.",
         "source": "https://dreamina.capcut.com/pt-br/resource/seedream-4-5",
-        "checkedAt": "2026-12-23T00:31:42.294Z"
+        "checkedAt": "2026-12-23T07:19:04.787Z"
       },
       {
         "model": "Dreamina Seedance 2.5",
@@ -13796,7 +13807,7 @@
           "Dreamina Seedance 2.5 (720p)"
         ],
         "source": "https://dreamina.capcut.com/pt-br/seedance/seedance-2-5",
-        "checkedAt": "2026-12-23T00:31:42.295Z"
+        "checkedAt": "2026-12-23T07:19:04.787Z"
       },
       {
         "model": "Dreamina Seedance 2.0",
@@ -13811,7 +13822,7 @@
           "Dreamina Seedance 2.0 (720p)"
         ],
         "source": "https://dreamina.capcut.com/tools/seedance-2-0",
-        "checkedAt": "2026-12-23T00:31:42.295Z"
+        "checkedAt": "2026-12-23T07:19:04.788Z"
       },
       {
         "model": "Nano Banana Pro",
@@ -13835,7 +13846,7 @@
       {
         "id": "router",
         "url": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-23T00:31:42.289Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "status": "live"
       },
       {
@@ -13847,7 +13858,7 @@
       {
         "id": "deepseek",
         "url": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-23T00:31:42.290Z",
+        "checkedAt": "2026-12-23T07:19:04.781Z",
         "status": "live"
       },
       {
@@ -13859,7 +13870,7 @@
       {
         "id": "anthropic",
         "url": "https://claude.com/pricing",
-        "checkedAt": "2026-12-23T00:31:42.292Z",
+        "checkedAt": "2026-12-23T07:19:04.784Z",
         "status": "live"
       },
       {
@@ -14022,7 +14033,7 @@
             "limitsPt": "Créditos diários; filas e limites de resolução, conta e região."
           }
         ],
-        "checkedAt": "2026-12-23T00:31:42.294Z",
+        "checkedAt": "2026-12-23T07:19:04.787Z",
         "status": "live"
       },
       {
@@ -14049,7 +14060,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-23T00:31:42.295Z",
+        "checkedAt": "2026-12-23T07:19:04.787Z",
         "status": "live"
       },
       {
@@ -14076,7 +14087,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-23T00:31:42.295Z",
+        "checkedAt": "2026-12-23T07:19:04.788Z",
         "status": "live"
       },
       {
