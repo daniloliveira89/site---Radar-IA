@@ -7,25 +7,25 @@
       "description": "Desempenho agregado nas avaliações da Artificial Analysis. Configuração de raciocínio preservada no nome.",
       "source": "https://artificialanalysis.ai/leaderboards/models",
       "methodology": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-      "checkedAt": "2026-12-24T00:27:11.228Z",
+      "checkedAt": "2026-12-24T07:28:44.589Z",
       "rows": [
         {
           "model": "Claude Opus 5.6 (max with fallback)",
           "company": "Anthropic",
           "score": 65,
-          "costUSD": 11.56,
+          "costUSD": 11.54,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "max with fallback",
               "score": 65,
-              "costUSD": 11.5578
+              "costUSD": 11.5357
             },
             {
               "label": "xhigh with fallback",
               "score": 62,
-              "costUSD": 3.4771
+              "costUSD": 3.4765
             },
             {
               "label": "high with fallback",
@@ -48,19 +48,19 @@
           "model": "Claude Fable 5.2 (max with fallback)",
           "company": "Anthropic",
           "score": 62,
-          "costUSD": 32.63,
+          "costUSD": 32.67,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "max with fallback",
               "score": 62,
-              "costUSD": 32.6296
+              "costUSD": 32.6707
             },
             {
               "label": "xhigh with fallback",
               "score": 59,
-              "costUSD": 18.26
+              "costUSD": 18.2228
             },
             {
               "label": "high with fallback",
@@ -70,7 +70,7 @@
             {
               "label": "medium with fallback",
               "score": 54,
-              "costUSD": 4.6116
+              "costUSD": 4.575
             },
             {
               "label": "low with fallback",
@@ -83,24 +83,29 @@
           "model": "GPT-6.3 Astra (max)",
           "company": "OpenAI",
           "score": 61,
-          "costUSD": 8.06,
+          "costUSD": 8.71,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "max",
               "score": 61,
-              "costUSD": 8.0647
+              "costUSD": 8.7051
+            },
+            {
+              "label": "persistent",
+              "score": 61,
+              "costUSD": 30.5284
             },
             {
               "label": "xhigh",
               "score": 59,
-              "costUSD": 3.3667
+              "costUSD": 3.3755
             },
             {
               "label": "high",
               "score": 58,
-              "costUSD": 2.3916
+              "costUSD": 2.3934
             },
             {
               "label": "medium",
@@ -115,22 +120,52 @@
           ]
         },
         {
+          "model": "Gemini 4 Neon (xhigh)",
+          "company": "Google",
+          "score": 59,
+          "costUSD": 7.54,
+          "costUnit": "task",
+          "preview": false,
+          "variants": [
+            {
+              "label": "xhigh",
+              "score": 59,
+              "costUSD": 7.5441
+            },
+            {
+              "label": "high",
+              "score": 57,
+              "costUSD": 4.3637
+            },
+            {
+              "label": "medium",
+              "score": 51,
+              "costUSD": 2.1793
+            },
+            {
+              "label": "low",
+              "score": 39,
+              "costUSD": 1.0164
+            }
+          ]
+        },
+        {
           "model": "Claude Sonnet 5.6 (max with fallback)",
           "company": "Anthropic",
           "score": 59,
-          "costUSD": 7.89,
+          "costUSD": 7.96,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "max with fallback",
               "score": 59,
-              "costUSD": 7.8862
+              "costUSD": 7.9618
             },
             {
               "label": "xhigh with fallback",
               "score": 57,
-              "costUSD": 2.829
+              "costUSD": 2.8417
             },
             {
               "label": "high with fallback",
@@ -150,57 +185,27 @@
           ]
         },
         {
-          "model": "Gemini 4 Neon (xhigh)",
-          "company": "Google",
-          "score": 59,
-          "costUSD": 7.52,
-          "costUnit": "task",
-          "preview": false,
-          "variants": [
-            {
-              "label": "xhigh",
-              "score": 59,
-              "costUSD": 7.521
-            },
-            {
-              "label": "high",
-              "score": 57,
-              "costUSD": 4.3887
-            },
-            {
-              "label": "medium",
-              "score": 51,
-              "costUSD": 2.1793
-            },
-            {
-              "label": "low",
-              "score": 39,
-              "costUSD": 1.0164
-            }
-          ]
-        },
-        {
           "model": "Gemini 4 Carbon (high)",
           "company": "Google",
           "score": 55,
-          "costUSD": 8.8,
+          "costUSD": 8.75,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "high",
               "score": 55,
-              "costUSD": 8.7998
+              "costUSD": 8.7461
             },
             {
               "label": "medium",
               "score": 53,
-              "costUSD": 7.5263
+              "costUSD": 7.4462
             },
             {
               "label": "low",
               "score": 50,
-              "costUSD": 8.0108
+              "costUSD": 8.0504
             }
           ]
         },
@@ -215,12 +220,12 @@
             {
               "label": "xhigh",
               "score": 55,
-              "costUSD": 3.7997
+              "costUSD": 3.7984
             },
             {
               "label": "high",
               "score": 50,
-              "costUSD": 2.2802
+              "costUSD": 2.2512
             },
             {
               "label": "medium",
@@ -277,25 +282,25 @@
         {
           "model": "Gemini 4 Hydrogen (xhigh)",
           "company": "Google",
-          "score": 50,
-          "costUSD": 3.61,
+          "score": 51,
+          "costUSD": 3.74,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "xhigh",
-              "score": 50,
-              "costUSD": 3.6061
+              "score": 51,
+              "costUSD": 3.7409
             },
             {
               "label": "high",
               "score": 47,
-              "costUSD": 2.1654
+              "costUSD": 2.1888
             },
             {
               "label": "medium",
               "score": 36,
-              "costUSD": 0.9025
+              "costUSD": 0.9497
             },
             {
               "label": "low",
@@ -315,7 +320,7 @@
             {
               "label": "max",
               "score": 47,
-              "costUSD": 1.0824
+              "costUSD": 1.077
             },
             {
               "label": "xhigh",
@@ -351,18 +356,10 @@
           "preview": false
         },
         {
-          "model": "Kimi K3.1 Pro (max)",
-          "company": "Kimi",
-          "score": 43,
-          "costUSD": 4.59,
-          "costUnit": "task",
-          "preview": false
-        },
-        {
           "model": "Kimi K3.2 Flash (max)",
           "company": "Kimi",
-          "score": 43,
-          "costUSD": 1.54,
+          "score": 44,
+          "costUSD": 1.64,
           "costUnit": "task",
           "preview": false
         },
@@ -370,39 +367,67 @@
           "model": "MiniMax-M4 (max)",
           "company": "MiniMax",
           "score": 43,
-          "costUSD": 1.91,
+          "costUSD": 1.8,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "max",
               "score": 43,
-              "costUSD": 1.907
+              "costUSD": 1.7982
             },
             {
               "label": "low",
-              "score": 37,
-              "costUSD": 1.4929
+              "score": 38,
+              "costUSD": 1.1947
             }
           ]
+        },
+        {
+          "model": "Kimi K3.1 Pro (max)",
+          "company": "Kimi",
+          "score": 43,
+          "costUSD": 4.55,
+          "costUnit": "task",
+          "preview": false
         },
         {
           "model": "Muse Wonder (max)",
           "company": "Meta",
           "score": 40,
-          "costUSD": 7.83,
+          "costUSD": 8.32,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "max",
               "score": 40,
-              "costUSD": 7.8261
+              "costUSD": 8.3186
             },
             {
               "label": "high",
-              "score": 36,
-              "costUSD": 5.2096
+              "score": 37,
+              "costUSD": 5.6366
+            }
+          ]
+        },
+        {
+          "model": "DeepSeek V4.1 Flash 1214 (max)",
+          "company": "DeepSeek",
+          "score": 40,
+          "costUSD": 1.17,
+          "costUnit": "task",
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 40,
+              "costUSD": 1.1724
+            },
+            {
+              "label": "high",
+              "score": 37,
+              "costUSD": 1.1385
             }
           ]
         },
@@ -410,80 +435,60 @@
           "model": "Qwen4 Max",
           "company": "Alibaba",
           "score": 39,
-          "costUSD": 3.72,
+          "costUSD": 3.65,
           "costUnit": "task",
           "preview": false
         },
         {
-          "model": "DeepSeek V4.1 Flash 1214 (max)",
-          "company": "DeepSeek",
-          "score": 38,
-          "costUSD": 0.97,
-          "costUnit": "task",
-          "preview": false,
-          "variants": [
-            {
-              "label": "max",
-              "score": 38,
-              "costUSD": 0.9747
-            },
-            {
-              "label": "high",
-              "score": 36,
-              "costUSD": 0.9594
-            }
-          ]
-        },
-        {
           "model": "SubQ Savant 1.5",
           "company": "Subquadratic",
-          "score": 37,
+          "score": 38,
           "costUSD": 0.92,
           "costUnit": "task",
           "preview": false
         },
         {
-          "model": "GLM-5.4 (max)",
-          "company": "Z.ai",
-          "score": 37,
-          "costUSD": 6.62,
-          "costUnit": "task",
-          "preview": false,
-          "variants": [
-            {
-              "label": "max",
-              "score": 37,
-              "costUSD": 6.6244
-            },
-            {
-              "label": "low",
-              "score": 27,
-              "costUSD": 3.4658
-            }
-          ]
-        },
-        {
           "model": "Muse Ember 1.1 (max)",
           "company": "Meta",
           "score": 37,
-          "costUSD": 0.0882,
+          "costUSD": 0.0932,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "max",
               "score": 37,
-              "costUSD": 0.0882
+              "costUSD": 0.0932
             },
             {
               "label": "xhigh",
-              "score": 35,
-              "costUSD": 0.0733
+              "score": 36,
+              "costUSD": 0.08
             },
             {
               "label": "high",
               "score": 34,
-              "costUSD": 0.063
+              "costUSD": 0.066
+            }
+          ]
+        },
+        {
+          "model": "GLM-5.4 (max)",
+          "company": "Z.ai",
+          "score": 37,
+          "costUSD": 6.57,
+          "costUnit": "task",
+          "preview": false,
+          "variants": [
+            {
+              "label": "max",
+              "score": 37,
+              "costUSD": 6.5734
+            },
+            {
+              "label": "low",
+              "score": 27,
+              "costUSD": 3.4286
             }
           ]
         },
@@ -491,15 +496,15 @@
           "model": "Mistral 5 Flash (max)",
           "company": "Mistral",
           "score": 37,
-          "costUSD": 0.99,
+          "costUSD": 0.97,
           "costUnit": "task",
           "preview": false
         },
         {
           "model": "Step 5",
           "company": "StepFun",
-          "score": 36,
-          "costUSD": 1.93,
+          "score": 37,
+          "costUSD": 1.9,
           "costUnit": "task",
           "preview": false
         },
@@ -507,9 +512,34 @@
           "model": "Amazon Ergo",
           "company": "Amazon",
           "score": 35,
-          "costUSD": 2.12,
+          "costUSD": 2.15,
           "costUnit": "task",
           "preview": false
+        },
+        {
+          "model": "Grok 4.7 (xhigh)",
+          "company": "xAI",
+          "score": 34,
+          "costUSD": 16.07,
+          "costUnit": "task",
+          "preview": false,
+          "variants": [
+            {
+              "label": "xhigh",
+              "score": 34,
+              "costUSD": 16.0742
+            },
+            {
+              "label": "high",
+              "score": 34,
+              "costUSD": 13.1321
+            },
+            {
+              "label": "low",
+              "score": 28,
+              "costUSD": 4.3779
+            }
+          ]
         },
         {
           "model": "Claude Haiku 5.5 (max)",
@@ -522,7 +552,7 @@
             {
               "label": "max",
               "score": 34,
-              "costUSD": 2.2806
+              "costUSD": 2.2751
             },
             {
               "label": "xhigh",
@@ -547,35 +577,10 @@
           ]
         },
         {
-          "model": "Grok 4.7 (xhigh)",
-          "company": "xAI",
-          "score": 34,
-          "costUSD": 14.89,
-          "costUnit": "task",
-          "preview": false,
-          "variants": [
-            {
-              "label": "xhigh",
-              "score": 34,
-              "costUSD": 14.8861
-            },
-            {
-              "label": "high",
-              "score": 33,
-              "costUSD": 11.3119
-            },
-            {
-              "label": "low",
-              "score": 28,
-              "costUSD": 4.2761
-            }
-          ]
-        },
-        {
           "model": "Mistral 5 Nano (max)",
           "company": "Mistral",
-          "score": 33,
-          "costUSD": 0.58,
+          "score": 34,
+          "costUSD": 0.57,
           "costUnit": "task",
           "preview": false
         },
@@ -598,8 +603,8 @@
         {
           "model": "Ling 3.2 Flash",
           "company": "InclusionAI",
-          "score": 29,
-          "costUSD": 4.2,
+          "score": 30,
+          "costUSD": 4.06,
           "costUnit": "task",
           "preview": false
         },
@@ -607,7 +612,7 @@
           "model": "ERNIE 5.5 Flash Preview",
           "company": "Baidu",
           "score": 29,
-          "costUSD": 1.29,
+          "costUSD": 1.15,
           "costUnit": "task",
           "preview": true
         },
@@ -615,7 +620,7 @@
           "model": "Inkling 2 Small",
           "company": "Thinking Machines",
           "score": 28,
-          "costUSD": 1.37,
+          "costUSD": 1.39,
           "costUnit": "task",
           "preview": false
         },
@@ -654,7 +659,7 @@
             {
               "label": "max",
               "score": 24,
-              "costUSD": 0.2696
+              "costUSD": 0.274
             },
             {
               "label": "xhigh",
@@ -679,7 +684,7 @@
             {
               "label": "non-reasoning",
               "score": 9,
-              "costUSD": 0.1603
+              "costUSD": 0.1577
             }
           ]
         },
@@ -687,19 +692,19 @@
           "model": "Qwen4 35B A3B (xhigh)",
           "company": "Alibaba",
           "score": 24,
-          "costUSD": 0.71,
+          "costUSD": 0.69,
           "costUnit": "task",
           "preview": false,
           "variants": [
             {
               "label": "xhigh",
               "score": 24,
-              "costUSD": 0.7083
+              "costUSD": 0.6882
             },
             {
               "label": "non-reasoning",
               "score": 14,
-              "costUSD": 0.9419
+              "costUSD": 0.9311
             }
           ]
         },
@@ -707,7 +712,7 @@
           "model": "Solar Mini 4.5",
           "company": "Upstage",
           "score": 23,
-          "costUSD": 1.16,
+          "costUSD": 1.09,
           "costUnit": "task",
           "preview": false
         },
@@ -723,7 +728,7 @@
           "model": "Inkling 2 Mini",
           "company": "Thinking Machines",
           "score": 19,
-          "costUSD": 0.71,
+          "costUSD": 0.72,
           "costUnit": "task",
           "preview": false
         },
@@ -739,7 +744,7 @@
           "model": "Nemotron 3.5 Super VL",
           "company": "NVIDIA",
           "score": 13,
-          "costUSD": 0.87,
+          "costUSD": 0.88,
           "costUnit": "task",
           "preview": false
         },
@@ -769,7 +774,7 @@
       "description": "Geração de imagem a partir de texto. Preferências humanas em comparações cegas; não mede edição de imagem.",
       "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
       "methodology": "https://artificialanalysis.ai/methodology/image",
-      "checkedAt": "2026-12-24T00:27:11.258Z",
+      "checkedAt": "2026-12-24T07:28:44.606Z",
       "rows": [
         {
           "model": "GPT Image 2.6 Sunburst (max)",
@@ -779,29 +784,29 @@
           "costUnit": "1k-images",
           "low": 1252,
           "high": 1278,
-          "samples": 6327,
+          "samples": 6391,
           "preview": false
         },
         {
           "model": "GPT Image 2.6 Flare (max)",
           "company": "OpenAI",
-          "score": 1228,
+          "score": 1229,
           "costUSD": 210.72,
           "costUnit": "1k-images",
-          "low": 1217,
-          "high": 1239,
-          "samples": 8230,
+          "low": 1218,
+          "high": 1240,
+          "samples": 8303,
           "preview": false
         },
         {
           "model": "GPT Image 2.5 Sunburst (max)",
           "company": "OpenAI",
-          "score": 1227,
+          "score": 1229,
           "costUSD": 210.72,
           "costUnit": "1k-images",
-          "low": 1217,
-          "high": 1237,
-          "samples": 14655,
+          "low": 1219,
+          "high": 1239,
+          "samples": 14711,
           "preview": false
         },
         {
@@ -812,18 +817,18 @@
           "costUnit": "1k-images",
           "low": 1204,
           "high": 1224,
-          "samples": 14046,
+          "samples": 14110,
           "preview": false
         },
         {
           "model": "Nano Banana 3",
           "company": "Google",
-          "score": 1213,
+          "score": 1214,
           "costUSD": 33.6,
           "costUnit": "1k-images",
-          "low": 1200,
-          "high": 1226,
-          "samples": 5427,
+          "low": 1201,
+          "high": 1227,
+          "samples": 5504,
           "preview": false
         },
         {
@@ -834,18 +839,29 @@
           "costUnit": "1k-images",
           "low": 1194,
           "high": 1218,
-          "samples": 6446,
+          "samples": 6512,
           "preview": false
         },
         {
           "model": "GPT Image 2 (high)",
           "company": "OpenAI",
-          "score": 1199,
+          "score": 1200,
           "costUSD": 211,
           "costUnit": "1k-images",
-          "low": 1188,
-          "high": 1210,
-          "samples": 14537,
+          "low": 1189,
+          "high": 1211,
+          "samples": 14598,
+          "preview": false
+        },
+        {
+          "model": "Muse Image 2",
+          "company": "Meta",
+          "score": 1186,
+          "costUSD": 10,
+          "costUnit": "1k-images",
+          "low": 1171,
+          "high": 1201,
+          "samples": 3212,
           "preview": false
         },
         {
@@ -856,95 +872,84 @@
           "costUnit": "1k-images",
           "low": 1173,
           "high": 1197,
-          "samples": 6640,
-          "preview": false
-        },
-        {
-          "model": "Muse Image 2",
-          "company": "Meta",
-          "score": 1185,
-          "costUSD": 10,
-          "costUnit": "1k-images",
-          "low": 1170,
-          "high": 1200,
-          "samples": 3147,
+          "samples": 6718,
           "preview": false
         },
         {
           "model": "FLUX 3.1 Image (Quality)",
           "company": "Black Forest Labs",
-          "score": 1182,
+          "score": 1183,
           "costUSD": 30,
           "costUnit": "1k-images",
-          "low": 1170,
-          "high": 1194,
-          "samples": 6709,
+          "low": 1171,
+          "high": 1195,
+          "samples": 6782,
           "preview": false
         },
         {
           "model": "Kling Image 4.0",
           "company": "Kling",
-          "score": 1177,
+          "score": 1178,
           "costUSD": 63,
           "costUnit": "1k-images",
-          "low": 1165,
+          "low": 1167,
           "high": 1189,
-          "samples": 6545,
+          "samples": 6621,
           "preview": false
         },
         {
           "model": "Nano Banana 2.1",
           "company": "Google",
-          "score": 1170,
+          "score": 1169,
           "costUSD": 33.6,
           "costUnit": "1k-images",
-          "low": 1159,
-          "high": 1181,
-          "samples": 7762,
+          "low": 1158,
+          "high": 1180,
+          "samples": 7831,
           "preview": false
         },
         {
           "model": "MAI-Image-2.6",
           "company": "Microsoft",
-          "score": 1168,
+          "score": 1169,
           "costUSD": 38.91,
           "costUnit": "1k-images",
-          "low": 1157,
-          "high": 1179,
-          "samples": 9982,
+          "low": 1158,
+          "high": 1180,
+          "samples": 10045,
           "preview": false
         },
         {
           "model": "Grok Imagine Image 2.0",
           "company": "xAI",
-          "score": 1165,
+          "score": 1166,
           "costUSD": 60,
           "costUnit": "1k-images",
-          "low": 1154,
-          "high": 1176,
-          "samples": 8982,
+          "low": 1155,
+          "high": 1177,
+          "samples": 9050,
           "preview": false
         },
         {
           "model": "MAI-Image-2.7-Flash",
           "company": "Microsoft",
-          "score": 1161,
+          "score": 1163,
           "costUSD": 10.24,
           "costUnit": "1k-images",
-          "low": 1150,
-          "high": 1172,
-          "samples": 6979,
+          "low": 1152,
+          "high": 1174,
+          "samples": 7053,
           "preview": false
         },
         {
           "model": "Canva Craft",
           "company": "Canva",
-          "score": 1156,
+          "score": 1157,
           "costUSD": 30,
           "costUnit": "1k-images",
-          "low": 1144,
+          "low": 1146,
           "high": 1168,
-          "samples": 6373,
+          "samples": 6430,
           "preview": false
         },
         {
@@ -955,7 +960,7 @@
           "costUnit": "1k-images",
           "low": 1136,
           "high": 1156,
-          "samples": 17625,
+          "samples": 17698,
           "preview": false
         },
         {
@@ -966,7 +971,7 @@
           "costUnit": "1k-images",
           "low": 1123,
           "high": 1145,
-          "samples": 6285,
+          "samples": 6356,
           "preview": false
         },
         {
@@ -975,9 +980,9 @@
           "score": 1127,
           "costUSD": 10,
           "costUnit": "1k-images",
-          "low": 1116,
-          "high": 1138,
-          "samples": 10023,
+          "low": 1117,
+          "high": 1137,
+          "samples": 10092,
           "preview": false
         },
         {
@@ -988,51 +993,51 @@
           "costUnit": "1k-images",
           "low": 1113,
           "high": 1135,
-          "samples": 7028,
+          "samples": 7088,
           "preview": false
         },
         {
           "model": "MAI-Image-2.5",
           "company": "Microsoft",
-          "score": 1118,
+          "score": 1119,
           "costUSD": 48.13,
           "costUnit": "1k-images",
-          "low": 1108,
-          "high": 1128,
-          "samples": 15418,
+          "low": 1109,
+          "high": 1129,
+          "samples": 15479,
           "preview": false
         },
         {
           "model": "Nano Banana Pro (Gemini 3 Pro Image)",
           "company": "Google",
-          "score": 1117,
+          "score": 1118,
           "costUSD": 134,
           "costUnit": "1k-images",
-          "low": 1107,
-          "high": 1127,
-          "samples": 16888,
+          "low": 1108,
+          "high": 1128,
+          "samples": 16948,
           "preview": false
         },
         {
           "model": "MAI-Image-2.5-Pro",
           "company": "Microsoft",
-          "score": 1115,
+          "score": 1116,
           "costUSD": 108.54,
           "costUnit": "1k-images",
-          "low": 1106,
-          "high": 1124,
-          "samples": 13831,
+          "low": 1107,
+          "high": 1125,
+          "samples": 13906,
           "preview": false
         },
         {
           "model": "FLUX 3 Image",
           "company": "Black Forest Labs",
-          "score": 1114,
+          "score": 1115,
           "costUSD": 48,
           "costUnit": "1k-images",
-          "low": 1103,
-          "high": 1125,
-          "samples": 7703,
+          "low": 1104,
+          "high": 1126,
+          "samples": 7770,
           "preview": false
         },
         {
@@ -1043,18 +1048,18 @@
           "costUnit": "1k-images",
           "low": 1098,
           "high": 1118,
-          "samples": 16680,
+          "samples": 16763,
           "preview": false
         },
         {
           "model": "Seedream 5.0 Pro",
           "company": "ByteDance",
-          "score": 1104,
+          "score": 1105,
           "costUSD": 90,
           "costUnit": "1k-images",
-          "low": 1094,
-          "high": 1114,
-          "samples": 13235,
+          "low": 1095,
+          "high": 1115,
+          "samples": 13320,
           "preview": false
         },
         {
@@ -1065,7 +1070,7 @@
           "costUnit": "1k-images",
           "low": 1082,
           "high": 1106,
-          "samples": 5679,
+          "samples": 5764,
           "preview": false
         },
         {
@@ -1076,7 +1081,7 @@
           "costUnit": "1k-images",
           "low": 1082,
           "high": 1104,
-          "samples": 7920,
+          "samples": 7999,
           "preview": false
         },
         {
@@ -1087,40 +1092,40 @@
           "costUnit": "1k-images",
           "low": 1067,
           "high": 1089,
-          "samples": 7717,
+          "samples": 7795,
           "preview": false
         },
         {
           "model": "H3-Image Highspeed",
           "company": "MiniMax",
-          "score": 1067,
+          "score": 1068,
           "costUSD": 35.29,
           "costUnit": "1k-images",
-          "low": 1054,
-          "high": 1080,
-          "samples": 4399,
+          "low": 1055,
+          "high": 1081,
+          "samples": 4473,
           "preview": false
         },
         {
           "model": "H3-Image",
           "company": "MiniMax",
-          "score": 1063,
+          "score": 1064,
           "costUSD": 21.79,
           "costUnit": "1k-images",
-          "low": 1050,
-          "high": 1076,
-          "samples": 4282,
+          "low": 1051,
+          "high": 1077,
+          "samples": 4365,
           "preview": false
         },
         {
           "model": "Qwen-Image-2.1-Pro",
           "company": "Alibaba",
-          "score": 1058,
+          "score": 1057,
           "costUSD": 35.33,
           "costUnit": "1k-images",
-          "low": 1047,
-          "high": 1069,
-          "samples": 6622,
+          "low": 1046,
+          "high": 1068,
+          "samples": 6683,
           "preview": false
         },
         {
@@ -1129,18 +1134,18 @@
           "score": 1046,
           "low": 1035,
           "high": 1057,
-          "samples": 7310,
+          "samples": 7390,
           "preview": false
         },
         {
           "model": "MAI-Image-2.5-Flash",
           "company": "Microsoft",
-          "score": 1038,
+          "score": 1039,
           "costUSD": 19.97,
           "costUnit": "1k-images",
-          "low": 1027,
-          "high": 1049,
-          "samples": 7461,
+          "low": 1028,
+          "high": 1050,
+          "samples": 7537,
           "preview": false
         },
         {
@@ -1151,7 +1156,7 @@
           "costUnit": "1k-images",
           "low": 1026,
           "high": 1048,
-          "samples": 6785,
+          "samples": 6852,
           "preview": false
         },
         {
@@ -1162,7 +1167,7 @@
           "costUnit": "1k-images",
           "low": 1025,
           "high": 1047,
-          "samples": 6681,
+          "samples": 6737,
           "preview": false
         },
         {
@@ -1173,7 +1178,7 @@
           "costUnit": "1k-images",
           "low": 1026,
           "high": 1044,
-          "samples": 16161,
+          "samples": 16244,
           "preview": false
         },
         {
@@ -1182,9 +1187,9 @@
           "score": 1033,
           "costUSD": 75,
           "costUnit": "1k-images",
-          "low": 1022,
-          "high": 1044,
-          "samples": 7643,
+          "low": 1023,
+          "high": 1043,
+          "samples": 7718,
           "preview": false
         },
         {
@@ -1195,18 +1200,7 @@
           "costUnit": "1k-images",
           "low": 1019,
           "high": 1041,
-          "samples": 7988,
-          "preview": false
-        },
-        {
-          "model": "Luma UNI 1 Max",
-          "company": "Luma",
-          "score": 1026,
-          "costUSD": 102,
-          "costUnit": "1k-images",
-          "low": 1015,
-          "high": 1037,
-          "samples": 7117,
+          "samples": 8053,
           "preview": false
         },
         {
@@ -1217,7 +1211,18 @@
           "costUnit": "1k-images",
           "low": 1015,
           "high": 1037,
-          "samples": 6932,
+          "samples": 7020,
+          "preview": false
+        },
+        {
+          "model": "Luma UNI 1 Max",
+          "company": "Luma",
+          "score": 1026,
+          "costUSD": 102,
+          "costUnit": "1k-images",
+          "low": 1015,
+          "high": 1037,
+          "samples": 7172,
           "preview": false
         },
         {
@@ -1228,7 +1233,7 @@
           "costUnit": "1k-images",
           "low": 1014,
           "high": 1036,
-          "samples": 6310,
+          "samples": 6380,
           "preview": false
         },
         {
@@ -1239,7 +1244,7 @@
           "costUnit": "1k-images",
           "low": 1015,
           "high": 1035,
-          "samples": 9122,
+          "samples": 9179,
           "preview": false
         },
         {
@@ -1250,7 +1255,7 @@
           "costUnit": "1k-images",
           "low": 1014,
           "high": 1034,
-          "samples": 7681,
+          "samples": 7741,
           "preview": false
         },
         {
@@ -1259,20 +1264,20 @@
           "score": 1024,
           "costUSD": 100,
           "costUnit": "1k-images",
-          "low": 1014,
-          "high": 1034,
-          "samples": 12231,
+          "low": 1015,
+          "high": 1033,
+          "samples": 12289,
           "preview": false
         },
         {
           "model": "grok-imagine-image",
           "company": "xAI",
-          "score": 1022,
+          "score": 1023,
           "costUSD": 20,
           "costUnit": "1k-images",
-          "low": 1012,
-          "high": 1032,
-          "samples": 7970,
+          "low": 1013,
+          "high": 1033,
+          "samples": 8037,
           "preview": false
         },
         {
@@ -1283,7 +1288,7 @@
           "costUnit": "1k-images",
           "low": 1011,
           "high": 1031,
-          "samples": 13774,
+          "samples": 13863,
           "preview": false
         },
         {
@@ -1294,18 +1299,18 @@
           "costUnit": "1k-images",
           "low": 1011,
           "high": 1029,
-          "samples": 17045,
+          "samples": 17104,
           "preview": false
         },
         {
           "model": "FLUX.2 [max]",
           "company": "Black Forest Labs",
-          "score": 1019,
+          "score": 1020,
           "costUSD": 70,
           "costUnit": "1k-images",
-          "low": 1009,
-          "high": 1029,
-          "samples": 12688,
+          "low": 1010,
+          "high": 1030,
+          "samples": 12746,
           "preview": false
         },
         {
@@ -1316,18 +1321,18 @@
           "costUnit": "1k-images",
           "low": 1008,
           "high": 1028,
-          "samples": 7658,
+          "samples": 7744,
           "preview": false
         },
         {
           "model": "Ideogram 4.5 (High)",
           "company": "Ideogram",
-          "score": 1017,
+          "score": 1018,
           "costUSD": 100,
           "costUnit": "1k-images",
-          "low": 1004,
-          "high": 1030,
-          "samples": 4441,
+          "low": 1005,
+          "high": 1031,
+          "samples": 4515,
           "preview": false
         },
         {
@@ -1338,7 +1343,7 @@
           "costUnit": "1k-images",
           "low": 1005,
           "high": 1027,
-          "samples": 7184,
+          "samples": 7248,
           "preview": false
         },
         {
@@ -1349,29 +1354,29 @@
           "costUnit": "1k-images",
           "low": 1004,
           "high": 1026,
-          "samples": 7162,
+          "samples": 7230,
           "preview": false
         },
         {
           "model": "Krea 2 Medium",
           "company": "Krea",
-          "score": 1012,
+          "score": 1013,
           "costUSD": 30,
           "costUnit": "1k-images",
-          "low": 1003,
-          "high": 1021,
-          "samples": 16002,
+          "low": 1004,
+          "high": 1022,
+          "samples": 16077,
           "preview": false
         },
         {
           "model": "Ming-Image-0.1-Design",
           "company": "InclusionAI",
-          "score": 1002,
+          "score": 1003,
           "costUSD": 30,
           "costUnit": "1k-images",
-          "low": 993,
-          "high": 1011,
-          "samples": 21803,
+          "low": 994,
+          "high": 1012,
+          "samples": 21857,
           "preview": false
         },
         {
@@ -1382,7 +1387,7 @@
           "costUnit": "1k-images",
           "low": 992,
           "high": 1012,
-          "samples": 12423,
+          "samples": 12493,
           "preview": false
         },
         {
@@ -1391,9 +1396,9 @@
           "score": 1001,
           "costUSD": 60,
           "costUnit": "1k-images",
-          "low": 991,
-          "high": 1011,
-          "samples": 11634,
+          "low": 992,
+          "high": 1010,
+          "samples": 11698,
           "preview": false
         },
         {
@@ -1402,18 +1407,18 @@
           "score": 1000,
           "costUSD": 12,
           "costUnit": "1k-images",
-          "samples": 19664,
+          "samples": 19737,
           "preview": false
         },
         {
           "model": "FLUX.2 [dev] Turbo",
           "company": "Fal",
-          "score": 999,
+          "score": 1000,
           "costUSD": 8,
           "costUnit": "1k-images",
-          "low": 989,
-          "high": 1009,
-          "samples": 7910,
+          "low": 990,
+          "high": 1010,
+          "samples": 7977,
           "preview": false
         },
         {
@@ -1424,27 +1429,27 @@
           "costUnit": "1k-images",
           "low": 986,
           "high": 1008,
-          "samples": 7127,
+          "samples": 7198,
           "preview": false
         },
         {
           "model": "Cosmos3-Super-Text2Image (agentic)",
           "company": "NVIDIA",
-          "score": 996,
-          "low": 987,
-          "high": 1005,
-          "samples": 13159,
+          "score": 997,
+          "low": 988,
+          "high": 1006,
+          "samples": 13248,
           "preview": false
         },
         {
           "model": "P-Image-Ideogram (Very High)",
           "company": "Pruna AI",
-          "score": 993,
+          "score": 994,
           "costUSD": 33,
           "costUnit": "1k-images",
-          "low": 980,
-          "high": 1006,
-          "samples": 4360,
+          "low": 981,
+          "high": 1007,
+          "samples": 4442,
           "preview": false
         },
         {
@@ -1455,18 +1460,18 @@
           "costUnit": "1k-images",
           "low": 981,
           "high": 1005,
-          "samples": 5225,
+          "samples": 5293,
           "preview": false
         },
         {
           "model": "Wan 2.7",
           "company": "Alibaba",
-          "score": 989,
+          "score": 990,
           "costUSD": 26,
           "costUnit": "1k-images",
-          "low": 978,
-          "high": 1000,
-          "samples": 7091,
+          "low": 979,
+          "high": 1001,
+          "samples": 7158,
           "preview": false
         },
         {
@@ -1477,18 +1482,18 @@
           "costUnit": "1k-images",
           "low": 976,
           "high": 1002,
-          "samples": 4238,
+          "samples": 4301,
           "preview": false
         },
         {
           "model": "Nano Banana (Gemini 2.5 Flash Image)",
           "company": "Google",
-          "score": 986,
+          "score": 987,
           "costUSD": 39,
           "costUnit": "1k-images",
-          "low": 975,
-          "high": 997,
-          "samples": 6934,
+          "low": 976,
+          "high": 998,
+          "samples": 7010,
           "preview": false
         },
         {
@@ -1497,9 +1502,9 @@
           "score": 986,
           "costUSD": 40,
           "costUnit": "1k-images",
-          "low": 976,
-          "high": 996,
-          "samples": 12466,
+          "low": 977,
+          "high": 995,
+          "samples": 12537,
           "preview": false
         },
         {
@@ -1510,7 +1515,18 @@
           "costUnit": "1k-images",
           "low": 973,
           "high": 997,
-          "samples": 5014,
+          "samples": 5084,
+          "preview": false
+        },
+        {
+          "model": "Wan 2.7 Pro",
+          "company": "Alibaba",
+          "score": 984,
+          "costUSD": 75,
+          "costUnit": "1k-images",
+          "low": 973,
+          "high": 995,
+          "samples": 7160,
           "preview": false
         },
         {
@@ -1521,18 +1537,7 @@
           "costUnit": "1k-images",
           "low": 972,
           "high": 994,
-          "samples": 7113,
-          "preview": false
-        },
-        {
-          "model": "Wan 2.7 Pro",
-          "company": "Alibaba",
-          "score": 983,
-          "costUSD": 75,
-          "costUnit": "1k-images",
-          "low": 972,
-          "high": 994,
-          "samples": 7092,
+          "samples": 7196,
           "preview": false
         },
         {
@@ -1543,7 +1548,7 @@
           "costUnit": "1k-images",
           "low": 972,
           "high": 994,
-          "samples": 7536,
+          "samples": 7607,
           "preview": false
         },
         {
@@ -1554,7 +1559,7 @@
           "costUnit": "1k-images",
           "low": 970,
           "high": 992,
-          "samples": 6991,
+          "samples": 7065,
           "preview": false
         },
         {
@@ -1565,26 +1570,26 @@
           "costUnit": "1k-images",
           "low": 970,
           "high": 988,
-          "samples": 12283,
+          "samples": 12357,
           "preview": false
         },
         {
           "model": "P-Image-Ideogram (Medium)",
           "company": "Pruna AI",
-          "score": 975,
+          "score": 976,
           "costUSD": 10,
           "costUnit": "1k-images",
-          "low": 963,
-          "high": 987,
-          "samples": 5380,
+          "low": 964,
+          "high": 988,
+          "samples": 5454,
           "preview": false
         },
         {
           "model": "Cosmos3-Super-Text2Image-4Step",
           "company": "NVIDIA",
-          "score": 971,
-          "low": 961,
-          "high": 981,
+          "score": 972,
+          "low": 962,
+          "high": 982,
           "samples": 9040,
           "preview": false
         },
@@ -1596,29 +1601,29 @@
           "costUnit": "1k-images",
           "low": 960,
           "high": 982,
-          "samples": 7280,
+          "samples": 7349,
           "preview": true
         },
         {
           "model": "Ideogram 4.0 Fast",
           "company": "Fal",
-          "score": 964,
+          "score": 965,
           "costUSD": 10.5,
           "costUnit": "1k-images",
-          "low": 953,
-          "high": 975,
-          "samples": 7065,
+          "low": 954,
+          "high": 976,
+          "samples": 7150,
           "preview": false
         },
         {
           "model": "P-Image-Ideogram (Low)",
           "company": "Pruna AI",
-          "score": 962,
+          "score": 963,
           "costUSD": 7.5,
           "costUnit": "1k-images",
-          "low": 950,
-          "high": 974,
-          "samples": 5408,
+          "low": 951,
+          "high": 975,
+          "samples": 5491,
           "preview": false
         },
         {
@@ -1629,29 +1634,29 @@
           "costUnit": "1k-images",
           "low": 938,
           "high": 960,
-          "samples": 7375,
+          "samples": 7441,
           "preview": false
         },
         {
           "model": "Z-Image Turbo",
           "company": "Alibaba",
-          "score": 934,
+          "score": 935,
           "costUSD": 5,
           "costUnit": "1k-images",
-          "low": 924,
-          "high": 944,
-          "samples": 9767,
+          "low": 925,
+          "high": 945,
+          "samples": 9842,
           "preview": false
         },
         {
           "model": "FLUX.2 [klein] 9B",
           "company": "Black Forest Labs",
-          "score": 928,
+          "score": 929,
           "costUSD": 15,
           "costUnit": "1k-images",
-          "low": 918,
-          "high": 938,
-          "samples": 12363,
+          "low": 919,
+          "high": 939,
+          "samples": 12431,
           "preview": false
         },
         {
@@ -1662,16 +1667,16 @@
           "costUnit": "1k-images",
           "low": 900,
           "high": 926,
-          "samples": 4873,
+          "samples": 4941,
           "preview": false
         },
         {
           "model": "ADM 3 Cloud (Image)",
           "company": "Apple",
-          "score": 912,
-          "low": 898,
-          "high": 926,
-          "samples": 4125,
+          "score": 913,
+          "low": 899,
+          "high": 927,
+          "samples": 4201,
           "preview": false
         },
         {
@@ -1682,7 +1687,7 @@
           "costUnit": "1k-images",
           "low": 895,
           "high": 925,
-          "samples": 3961,
+          "samples": 4027,
           "preview": false
         },
         {
@@ -1693,18 +1698,18 @@
           "costUnit": "1k-images",
           "low": 823,
           "high": 847,
-          "samples": 8044,
+          "samples": 8119,
           "preview": false
         },
         {
           "model": "FLUX.1 [dev]",
           "company": "Black Forest Labs",
-          "score": 810,
+          "score": 812,
           "costUSD": 25,
           "costUnit": "1k-images",
-          "low": 785,
-          "high": 835,
-          "samples": 2115,
+          "low": 788,
+          "high": 836,
+          "samples": 2190,
           "preview": false
         },
         {
@@ -1715,7 +1720,7 @@
           "costUnit": "1k-images",
           "low": 726,
           "high": 760,
-          "samples": 4673,
+          "samples": 4763,
           "preview": false
         }
       ],
@@ -1728,7 +1733,7 @@
       "description": "Geração de vídeo com áudio a partir de texto. Não mistura resultados de imagem para vídeo ou vídeo sem áudio.",
       "source": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
       "methodology": "https://artificialanalysis.ai/video/methodology",
-      "checkedAt": "2026-12-24T00:27:11.315Z",
+      "checkedAt": "2026-12-24T07:28:44.638Z",
       "rows": [
         {
           "model": "Kling 4.5 Preview",
@@ -1750,6 +1755,17 @@
           "low": 1249,
           "high": 1275,
           "samples": 6289,
+          "preview": false
+        },
+        {
+          "model": "Dreamina Seedance 2.6",
+          "company": "ByteDance",
+          "score": 1238,
+          "costUSD": 37.32,
+          "costUnit": "minute",
+          "low": 1224,
+          "high": 1252,
+          "samples": 4480,
           "preview": false
         },
         {
@@ -7905,28 +7921,39 @@
     "description": "Human preference in the Arena Creative Writing category.",
     "methodology": "https://arena.ai/how-it-works",
     "dataset": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
-    "publishedAt": "2026-12-20",
-    "checkedAt": "2026-12-24T00:27:15.645Z",
+    "publishedAt": "2026-12-23",
+    "checkedAt": "2026-12-24T07:28:45.203Z",
     "status": "live",
     "rows": [
       {
+        "model": "GPT-6.3 Astra (Max)",
+        "company": "OpenAI",
+        "score": 1547,
+        "low": 1527,
+        "high": 1567,
+        "samples": 1114,
+        "preview": false,
+        "costUSD": 24,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "Gemini 4 Carbon (High)",
         "company": "Google",
-        "score": 1546,
+        "score": 1545,
         "low": 1533,
-        "high": 1558,
-        "samples": 3021,
+        "high": 1557,
+        "samples": 3234,
         "preview": false,
         "costUSD": 12,
         "costUnit": "1m-tokens"
       },
       {
-        "model": "GPT-6.3 Astra (Max)",
-        "company": "OpenAI",
-        "score": 1543,
-        "low": 1522,
-        "high": 1563,
-        "samples": 1059,
+        "model": "Claude Fable 5.2 (Max)",
+        "company": "Anthropic",
+        "score": 1527,
+        "low": 1513,
+        "high": 1540,
+        "samples": 2484,
         "preview": false,
         "costUSD": 24,
         "costUnit": "1m-tokens"
@@ -7937,29 +7964,18 @@
         "score": 1526,
         "low": 1518,
         "high": 1534,
-        "samples": 10520,
+        "samples": 10522,
         "preview": false,
         "costUSD": 12,
         "costUnit": "1m-tokens"
       },
       {
-        "model": "Claude Fable 5.2 (Max)",
-        "company": "Anthropic",
-        "score": 1525,
-        "low": 1512,
-        "high": 1539,
-        "samples": 2403,
-        "preview": false,
-        "costUSD": 24,
-        "costUnit": "1m-tokens"
-      },
-      {
         "model": "Gemini 4 Neon (xHigh)",
         "company": "Google",
-        "score": 1516,
-        "low": 1505,
-        "high": 1528,
-        "samples": 3299,
+        "score": 1519,
+        "low": 1507,
+        "high": 1530,
+        "samples": 3507,
         "preview": false,
         "costUSD": 9,
         "costUnit": "1m-tokens"
@@ -7967,10 +7983,10 @@
       {
         "model": "Claude Opus 5.5 (High)",
         "company": "Anthropic",
-        "score": 1516,
+        "score": 1515,
         "low": 1506,
         "high": 1525,
-        "samples": 5829,
+        "samples": 5939,
         "preview": false,
         "costUSD": 12,
         "costUnit": "1m-tokens"
@@ -7978,10 +7994,10 @@
       {
         "model": "Gemini Helium (xHigh)",
         "company": "Google",
-        "score": 1503,
-        "low": 1484,
-        "high": 1522,
-        "samples": 1307,
+        "score": 1504,
+        "low": 1485,
+        "high": 1524,
+        "samples": 1287,
         "preview": false,
         "costUSD": 4.5,
         "costUnit": "1m-tokens"
@@ -7992,7 +8008,7 @@
         "score": 1502,
         "low": 1495,
         "high": 1509,
-        "samples": 9698,
+        "samples": 9697,
         "preview": false,
         "costUSD": 30,
         "costUnit": "1m-tokens"
@@ -8000,10 +8016,10 @@
       {
         "model": "Gemini 4 Hydrogen (xHigh)",
         "company": "Google",
-        "score": 1501,
-        "low": 1489,
+        "score": 1502,
+        "low": 1490,
         "high": 1513,
-        "samples": 3196,
+        "samples": 3424,
         "preview": false,
         "costUSD": 4.5,
         "costUnit": "1m-tokens"
@@ -8014,7 +8030,7 @@
         "score": 1498,
         "low": 1492,
         "high": 1504,
-        "samples": 15429,
+        "samples": 15439,
         "preview": false,
         "costUSD": 15,
         "costUnit": "1m-tokens",
@@ -8032,25 +8048,25 @@
         ]
       },
       {
-        "model": "Claude Fable 5.1 (Max)",
-        "company": "Anthropic",
-        "score": 1492,
-        "low": 1483,
-        "high": 1501,
-        "samples": 6310,
-        "preview": false,
-        "costUSD": 30,
-        "costUnit": "1m-tokens"
-      },
-      {
         "model": "Gemini 3.8 Flash (High)",
         "company": "Google",
         "score": 1492,
         "low": 1486,
         "high": 1498,
-        "samples": 26976,
+        "samples": 28614,
         "preview": false,
         "costUSD": 2.475,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "Claude Fable 5.1 (Max)",
+        "company": "Anthropic",
+        "score": 1492,
+        "low": 1483,
+        "high": 1500,
+        "samples": 6388,
+        "preview": false,
+        "costUSD": 30,
         "costUnit": "1m-tokens"
       },
       {
@@ -8059,7 +8075,7 @@
         "score": 1490,
         "low": 1483,
         "high": 1497,
-        "samples": 11459,
+        "samples": 11475,
         "preview": false,
         "costUSD": 15,
         "costUnit": "1m-tokens",
@@ -8081,8 +8097,8 @@
         "company": "Google",
         "score": 1488,
         "low": 1480,
-        "high": 1496,
-        "samples": 7313,
+        "high": 1497,
+        "samples": 7301,
         "preview": false,
         "costUSD": 2.25,
         "costUnit": "1m-tokens"
@@ -8090,10 +8106,10 @@
       {
         "model": "Muse Wonder (Max)",
         "company": "Meta",
-        "score": 1486,
-        "low": 1477,
-        "high": 1495,
-        "samples": 5902,
+        "score": 1487,
+        "low": 1478,
+        "high": 1496,
+        "samples": 6083,
         "preview": false,
         "costUSD": 12,
         "costUnit": "1m-tokens"
@@ -8104,7 +8120,7 @@
         "score": 1484,
         "low": 1476,
         "high": 1492,
-        "samples": 6458,
+        "samples": 6451,
         "preview": false
       },
       {
@@ -8113,29 +8129,18 @@
         "score": 1481,
         "low": 1476,
         "high": 1486,
-        "samples": 24391,
+        "samples": 24387,
         "preview": true,
         "costUSD": 7,
         "costUnit": "1m-tokens"
       },
       {
-        "model": "Muse Spark 1.3 (Max)",
-        "company": "Meta",
-        "score": 1474,
-        "low": 1466,
-        "high": 1482,
-        "samples": 8994,
-        "preview": false,
-        "costUSD": 2.75,
-        "costUnit": "1m-tokens"
-      },
-      {
         "model": "Qwen3.8-Max",
         "company": "Alibaba",
-        "score": 1474,
+        "score": 1473,
         "low": 1466,
         "high": 1481,
-        "samples": 10377,
+        "samples": 10575,
         "preview": false
       },
       {
@@ -8144,7 +8149,7 @@
         "score": 1473,
         "low": 1465,
         "high": 1481,
-        "samples": 8089,
+        "samples": 8084,
         "preview": false,
         "costUSD": 15,
         "costUnit": "1m-tokens",
@@ -8156,18 +8161,29 @@
           },
           {
             "label": "high",
-            "score": 1472,
+            "score": 1471,
             "costUSD": 15
           }
         ]
       },
       {
+        "model": "Muse Spark 1.3 (Max)",
+        "company": "Meta",
+        "score": 1473,
+        "low": 1465,
+        "high": 1480,
+        "samples": 9214,
+        "preview": false,
+        "costUSD": 2.75,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "GPT-5.6 Sol (xHigh)",
         "company": "OpenAI",
         "score": 1471,
-        "low": 1463,
-        "high": 1478,
-        "samples": 9203,
+        "low": 1464,
+        "high": 1479,
+        "samples": 9178,
         "preview": false,
         "costUSD": 19.25,
         "costUnit": "1m-tokens"
@@ -8178,7 +8194,7 @@
         "score": 1471,
         "low": 1463,
         "high": 1479,
-        "samples": 7282,
+        "samples": 7279,
         "preview": false,
         "costUSD": 2.25,
         "costUnit": "1m-tokens"
@@ -8187,9 +8203,9 @@
         "model": "Claude Opus 4.8 (High)",
         "company": "Anthropic",
         "score": 1470,
-        "low": 1464,
+        "low": 1463,
         "high": 1477,
-        "samples": 12416,
+        "samples": 12414,
         "preview": false,
         "costUSD": 15,
         "costUnit": "1m-tokens",
@@ -8211,8 +8227,8 @@
         "company": "Google",
         "score": 1469,
         "low": 1462,
-        "high": 1476,
-        "samples": 9154,
+        "high": 1477,
+        "samples": 9151,
         "preview": false,
         "costUSD": 5.250000000000001,
         "costUnit": "1m-tokens",
@@ -8249,12 +8265,23 @@
         ]
       },
       {
+        "model": "Kimi K3 (Max)",
+        "company": "Kimi",
+        "score": 1465,
+        "low": 1458,
+        "high": 1472,
+        "samples": 11149,
+        "preview": false,
+        "costUSD": 8.046000000000001,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "Grok 4.20 Beta 1",
         "company": "xAI",
-        "score": 1464,
+        "score": 1465,
         "low": 1455,
         "high": 1474,
-        "samples": 4089,
+        "samples": 4081,
         "preview": true
       },
       {
@@ -8263,19 +8290,8 @@
         "score": 1464,
         "low": 1450,
         "high": 1478,
-        "samples": 1983,
+        "samples": 1982,
         "preview": false
-      },
-      {
-        "model": "Kimi K3 (Max)",
-        "company": "Kimi",
-        "score": 1464,
-        "low": 1457,
-        "high": 1471,
-        "samples": 10976,
-        "preview": false,
-        "costUSD": 8.046000000000001,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "Claude Sonnet 5.5 (xHigh)",
@@ -8283,20 +8299,9 @@
         "score": 1461,
         "low": 1452,
         "high": 1471,
-        "samples": 5432,
+        "samples": 5533,
         "preview": false,
         "costUSD": 6,
-        "costUnit": "1m-tokens"
-      },
-      {
-        "model": "Kimi K3.1 Pro (Max)",
-        "company": "Kimi",
-        "score": 1458,
-        "low": 1446,
-        "high": 1470,
-        "samples": 3186,
-        "preview": false,
-        "costUSD": 4.15,
         "costUnit": "1m-tokens"
       },
       {
@@ -8305,7 +8310,7 @@
         "score": 1456,
         "low": 1447,
         "high": 1466,
-        "samples": 4766,
+        "samples": 4763,
         "preview": false,
         "variants": [
           {
@@ -8319,14 +8324,14 @@
         ]
       },
       {
-        "model": "GPT-6.1 Terra (Max)",
-        "company": "OpenAI",
-        "score": 1455,
-        "low": 1443,
-        "high": 1466,
-        "samples": 3542,
+        "model": "Kimi K3.1 Pro (Max)",
+        "company": "Kimi",
+        "score": 1456,
+        "low": 1444,
+        "high": 1468,
+        "samples": 3340,
         "preview": false,
-        "costUSD": 3,
+        "costUSD": 4.15,
         "costUnit": "1m-tokens"
       },
       {
@@ -8334,8 +8339,8 @@
         "company": "OpenAI",
         "score": 1455,
         "low": 1445,
-        "high": 1464,
-        "samples": 4224,
+        "high": 1465,
+        "samples": 4236,
         "preview": false
       },
       {
@@ -8344,7 +8349,7 @@
         "score": 1454,
         "low": 1448,
         "high": 1460,
-        "samples": 12207,
+        "samples": 12210,
         "preview": false,
         "variants": [
           {
@@ -8358,25 +8363,36 @@
         ]
       },
       {
-        "model": "GLM-5.3 (Max)",
-        "company": "Z AI",
+        "model": "GPT-6.1 Terra (Max)",
+        "company": "OpenAI",
         "score": 1454,
-        "low": 1447,
-        "high": 1461,
-        "samples": 9928,
+        "low": 1443,
+        "high": 1466,
+        "samples": 3594,
         "preview": false,
-        "costUSD": 0.8157000000000001,
+        "costUSD": 3,
         "costUnit": "1m-tokens"
       },
       {
         "model": "GPT-6 Astra (Max)",
         "company": "OpenAI",
-        "score": 1453,
-        "low": 1444,
-        "high": 1462,
-        "samples": 5751,
+        "score": 1454,
+        "low": 1445,
+        "high": 1463,
+        "samples": 5778,
         "preview": false,
         "costUSD": 30,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "GLM-5.3 (Max)",
+        "company": "Z AI",
+        "score": 1453,
+        "low": 1446,
+        "high": 1461,
+        "samples": 10097,
+        "preview": false,
+        "costUSD": 0.8157000000000001,
         "costUnit": "1m-tokens"
       },
       {
@@ -8385,20 +8401,9 @@
         "score": 1453,
         "low": 1442,
         "high": 1463,
-        "samples": 4143,
+        "samples": 4190,
         "preview": false,
         "costUSD": 24,
-        "costUnit": "1m-tokens"
-      },
-      {
-        "model": "MiMo-V2.6-Pro",
-        "company": "Xiaomi",
-        "score": 1451,
-        "low": 1430,
-        "high": 1472,
-        "samples": 804,
-        "preview": false,
-        "costUSD": 0.6525,
         "costUnit": "1m-tokens"
       },
       {
@@ -8407,52 +8412,63 @@
         "score": 1451,
         "low": 1444,
         "high": 1458,
-        "samples": 10709,
+        "samples": 10718,
         "preview": false,
         "costUSD": 1.52,
         "costUnit": "1m-tokens"
       },
       {
+        "model": "Grok 4.5",
+        "company": "xAI",
+        "score": 1451,
+        "low": 1443,
+        "high": 1458,
+        "samples": 7978,
+        "preview": false,
+        "costUSD": 4,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "MiMo-V2.6-Pro",
+        "company": "Xiaomi",
+        "score": 1450,
+        "low": 1429,
+        "high": 1471,
+        "samples": 809,
+        "preview": false,
+        "costUSD": 0.6525,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "GPT-5.5 (High)",
         "company": "OpenAI",
-        "score": 1451,
+        "score": 1450,
         "low": 1444,
         "high": 1457,
-        "samples": 12762,
+        "samples": 12760,
         "preview": false,
         "costUSD": 17.500000000000004,
         "costUnit": "1m-tokens",
         "variants": [
           {
             "label": "high",
-            "score": 1451,
+            "score": 1450,
             "costUSD": 17.500000000000004
           },
           {
             "label": "default",
-            "score": 1447,
+            "score": 1448,
             "costUSD": 17.500000000000004
           }
         ]
       },
       {
-        "model": "Grok 4.5",
-        "company": "xAI",
-        "score": 1450,
-        "low": 1442,
-        "high": 1458,
-        "samples": 7983,
-        "preview": false,
-        "costUSD": 4,
-        "costUnit": "1m-tokens"
-      },
-      {
         "model": "Claude Sonnet 4.6",
         "company": "Anthropic",
-        "score": 1448,
+        "score": 1449,
         "low": 1442,
         "high": 1455,
-        "samples": 12041,
+        "samples": 12057,
         "preview": false,
         "costUSD": 9,
         "costUnit": "1m-tokens"
@@ -8463,7 +8479,7 @@
         "score": 1448,
         "low": 1438,
         "high": 1458,
-        "samples": 4705,
+        "samples": 4740,
         "preview": false,
         "costUSD": 6,
         "costUnit": "1m-tokens"
@@ -8471,10 +8487,10 @@
       {
         "model": "Qwen3.5-Max-Preview",
         "company": "Alibaba",
-        "score": 1448,
+        "score": 1447,
         "low": 1437,
         "high": 1458,
-        "samples": 3243,
+        "samples": 3249,
         "preview": true
       },
       {
@@ -8483,8 +8499,19 @@
         "score": 1447,
         "low": 1440,
         "high": 1454,
-        "samples": 11008,
+        "samples": 11001,
         "preview": true
+      },
+      {
+        "model": "Muse Spark 1.2 (xHigh)",
+        "company": "Meta",
+        "score": 1447,
+        "low": 1438,
+        "high": 1456,
+        "samples": 5496,
+        "preview": false,
+        "costUSD": 2.75,
+        "costUnit": "1m-tokens"
       },
       {
         "model": "GLM-5",
@@ -8492,31 +8519,9 @@
         "score": 1447,
         "low": 1438,
         "high": 1456,
-        "samples": 4794,
+        "samples": 4791,
         "preview": false,
         "costUSD": 1.2599999999999998,
-        "costUnit": "1m-tokens"
-      },
-      {
-        "model": "Muse Spark 1.2 (xHigh)",
-        "company": "Meta",
-        "score": 1447,
-        "low": 1437,
-        "high": 1456,
-        "samples": 5409,
-        "preview": false,
-        "costUSD": 2.75,
-        "costUnit": "1m-tokens"
-      },
-      {
-        "model": "GLM-5.1",
-        "company": "Z AI",
-        "score": 1447,
-        "low": 1440,
-        "high": 1453,
-        "samples": 13027,
-        "preview": false,
-        "costUSD": 2.001,
         "costUnit": "1m-tokens"
       },
       {
@@ -8542,17 +8547,37 @@
         ]
       },
       {
+        "model": "GLM-5.1",
+        "company": "Z AI",
+        "score": 1446,
+        "low": 1440,
+        "high": 1453,
+        "samples": 13025,
+        "preview": false,
+        "costUSD": 2.001,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "Grok 4.20 Beta (Reasoning, 0309)",
+        "company": "xAI",
+        "score": 1446,
+        "low": 1439,
+        "high": 1452,
+        "samples": 11165,
+        "preview": true
+      },
+      {
         "model": "Claude Opus 4.1 (Thinking 16K, 20250805)",
         "company": "Anthropic",
-        "score": 1446,
+        "score": 1445,
         "low": 1438,
         "high": 1453,
-        "samples": 6812,
+        "samples": 6813,
         "preview": false,
         "variants": [
           {
             "label": "thinking",
-            "score": 1446
+            "score": 1445
           },
           {
             "label": "default",
@@ -8561,21 +8586,12 @@
         ]
       },
       {
-        "model": "Grok 4.20 Beta (Reasoning, 0309)",
-        "company": "xAI",
-        "score": 1445,
-        "low": 1439,
-        "high": 1452,
-        "samples": 11173,
-        "preview": true
-      },
-      {
         "model": "Muse Spark 1.1",
         "company": "Meta",
-        "score": 1443,
+        "score": 1444,
         "low": 1436,
         "high": 1451,
-        "samples": 9561,
+        "samples": 9559,
         "preview": false,
         "costUSD": 2.75,
         "costUnit": "1m-tokens"
@@ -8586,7 +8602,7 @@
         "score": 1443,
         "low": 1435,
         "high": 1451,
-        "samples": 7656,
+        "samples": 7644,
         "preview": false,
         "costUSD": 4,
         "costUnit": "1m-tokens"
@@ -8597,16 +8613,16 @@
         "score": 1443,
         "low": 1438,
         "high": 1448,
-        "samples": 17515,
+        "samples": 17516,
         "preview": false
       },
       {
         "model": "DeepSeek-V4-Pro Preview (High)",
         "company": "DeepSeek",
-        "score": 1440,
+        "score": 1441,
         "low": 1433,
-        "high": 1447,
-        "samples": 9171,
+        "high": 1448,
+        "samples": 9176,
         "preview": true
       },
       {
@@ -8615,7 +8631,7 @@
         "score": 1440,
         "low": 1433,
         "high": 1447,
-        "samples": 10868,
+        "samples": 10870,
         "preview": false,
         "costUSD": 8.750000000000002,
         "costUnit": "1m-tokens",
@@ -8633,43 +8649,45 @@
         ]
       },
       {
-        "model": "Qwen3.7-Max-Preview",
-        "company": "Alibaba",
-        "score": 1439,
-        "low": 1411,
-        "high": 1466,
-        "samples": 496,
-        "preview": true
-      },
-      {
-        "model": "Qwen3.6-Max-Preview",
-        "company": "Alibaba",
-        "score": 1437,
-        "low": 1415,
-        "high": 1460,
-        "samples": 743,
-        "preview": true
-      },
-      {
         "model": "Gemini 3.5 Flash-Lite",
         "company": "Google",
         "score": 1437,
         "low": 1429,
         "high": 1445,
-        "samples": 7178,
+        "samples": 7176,
         "preview": false,
         "costUSD": 1.4000000000000001,
         "costUnit": "1m-tokens"
       },
       {
+        "model": "Qwen3.7-Max-Preview",
+        "company": "Alibaba",
+        "score": 1437,
+        "low": 1409,
+        "high": 1465,
+        "samples": 497,
+        "preview": true
+      },
+      {
         "model": "GLM-5.3-Flash",
         "company": "Z AI",
         "score": 1437,
-        "low": 1430,
+        "low": 1431,
         "high": 1443,
-        "samples": 16417,
+        "samples": 17106,
         "preview": false,
         "costUSD": 0.16249999999999998,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "GPT-6.2 Sol (Max)",
+        "company": "OpenAI",
+        "score": 1437,
+        "low": 1427,
+        "high": 1447,
+        "samples": 4986,
+        "preview": false,
+        "costUSD": 6,
         "costUnit": "1m-tokens"
       },
       {
@@ -8682,15 +8700,13 @@
         "preview": true
       },
       {
-        "model": "GPT-6.2 Sol (Max)",
-        "company": "OpenAI",
+        "model": "Qwen3.6-Max-Preview",
+        "company": "Alibaba",
         "score": 1436,
-        "low": 1426,
-        "high": 1445,
-        "samples": 4930,
-        "preview": false,
-        "costUSD": 6,
-        "costUnit": "1m-tokens"
+        "low": 1414,
+        "high": 1459,
+        "samples": 751,
+        "preview": true
       },
       {
         "model": "Claude Sonnet 5 (High)",
@@ -8698,7 +8714,7 @@
         "score": 1433,
         "low": 1427,
         "high": 1440,
-        "samples": 10898,
+        "samples": 10887,
         "preview": false,
         "costUSD": 6,
         "costUnit": "1m-tokens"
@@ -8709,7 +8725,7 @@
         "score": 1433,
         "low": 1424,
         "high": 1442,
-        "samples": 4439,
+        "samples": 4440,
         "preview": false,
         "variants": [
           {
@@ -8736,52 +8752,28 @@
         "company": "Kimi",
         "score": 1432,
         "low": 1424,
-        "high": 1441,
+        "high": 1440,
         "samples": 6151,
         "preview": false,
         "costUSD": 2.0300000000000002,
         "costUnit": "1m-tokens"
       },
       {
-        "model": "Qwen3.7-Plus",
-        "company": "Alibaba",
-        "score": 1432,
-        "low": 1424,
-        "high": 1439,
-        "samples": 7582,
-        "preview": false,
-        "costUSD": 0.7999999999999999,
-        "costUnit": "1m-tokens"
-      },
-      {
-        "model": "MiniMax-M4",
-        "company": "MiniMax",
-        "score": 1432,
-        "low": 1411,
-        "high": 1452,
-        "samples": 970,
-        "preview": false,
-        "costUSD": 1.95,
-        "costUnit": "1m-tokens"
-      },
-      {
-        "model": "GPT-5.6 Terra (xHigh)",
+        "model": "GPT-5.2 Chat (20260210)",
         "company": "OpenAI",
         "score": 1431,
-        "low": 1424,
-        "high": 1438,
-        "samples": 10368,
-        "preview": false,
-        "costUSD": 7,
-        "costUnit": "1m-tokens"
+        "low": 1423,
+        "high": 1440,
+        "samples": 5508,
+        "preview": false
       },
       {
         "model": "Grok 4.1",
         "company": "xAI",
         "score": 1431,
-        "low": 1424,
+        "low": 1425,
         "high": 1438,
-        "samples": 9912,
+        "samples": 9911,
         "preview": false,
         "variants": [
           {
@@ -8795,12 +8787,34 @@
         ]
       },
       {
-        "model": "GPT-5.2 Chat (20260210)",
+        "model": "GPT-5.6 Terra (xHigh)",
         "company": "OpenAI",
         "score": 1431,
-        "low": 1422,
+        "low": 1424,
+        "high": 1438,
+        "samples": 10362,
+        "preview": false,
+        "costUSD": 7,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "Qwen3.7-Plus",
+        "company": "Alibaba",
+        "score": 1431,
+        "low": 1423,
         "high": 1439,
-        "samples": 5515,
+        "samples": 7566,
+        "preview": false,
+        "costUSD": 0.7999999999999999,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "Muse Ember 1.0 (Max)",
+        "company": "Meta",
+        "score": 1430,
+        "low": 1418,
+        "high": 1441,
+        "samples": 3459,
         "preview": false
       },
       {
@@ -8809,7 +8823,7 @@
         "score": 1428,
         "low": 1419,
         "high": 1437,
-        "samples": 6401,
+        "samples": 6406,
         "preview": false,
         "costUSD": 6,
         "costUnit": "1m-tokens"
@@ -8818,9 +8832,9 @@
         "model": "GPT-5.1 (High)",
         "company": "OpenAI",
         "score": 1428,
-        "low": 1419,
+        "low": 1420,
         "high": 1436,
-        "samples": 6174,
+        "samples": 6166,
         "preview": false,
         "costUSD": 5.625,
         "costUnit": "1m-tokens",
@@ -8843,45 +8857,47 @@
         "score": 1427,
         "low": 1419,
         "high": 1436,
-        "samples": 6305,
+        "samples": 6308,
         "preview": false
       },
       {
-        "model": "Muse Ember 1.0 (Max)",
-        "company": "Meta",
-        "score": 1427,
-        "low": 1415,
-        "high": 1439,
-        "samples": 3257,
+        "model": "Hy3",
+        "company": "Tencent",
+        "score": 1424,
+        "low": 1414,
+        "high": 1434,
+        "samples": 3837,
         "preview": false
       },
       {
         "model": "MiMo-V2-Pro",
         "company": "Xiaomi",
         "score": 1424,
-        "low": 1414,
-        "high": 1434,
-        "samples": 3666,
-        "preview": false
-      },
-      {
-        "model": "Hy3",
-        "company": "Tencent",
-        "score": 1423,
         "low": 1413,
-        "high": 1433,
-        "samples": 3773,
+        "high": 1434,
+        "samples": 3669,
         "preview": false
       },
       {
         "model": "Grok 4.3",
         "company": "xAI",
-        "score": 1423,
+        "score": 1422,
         "low": 1416,
         "high": 1429,
-        "samples": 12804,
+        "samples": 12803,
         "preview": false,
         "costUSD": 1.8750000000000002,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "MiniMax-M4",
+        "company": "MiniMax",
+        "score": 1422,
+        "low": 1403,
+        "high": 1441,
+        "samples": 1126,
+        "preview": false,
+        "costUSD": 1.95,
         "costUnit": "1m-tokens"
       },
       {
@@ -8890,7 +8906,7 @@
         "score": 1421,
         "low": 1413,
         "high": 1430,
-        "samples": 5649,
+        "samples": 5641,
         "preview": false
       },
       {
@@ -8898,8 +8914,8 @@
         "company": "Kimi",
         "score": 1421,
         "low": 1415,
-        "high": 1428,
-        "samples": 11978,
+        "high": 1427,
+        "samples": 11961,
         "preview": false,
         "costUSD": 1.8,
         "costUnit": "1m-tokens",
@@ -8922,28 +8938,37 @@
         "score": 1421,
         "low": 1415,
         "high": 1427,
-        "samples": 11446,
-        "preview": false
-      },
-      {
-        "model": "Gemma 4 31B",
-        "company": "Google",
-        "score": 1420,
-        "low": 1401,
-        "high": 1439,
-        "samples": 964,
+        "samples": 11436,
         "preview": false
       },
       {
         "model": "Grok 4.7 (xHigh)",
         "company": "xAI",
-        "score": 1419,
-        "low": 1411,
+        "score": 1420,
+        "low": 1412,
         "high": 1428,
-        "samples": 7951,
+        "samples": 8174,
         "preview": false,
         "costUSD": 4,
         "costUnit": "1m-tokens"
+      },
+      {
+        "model": "Gemma 4 31B",
+        "company": "Google",
+        "score": 1419,
+        "low": 1401,
+        "high": 1438,
+        "samples": 966,
+        "preview": false
+      },
+      {
+        "model": "Kimi K3.2 Flash (Max)",
+        "company": "Kimi",
+        "score": 1419,
+        "low": 1386,
+        "high": 1452,
+        "samples": 333,
+        "preview": false
       },
       {
         "model": "ERNIE-5.0-Preview (1203)",
@@ -8960,19 +8985,8 @@
         "score": 1416,
         "low": 1409,
         "high": 1423,
-        "samples": 8844,
+        "samples": 8845,
         "preview": false
-      },
-      {
-        "model": "Gemini 3.1 Flash-Lite Preview",
-        "company": "Google",
-        "score": 1414,
-        "low": 1407,
-        "high": 1421,
-        "samples": 10368,
-        "preview": true,
-        "costUSD": 0.875,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "Step 5 Preview",
@@ -8982,6 +8996,17 @@
         "high": 1427,
         "samples": 2614,
         "preview": true
+      },
+      {
+        "model": "Gemini 3.1 Flash-Lite Preview",
+        "company": "Google",
+        "score": 1414,
+        "low": 1407,
+        "high": 1421,
+        "samples": 10356,
+        "preview": true,
+        "costUSD": 0.875,
+        "costUnit": "1m-tokens"
       },
       {
         "model": "GPT-5.6 Luna (xHigh)",
@@ -8998,9 +9023,9 @@
         "model": "DeepSeek-V4-Flash Preview (High)",
         "company": "DeepSeek",
         "score": 1411,
-        "low": 1404,
-        "high": 1419,
-        "samples": 8435,
+        "low": 1403,
+        "high": 1418,
+        "samples": 8445,
         "preview": true
       },
       {
@@ -9009,7 +9034,7 @@
         "score": 1408,
         "low": 1393,
         "high": 1422,
-        "samples": 1652,
+        "samples": 1651,
         "preview": false,
         "costUSD": 0.34,
         "costUnit": "1m-tokens",
@@ -9021,7 +9046,7 @@
           },
           {
             "label": "thinking",
-            "score": 1391,
+            "score": 1390,
             "costUSD": 0.34
           }
         ]
@@ -9029,19 +9054,30 @@
       {
         "model": "GPT-5.3 Chat",
         "company": "OpenAI",
-        "score": 1408,
-        "low": 1399,
+        "score": 1407,
+        "low": 1398,
         "high": 1416,
-        "samples": 5253,
+        "samples": 5251,
         "preview": false
+      },
+      {
+        "model": "Qwen3.6-Plus",
+        "company": "Alibaba",
+        "score": 1407,
+        "low": 1399,
+        "high": 1415,
+        "samples": 7031,
+        "preview": false,
+        "costUSD": 1.1375,
+        "costUnit": "1m-tokens"
       },
       {
         "model": "DeepSeek-V4-Flash",
         "company": "DeepSeek",
         "score": 1407,
-        "low": 1400,
-        "high": 1415,
-        "samples": 8334,
+        "low": 1399,
+        "high": 1414,
+        "samples": 8343,
         "preview": false,
         "costUSD": 0.135,
         "costUnit": "1m-tokens"
@@ -9049,33 +9085,11 @@
       {
         "model": "ERNIE-5.0-Preview (1022)",
         "company": "Baidu",
-        "score": 1407,
-        "low": 1385,
-        "high": 1429,
-        "samples": 736,
+        "score": 1406,
+        "low": 1384,
+        "high": 1428,
+        "samples": 733,
         "preview": true
-      },
-      {
-        "model": "Qwen3.6-Plus",
-        "company": "Alibaba",
-        "score": 1406,
-        "low": 1398,
-        "high": 1414,
-        "samples": 7028,
-        "preview": false,
-        "costUSD": 1.1375,
-        "costUnit": "1m-tokens"
-      },
-      {
-        "model": "GPT-6 Luna (Max)",
-        "company": "OpenAI",
-        "score": 1406,
-        "low": 1401,
-        "high": 1412,
-        "samples": 36008,
-        "preview": false,
-        "costUSD": 0.3,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "Qwen3.5-397B-A17B",
@@ -9083,9 +9097,20 @@
         "score": 1406,
         "low": 1400,
         "high": 1411,
-        "samples": 17299,
+        "samples": 17294,
         "preview": false,
         "costUSD": 1.725,
+        "costUnit": "1m-tokens"
+      },
+      {
+        "model": "GPT-6 Luna (Max)",
+        "company": "OpenAI",
+        "score": 1406,
+        "low": 1400,
+        "high": 1411,
+        "samples": 36413,
+        "preview": false,
+        "costUSD": 0.3,
         "costUnit": "1m-tokens"
       },
       {
@@ -9094,7 +9119,7 @@
         "score": 1404,
         "low": 1391,
         "high": 1418,
-        "samples": 1930,
+        "samples": 1928,
         "preview": false,
         "costUSD": 1.075,
         "costUnit": "1m-tokens"
@@ -9103,9 +9128,9 @@
         "model": "Dola Seed 2.0 Pro",
         "company": "ByteDance",
         "score": 1404,
-        "low": 1398,
+        "low": 1397,
         "high": 1410,
-        "samples": 12873,
+        "samples": 12876,
         "preview": false
       },
       {
@@ -9114,39 +9139,16 @@
         "score": 1403,
         "low": 1395,
         "high": 1411,
-        "samples": 6634,
+        "samples": 6628,
         "preview": false
-      },
-      {
-        "model": "DeepSeek-V3.1-Terminus",
-        "company": "DeepSeek",
-        "score": 1403,
-        "low": 1376,
-        "high": 1430,
-        "samples": 446,
-        "preview": false,
-        "costUSD": 0.635,
-        "costUnit": "1m-tokens",
-        "variants": [
-          {
-            "label": "default",
-            "score": 1403,
-            "costUSD": 0.635
-          },
-          {
-            "label": "thinking",
-            "score": 1384,
-            "costUSD": 0.635
-          }
-        ]
       },
       {
         "model": "DeepSeek-V3.1 (Thinking)",
         "company": "DeepSeek",
         "score": 1403,
         "low": 1388,
-        "high": 1418,
-        "samples": 1608,
+        "high": 1417,
+        "samples": 1609,
         "preview": false,
         "variants": [
           {
@@ -9160,30 +9162,64 @@
         ]
       },
       {
+        "model": "DeepSeek-V3.1-Terminus",
+        "company": "DeepSeek",
+        "score": 1402,
+        "low": 1375,
+        "high": 1429,
+        "samples": 447,
+        "preview": false,
+        "costUSD": 0.635,
+        "costUnit": "1m-tokens",
+        "variants": [
+          {
+            "label": "default",
+            "score": 1402,
+            "costUSD": 0.635
+          },
+          {
+            "label": "thinking",
+            "score": 1384,
+            "costUSD": 0.635
+          }
+        ]
+      },
+      {
         "model": "GPT-5.4 mini (High)",
         "company": "OpenAI",
         "score": 1402,
-        "low": 1395,
+        "low": 1394,
         "high": 1409,
-        "samples": 10541,
+        "samples": 10548,
         "preview": false,
         "costUSD": 2.6250000000000004,
         "costUnit": "1m-tokens"
       },
       {
+        "model": "GLM-4.6",
+        "company": "Z AI",
+        "score": 1401,
+        "low": 1392,
+        "high": 1409,
+        "samples": 5077,
+        "preview": false,
+        "costUSD": 1.25,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "DeepSeek-V3.2",
         "company": "DeepSeek",
-        "score": 1400,
+        "score": 1401,
         "low": 1393,
         "high": 1408,
-        "samples": 6757,
+        "samples": 6751,
         "preview": false,
         "costUSD": 0.32,
         "costUnit": "1m-tokens",
         "variants": [
           {
             "label": "default",
-            "score": 1400,
+            "score": 1401,
             "costUSD": 0.32
           },
           {
@@ -9194,32 +9230,21 @@
         ]
       },
       {
-        "model": "GLM-4.6",
-        "company": "Z AI",
-        "score": 1400,
-        "low": 1392,
-        "high": 1409,
-        "samples": 5084,
-        "preview": false,
-        "costUSD": 1.25,
-        "costUnit": "1m-tokens"
-      },
-      {
         "model": "Gemma 4 26B A4B",
         "company": "Google",
         "score": 1400,
         "low": 1382,
         "high": 1419,
-        "samples": 992,
+        "samples": 993,
         "preview": false
       },
       {
         "model": "Grok 3 Preview (02-24)",
         "company": "xAI",
-        "score": 1397,
+        "score": 1398,
         "low": 1388,
         "high": 1407,
-        "samples": 4708,
+        "samples": 4707,
         "preview": true
       },
       {
@@ -9228,25 +9253,16 @@
         "score": 1397,
         "low": 1384,
         "high": 1411,
-        "samples": 2043,
-        "preview": false
-      },
-      {
-        "model": "MiMo-V2-Omni",
-        "company": "Xiaomi",
-        "score": 1396,
-        "low": 1385,
-        "high": 1407,
-        "samples": 3392,
+        "samples": 2038,
         "preview": false
       },
       {
         "model": "Claude Sonnet 4 (Thinking 32K, 20250514)",
         "company": "Anthropic",
         "score": 1396,
-        "low": 1386,
-        "high": 1405,
-        "samples": 4246,
+        "low": 1387,
+        "high": 1406,
+        "samples": 4234,
         "preview": false,
         "variants": [
           {
@@ -9260,13 +9276,22 @@
         ]
       },
       {
-        "model": "MiMo-V2.5",
+        "model": "MiMo-V2-Omni",
         "company": "Xiaomi",
-        "score": 1394,
-        "low": 1386,
-        "high": 1402,
-        "samples": 7688,
+        "score": 1396,
+        "low": 1385,
+        "high": 1407,
+        "samples": 3392,
         "preview": false
+      },
+      {
+        "model": "Qwen3-Max-Preview",
+        "company": "Alibaba",
+        "score": 1394,
+        "low": 1384,
+        "high": 1404,
+        "samples": 3706,
+        "preview": true
       },
       {
         "model": "Grok 4 (0709)",
@@ -9274,7 +9299,7 @@
         "score": 1394,
         "low": 1385,
         "high": 1402,
-        "samples": 5322,
+        "samples": 5319,
         "preview": false
       },
       {
@@ -9283,17 +9308,8 @@
         "score": 1394,
         "low": 1376,
         "high": 1411,
-        "samples": 1146,
+        "samples": 1145,
         "preview": false
-      },
-      {
-        "model": "Qwen3-Max-Preview",
-        "company": "Alibaba",
-        "score": 1394,
-        "low": 1383,
-        "high": 1404,
-        "samples": 3709,
-        "preview": true
       },
       {
         "model": "Gemini 2.5 Flash",
@@ -9301,7 +9317,16 @@
         "score": 1393,
         "low": 1388,
         "high": 1398,
-        "samples": 17467,
+        "samples": 17466,
+        "preview": false
+      },
+      {
+        "model": "MiMo-V2.5",
+        "company": "Xiaomi",
+        "score": 1393,
+        "low": 1385,
+        "high": 1401,
+        "samples": 7703,
         "preview": false
       },
       {
@@ -9310,7 +9335,7 @@
         "score": 1393,
         "low": 1385,
         "high": 1402,
-        "samples": 5144,
+        "samples": 5142,
         "preview": false,
         "variants": [
           {
@@ -9326,30 +9351,19 @@
       {
         "model": "Kimi K2 Thinking Turbo",
         "company": "Kimi",
-        "score": 1392,
+        "score": 1391,
         "low": 1385,
         "high": 1398,
-        "samples": 9381,
+        "samples": 9378,
         "preview": false
-      },
-      {
-        "model": "MiMo-V2.6-Flash",
-        "company": "Xiaomi",
-        "score": 1391,
-        "low": 1383,
-        "high": 1399,
-        "samples": 10656,
-        "preview": false,
-        "costUSD": 0.21,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "GPT-5.2",
         "company": "OpenAI",
         "score": 1390,
         "low": 1384,
-        "high": 1396,
-        "samples": 13609,
+        "high": 1397,
+        "samples": 13613,
         "preview": false,
         "costUSD": 7.875,
         "costUnit": "1m-tokens",
@@ -9367,31 +9381,53 @@
         ]
       },
       {
+        "model": "MiMo-V2.6-Flash",
+        "company": "Xiaomi",
+        "score": 1390,
+        "low": 1383,
+        "high": 1398,
+        "samples": 11320,
+        "preview": false,
+        "costUSD": 0.21,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "DeepSeek-V3 (0324)",
         "company": "DeepSeek",
-        "score": 1389,
+        "score": 1390,
         "low": 1381,
         "high": 1398,
         "samples": 5973,
         "preview": false
       },
       {
-        "model": "LongCat-Flash-Chat Exp (2602)",
-        "company": "meituan",
-        "score": 1389,
-        "low": 1380,
-        "high": 1399,
-        "samples": 4336,
-        "preview": false
-      },
-      {
         "model": "GPT-5 Chat",
         "company": "OpenAI",
         "score": 1389,
+        "low": 1380,
+        "high": 1399,
+        "samples": 3988,
+        "preview": false
+      },
+      {
+        "model": "LongCat-Flash-Chat Exp (2602)",
+        "company": "meituan",
+        "score": 1389,
         "low": 1379,
         "high": 1398,
-        "samples": 3986,
+        "samples": 4338,
         "preview": false
+      },
+      {
+        "model": "Mistral 5 Flash (max)",
+        "company": "Mistral",
+        "score": 1389,
+        "low": 1368,
+        "high": 1409,
+        "samples": 1018,
+        "preview": false,
+        "costUSD": 0.162,
+        "costUnit": "1m-tokens"
       },
       {
         "model": "Inkling",
@@ -9399,7 +9435,7 @@
         "score": 1388,
         "low": 1382,
         "high": 1395,
-        "samples": 13734,
+        "samples": 13715,
         "preview": false
       },
       {
@@ -9408,54 +9444,43 @@
         "score": 1388,
         "low": 1376,
         "high": 1401,
-        "samples": 2407,
+        "samples": 2406,
         "preview": false
-      },
-      {
-        "model": "Mistral 5 Flash (max)",
-        "company": "Mistral",
-        "score": 1387,
-        "low": 1365,
-        "high": 1410,
-        "samples": 800,
-        "preview": false,
-        "costUSD": 0.162,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "Claude Haiku 4.5 (20251001)",
         "company": "Anthropic",
         "score": 1387,
         "low": 1382,
-        "high": 1391,
-        "samples": 26227,
-        "preview": false
-      },
-      {
-        "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
-        "company": "NVIDIA",
-        "score": 1386,
-        "low": 1366,
-        "high": 1407,
-        "samples": 912,
+        "high": 1392,
+        "samples": 26198,
         "preview": false
       },
       {
         "model": "Beam 1.0 501B A23B",
         "company": "reflection",
-        "score": 1384,
-        "low": 1363,
+        "score": 1386,
+        "low": 1365,
+        "high": 1407,
+        "samples": 905,
+        "preview": false
+      },
+      {
+        "model": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
+        "company": "NVIDIA",
+        "score": 1385,
+        "low": 1365,
         "high": 1405,
-        "samples": 895,
+        "samples": 911,
         "preview": false
       },
       {
         "model": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
         "company": "NVIDIA",
         "score": 1384,
-        "low": 1371,
+        "low": 1370,
         "high": 1398,
-        "samples": 2139,
+        "samples": 2140,
         "preview": false
       },
       {
@@ -9464,7 +9489,7 @@
         "score": 1384,
         "low": 1372,
         "high": 1396,
-        "samples": 2468,
+        "samples": 2467,
         "preview": false,
         "variants": [
           {
@@ -9478,24 +9503,24 @@
         ]
       },
       {
-        "model": "MiniMax-M3",
-        "company": "MiniMax",
-        "score": 1383,
-        "low": 1378,
-        "high": 1389,
-        "samples": 16406,
-        "preview": false,
-        "costUSD": 0.75,
-        "costUnit": "1m-tokens"
-      },
-      {
         "model": "o3 (2025-04-16)",
         "company": "OpenAI",
         "score": 1383,
-        "low": 1375,
+        "low": 1376,
         "high": 1390,
-        "samples": 7607,
+        "samples": 7608,
         "preview": false
+      },
+      {
+        "model": "MiniMax-M3",
+        "company": "MiniMax",
+        "score": 1383,
+        "low": 1377,
+        "high": 1389,
+        "samples": 16593,
+        "preview": false,
+        "costUSD": 0.75,
+        "costUnit": "1m-tokens"
       },
       {
         "model": "Kimi K2 Preview (0905)",
@@ -9521,16 +9546,16 @@
         "score": 1380,
         "low": 1371,
         "high": 1389,
-        "samples": 4505,
+        "samples": 4504,
         "preview": true
       },
       {
         "model": "Mistral Medium 3.1 (2508)",
         "company": "Mistral",
         "score": 1378,
-        "low": 1372,
+        "low": 1373,
         "high": 1384,
-        "samples": 13856,
+        "samples": 13853,
         "preview": false
       },
       {
@@ -9539,7 +9564,7 @@
         "score": 1378,
         "low": 1372,
         "high": 1383,
-        "samples": 13692,
+        "samples": 13693,
         "preview": false
       },
       {
@@ -9556,8 +9581,8 @@
         "company": "Tencent",
         "score": 1375,
         "low": 1351,
-        "high": 1399,
-        "samples": 613,
+        "high": 1398,
+        "samples": 612,
         "preview": false
       },
       {
@@ -9566,13 +9591,13 @@
         "score": 1374,
         "low": 1369,
         "high": 1380,
-        "samples": 15900,
+        "samples": 15911,
         "preview": false
       },
       {
         "model": "DeepSeek-R1",
         "company": "DeepSeek",
-        "score": 1373,
+        "score": 1374,
         "low": 1363,
         "high": 1384,
         "samples": 3289,
@@ -9584,7 +9609,7 @@
         "score": 1373,
         "low": 1363,
         "high": 1382,
-        "samples": 4130,
+        "samples": 4125,
         "preview": true,
         "variants": [
           {
@@ -9603,28 +9628,28 @@
         "score": 1372,
         "low": 1363,
         "high": 1382,
-        "samples": 4215,
+        "samples": 4213,
         "preview": false,
         "costUSD": 5.625,
         "costUnit": "1m-tokens"
       },
       {
-        "model": "Kimi K2 Preview (0711)",
-        "company": "Kimi",
-        "score": 1371,
-        "low": 1361,
-        "high": 1382,
-        "samples": 3405,
-        "preview": true
-      },
-      {
         "model": "GLM-4.5",
         "company": "Z AI",
-        "score": 1371,
-        "low": 1360,
-        "high": 1382,
-        "samples": 3079,
+        "score": 1372,
+        "low": 1361,
+        "high": 1383,
+        "samples": 3076,
         "preview": false
+      },
+      {
+        "model": "Kimi K2 Preview (0711)",
+        "company": "Kimi",
+        "score": 1372,
+        "low": 1361,
+        "high": 1382,
+        "samples": 3403,
+        "preview": true
       },
       {
         "model": "Claude 3.5 Sonnet (20241022)",
@@ -9632,7 +9657,16 @@
         "score": 1371,
         "low": 1365,
         "high": 1377,
-        "samples": 11711,
+        "samples": 11710,
+        "preview": false
+      },
+      {
+        "model": "Qwen3-235B-A22B-Thinking (2507)",
+        "company": "Alibaba",
+        "score": 1369,
+        "low": 1351,
+        "high": 1387,
+        "samples": 1082,
         "preview": false
       },
       {
@@ -9641,28 +9675,8 @@
         "score": 1369,
         "low": 1345,
         "high": 1392,
-        "samples": 694,
+        "samples": 698,
         "preview": false
-      },
-      {
-        "model": "Qwen3-235B-A22B-Thinking (2507)",
-        "company": "Alibaba",
-        "score": 1368,
-        "low": 1350,
-        "high": 1386,
-        "samples": 1081,
-        "preview": false
-      },
-      {
-        "model": "Mistral 5 Nano (max)",
-        "company": "Mistral",
-        "score": 1368,
-        "low": 1345,
-        "high": 1391,
-        "samples": 789,
-        "preview": false,
-        "costUSD": 0.081,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "Qwen3-235B-A22B (Non-Thinking)",
@@ -9670,7 +9684,7 @@
         "score": 1366,
         "low": 1357,
         "high": 1375,
-        "samples": 4552,
+        "samples": 4550,
         "preview": false,
         "variants": [
           {
@@ -9679,20 +9693,9 @@
           },
           {
             "label": "default",
-            "score": 1322
+            "score": 1323
           }
         ]
-      },
-      {
-        "model": "Qwen3.5-122B-A10B",
-        "company": "Alibaba",
-        "score": 1366,
-        "low": 1356,
-        "high": 1375,
-        "samples": 4424,
-        "preview": false,
-        "costUSD": 1.17,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "o1-preview",
@@ -9704,24 +9707,24 @@
         "preview": true
       },
       {
+        "model": "Qwen3.5-122B-A10B",
+        "company": "Alibaba",
+        "score": 1365,
+        "low": 1356,
+        "high": 1375,
+        "samples": 4420,
+        "preview": false,
+        "costUSD": 1.17,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "Mistral Large 4",
         "company": "Mistral",
         "score": 1365,
-        "low": 1355,
-        "high": 1376,
-        "samples": 4490,
+        "low": 1354,
+        "high": 1375,
+        "samples": 4724,
         "preview": false
-      },
-      {
-        "model": "MiniMax-M2.7",
-        "company": "MiniMax",
-        "score": 1364,
-        "low": 1358,
-        "high": 1370,
-        "samples": 15277,
-        "preview": false,
-        "costUSD": 1.2,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "Mistral Medium 3 (2505)",
@@ -9733,12 +9736,23 @@
         "preview": false
       },
       {
+        "model": "MiniMax-M2.7",
+        "company": "MiniMax",
+        "score": 1364,
+        "low": 1358,
+        "high": 1370,
+        "samples": 15276,
+        "preview": false,
+        "costUSD": 1.2,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "Claude Haiku 5.5 (High)",
         "company": "Anthropic",
         "score": 1363,
         "low": 1354,
         "high": 1372,
-        "samples": 6284,
+        "samples": 6486,
         "preview": false,
         "costUSD": 0.3,
         "costUnit": "1m-tokens"
@@ -9747,9 +9761,9 @@
         "model": "Qwen3-Coder-480B-A35B-Instruct",
         "company": "Alibaba",
         "score": 1362,
-        "low": 1351,
+        "low": 1352,
         "high": 1373,
-        "samples": 3230,
+        "samples": 3229,
         "preview": false
       },
       {
@@ -9758,7 +9772,7 @@
         "score": 1362,
         "low": 1354,
         "high": 1370,
-        "samples": 8410,
+        "samples": 8417,
         "preview": false,
         "costUSD": 1.0099999999999998,
         "costUnit": "1m-tokens"
@@ -9766,18 +9780,29 @@
       {
         "model": "Hunyuan TurboS (20250416)",
         "company": "Tencent",
-        "score": 1361,
+        "score": 1362,
         "low": 1346,
         "high": 1377,
         "samples": 1482,
         "preview": false
       },
       {
+        "model": "Mistral 5 Nano (max)",
+        "company": "Mistral",
+        "score": 1360,
+        "low": 1339,
+        "high": 1381,
+        "samples": 1006,
+        "preview": false,
+        "costUSD": 0.081,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "Gemini 1.5 Pro (002)",
         "company": "Google",
         "score": 1358,
         "low": 1351,
-        "high": 1365,
+        "high": 1366,
         "samples": 8062,
         "preview": false
       },
@@ -9787,7 +9812,7 @@
         "score": 1358,
         "low": 1348,
         "high": 1367,
-        "samples": 4219,
+        "samples": 4224,
         "preview": false,
         "costUSD": 1.4300000000000002,
         "costUnit": "1m-tokens"
@@ -9798,7 +9823,7 @@
         "score": 1356,
         "low": 1348,
         "high": 1364,
-        "samples": 6569,
+        "samples": 6558,
         "preview": false,
         "costUSD": 0.75,
         "costUnit": "1m-tokens"
@@ -9809,19 +9834,10 @@
         "score": 1355,
         "low": 1338,
         "high": 1372,
-        "samples": 1345,
+        "samples": 1347,
         "preview": false,
         "costUSD": 1.0550000000000002,
         "costUnit": "1m-tokens"
-      },
-      {
-        "model": "Hy3 preview",
-        "company": "Tencent",
-        "score": 1354,
-        "low": 1335,
-        "high": 1373,
-        "samples": 1027,
-        "preview": true
       },
       {
         "model": "MiMo-V2-Flash (Non-Thinking)",
@@ -9829,7 +9845,7 @@
         "score": 1353,
         "low": 1346,
         "high": 1361,
-        "samples": 7247,
+        "samples": 7241,
         "preview": false,
         "variants": [
           {
@@ -9848,8 +9864,17 @@
         "score": 1353,
         "low": 1345,
         "high": 1362,
-        "samples": 5010,
+        "samples": 5009,
         "preview": false
+      },
+      {
+        "model": "Hy3 preview",
+        "company": "Tencent",
+        "score": 1353,
+        "low": 1334,
+        "high": 1372,
+        "samples": 1026,
+        "preview": true
       },
       {
         "model": "Trinity Large Preview",
@@ -9857,7 +9882,7 @@
         "score": 1352,
         "low": 1342,
         "high": 1361,
-        "samples": 4681,
+        "samples": 4687,
         "preview": true
       },
       {
@@ -9865,29 +9890,9 @@
         "company": "OpenAI",
         "score": 1349,
         "low": 1340,
-        "high": 1357,
-        "samples": 5064,
+        "high": 1358,
+        "samples": 5063,
         "preview": false
-      },
-      {
-        "model": "amazon-nova-experimental-chat (26-01-10)",
-        "company": "Amazon",
-        "score": 1349,
-        "low": 1324,
-        "high": 1374,
-        "samples": 577,
-        "preview": true
-      },
-      {
-        "model": "GLM-4.6V",
-        "company": "Z AI",
-        "score": 1349,
-        "low": 1320,
-        "high": 1377,
-        "samples": 421,
-        "preview": false,
-        "costUSD": 0.6,
-        "costUnit": "1m-tokens"
       },
       {
         "model": "DeepSeek-V3",
@@ -9899,23 +9904,43 @@
         "preview": false
       },
       {
+        "model": "amazon-nova-experimental-chat (26-01-10)",
+        "company": "Amazon",
+        "score": 1348,
+        "low": 1323,
+        "high": 1373,
+        "samples": 576,
+        "preview": true
+      },
+      {
         "model": "Gemma 3 27B IT",
         "company": "Google",
         "score": 1348,
         "low": 1340,
-        "high": 1355,
-        "samples": 6294,
+        "high": 1356,
+        "samples": 6293,
         "preview": false,
         "costUSD": 0.12000000000000001,
         "costUnit": "1m-tokens"
       },
       {
+        "model": "GLM-4.6V",
+        "company": "Z AI",
+        "score": 1348,
+        "low": 1319,
+        "high": 1376,
+        "samples": 421,
+        "preview": false,
+        "costUSD": 0.6,
+        "costUnit": "1m-tokens"
+      },
+      {
         "model": "MiniMax-M2.1 Preview",
         "company": "MiniMax",
-        "score": 1345,
+        "score": 1346,
         "low": 1334,
         "high": 1357,
-        "samples": 2769,
+        "samples": 2763,
         "preview": true
       },
       {
@@ -9924,7 +9949,7 @@
         "score": 1345,
         "low": 1338,
         "high": 1352,
-        "samples": 9548,
+        "samples": 9549,
         "preview": false
       },
       {
@@ -9932,7 +9957,7 @@
         "company": "Google",
         "score": 1345,
         "low": 1335,
-        "high": 1354,
+        "high": 1355,
         "samples": 7025,
         "preview": false
       },
@@ -9941,7 +9966,7 @@
         "company": "Google",
         "score": 1344,
         "low": 1335,
-        "high": 1353,
+        "high": 1354,
         "samples": 4104,
         "preview": true
       },
@@ -9951,7 +9976,7 @@
         "score": 1344,
         "low": 1336,
         "high": 1352,
-        "samples": 6270,
+        "samples": 6272,
         "preview": false
       },
       {
@@ -9960,7 +9985,7 @@
         "score": 1343,
         "low": 1317,
         "high": 1369,
-        "samples": 479,
+        "samples": 478,
         "preview": true
       },
       {
@@ -9969,7 +9994,7 @@
         "score": 1342,
         "low": 1333,
         "high": 1352,
-        "samples": 4575,
+        "samples": 4578,
         "preview": false,
         "costUSD": 0.57,
         "costUnit": "1m-tokens"
@@ -9979,8 +10004,8 @@
         "company": "thinky",
         "score": 1341,
         "low": 1316,
-        "high": 1366,
-        "samples": 631,
+        "high": 1365,
+        "samples": 629,
         "preview": false
       },
       {
@@ -9989,16 +10014,16 @@
         "score": 1340,
         "low": 1316,
         "high": 1364,
-        "samples": 597,
+        "samples": 596,
         "preview": true
       },
       {
         "model": "Qwen3.5-Flash",
         "company": "Alibaba",
-        "score": 1339,
-        "low": 1332,
-        "high": 1346,
-        "samples": 9559,
+        "score": 1338,
+        "low": 1331,
+        "high": 1345,
+        "samples": 9552,
         "preview": false
       },
       {
@@ -10006,14 +10031,14 @@
         "company": "Alibaba",
         "score": 1338,
         "low": 1320,
-        "high": 1357,
+        "high": 1356,
         "samples": 1012,
         "preview": false
       },
       {
         "model": "GPT-4o (2024-05-13)",
         "company": "OpenAI",
-        "score": 1337,
+        "score": 1338,
         "low": 1330,
         "high": 1345,
         "samples": 16599,
@@ -10025,16 +10050,16 @@
         "score": 1337,
         "low": 1329,
         "high": 1345,
-        "samples": 5778,
+        "samples": 5780,
         "preview": false
       },
       {
         "model": "Grok 3 Mini Beta",
         "company": "xAI",
         "score": 1336,
-        "low": 1324,
+        "low": 1325,
         "high": 1348,
-        "samples": 2566,
+        "samples": 2563,
         "preview": true
       },
       {
@@ -10043,7 +10068,7 @@
         "score": 1336,
         "low": 1329,
         "high": 1343,
-        "samples": 10134,
+        "samples": 10136,
         "preview": false,
         "costUSD": 0.7250000000000001,
         "costUnit": "1m-tokens"
@@ -10054,7 +10079,7 @@
         "score": 1336,
         "low": 1328,
         "high": 1343,
-        "samples": 7577,
+        "samples": 7574,
         "preview": false
       },
       {
@@ -10070,9 +10095,9 @@
         "model": "Trinity Large Thinking",
         "company": "arcee-ai",
         "score": 1334,
-        "low": 1324,
+        "low": 1325,
         "high": 1343,
-        "samples": 4607,
+        "samples": 4604,
         "preview": false
       },
       {
@@ -10092,7 +10117,7 @@
         "score": 1332,
         "low": 1318,
         "high": 1346,
-        "samples": 1897,
+        "samples": 1896,
         "preview": false
       },
       {
@@ -10105,21 +10130,21 @@
         "preview": false
       },
       {
-        "model": "GPT-4o (2024-08-06)",
-        "company": "OpenAI",
-        "score": 1327,
-        "low": 1318,
-        "high": 1336,
-        "samples": 6756,
+        "model": "LongCat-Flash-Chat",
+        "company": "meituan",
+        "score": 1328,
+        "low": 1311,
+        "high": 1344,
+        "samples": 1336,
         "preview": false
       },
       {
-        "model": "LongCat-Flash-Chat",
-        "company": "meituan",
+        "model": "GPT-4o (2024-08-06)",
+        "company": "OpenAI",
         "score": 1327,
-        "low": 1311,
-        "high": 1343,
-        "samples": 1337,
+        "low": 1319,
+        "high": 1336,
+        "samples": 6756,
         "preview": false
       },
       {
@@ -10127,8 +10152,8 @@
         "company": "Z AI",
         "score": 1327,
         "low": 1317,
-        "high": 1336,
-        "samples": 3981,
+        "high": 1337,
+        "samples": 3980,
         "preview": false,
         "costUSD": 0.65,
         "costUnit": "1m-tokens"
@@ -10136,7 +10161,7 @@
       {
         "model": "Qwen3-Next-80B-A3B-Thinking",
         "company": "Alibaba",
-        "score": 1325,
+        "score": 1326,
         "low": 1311,
         "high": 1340,
         "samples": 1767,
@@ -10145,10 +10170,10 @@
       {
         "model": "Mistral Small 3.2 (2506)",
         "company": "Mistral",
-        "score": 1324,
-        "low": 1311,
+        "score": 1323,
+        "low": 1310,
         "high": 1336,
-        "samples": 2147,
+        "samples": 2151,
         "preview": false
       },
       {
@@ -10175,7 +10200,7 @@
         "score": 1323,
         "low": 1312,
         "high": 1333,
-        "samples": 3507,
+        "samples": 3508,
         "preview": false,
         "costUSD": 1.125,
         "costUnit": "1m-tokens"
@@ -10186,7 +10211,7 @@
         "score": 1320,
         "low": 1312,
         "high": 1328,
-        "samples": 8088,
+        "samples": 8071,
         "preview": false
       },
       {
@@ -10195,16 +10220,16 @@
         "score": 1319,
         "low": 1310,
         "high": 1328,
-        "samples": 4493,
+        "samples": 4491,
         "preview": false
       },
       {
         "model": "Qwen3-30B-A3B-Instruct (2507)",
         "company": "Alibaba",
         "score": 1319,
-        "low": 1307,
+        "low": 1308,
         "high": 1330,
-        "samples": 2947,
+        "samples": 2945,
         "preview": false
       },
       {
@@ -10228,7 +10253,7 @@
       {
         "model": "GLM-4-Plus (0111)",
         "company": "Z AI",
-        "score": 1315,
+        "score": 1316,
         "low": 1296,
         "high": 1335,
         "samples": 918,
@@ -10240,7 +10265,7 @@
         "score": 1313,
         "low": 1302,
         "high": 1324,
-        "samples": 3017,
+        "samples": 3011,
         "preview": false,
         "costUSD": 0.595,
         "costUnit": "1m-tokens"
@@ -10249,16 +10274,16 @@
         "model": "Solar Pro 4",
         "company": "upstage",
         "score": 1312,
-        "low": 1303,
+        "low": 1302,
         "high": 1321,
-        "samples": 5803,
+        "samples": 5789,
         "preview": false
       },
       {
         "model": "o3-mini (High)",
         "company": "OpenAI",
         "score": 1311,
-        "low": 1300,
+        "low": 1301,
         "high": 1322,
         "samples": 3065,
         "preview": false,
@@ -10274,39 +10299,39 @@
         ]
       },
       {
-        "model": "GLM-4.5V",
-        "company": "Z AI",
-        "score": 1310,
-        "low": 1286,
-        "high": 1333,
-        "samples": 608,
-        "preview": false
-      },
-      {
         "model": "DeepSeek-V2.5 (1210)",
         "company": "DeepSeek",
         "score": 1309,
         "low": 1292,
-        "high": 1326,
+        "high": 1327,
         "samples": 1090,
+        "preview": false
+      },
+      {
+        "model": "GLM-4.5V",
+        "company": "Z AI",
+        "score": 1308,
+        "low": 1285,
+        "high": 1331,
+        "samples": 609,
         "preview": false
       },
       {
         "model": "Step-3",
         "company": "StepFun",
-        "score": 1309,
-        "low": 1288,
-        "high": 1330,
-        "samples": 763,
+        "score": 1308,
+        "low": 1287,
+        "high": 1329,
+        "samples": 762,
         "preview": false
       },
       {
         "model": "INTELLECT-3",
         "company": "prime-intellect",
-        "score": 1308,
+        "score": 1307,
         "low": 1286,
-        "high": 1329,
-        "samples": 816,
+        "high": 1328,
+        "samples": 817,
         "preview": false
       },
       {
@@ -10315,14 +10340,14 @@
         "score": 1307,
         "low": 1298,
         "high": 1316,
-        "samples": 5137,
+        "samples": 5136,
         "preview": false
       },
       {
         "model": "GPT-4.1 nano (2025-04-14)",
         "company": "OpenAI",
         "score": 1307,
-        "low": 1288,
+        "low": 1289,
         "high": 1325,
         "samples": 1005,
         "preview": false
@@ -10333,7 +10358,7 @@
         "score": 1305,
         "low": 1292,
         "high": 1319,
-        "samples": 1847,
+        "samples": 1846,
         "preview": false,
         "costUSD": 0.23024999999999998,
         "costUnit": "1m-tokens"
@@ -10344,7 +10369,7 @@
         "score": 1305,
         "low": 1299,
         "high": 1312,
-        "samples": 9815,
+        "samples": 9816,
         "preview": false
       },
       {
@@ -10366,15 +10391,6 @@
         "preview": false
       },
       {
-        "model": "Llama 3.3 Nemotron Super 49B v1.5",
-        "company": "NVIDIA",
-        "score": 1303,
-        "low": 1274,
-        "high": 1333,
-        "samples": 369,
-        "preview": false
-      },
-      {
         "model": "Qwen3-32B",
         "company": "Alibaba",
         "score": 1303,
@@ -10384,6 +10400,15 @@
         "preview": false,
         "costUSD": 0.18000000000000002,
         "costUnit": "1m-tokens"
+      },
+      {
+        "model": "Llama 3.3 Nemotron Super 49B v1.5",
+        "company": "NVIDIA",
+        "score": 1303,
+        "low": 1274,
+        "high": 1332,
+        "samples": 368,
+        "preview": false
       },
       {
         "model": "Hunyuan Large (2025-02-10)",
@@ -10417,15 +10442,15 @@
         "company": "NVIDIA",
         "score": 1302,
         "low": 1284,
-        "high": 1319,
-        "samples": 1117,
+        "high": 1320,
+        "samples": 1116,
         "preview": false
       },
       {
         "model": "Llama 3.1 405B Instruct (BF16)",
         "company": "Meta",
         "score": 1301,
-        "low": 1293,
+        "low": 1294,
         "high": 1309,
         "samples": 6512,
         "preview": false
@@ -10436,7 +10461,7 @@
         "score": 1299,
         "low": 1290,
         "high": 1309,
-        "samples": 3913,
+        "samples": 3911,
         "preview": true
       },
       {
@@ -10444,8 +10469,8 @@
         "company": "Google",
         "score": 1298,
         "low": 1287,
-        "high": 1310,
-        "samples": 2848,
+        "high": 1309,
+        "samples": 2846,
         "preview": false
       },
       {
@@ -10479,7 +10504,7 @@
         "model": "Olmo 3.1 32B Instruct",
         "company": "allenai",
         "score": 1295,
-        "low": 1280,
+        "low": 1281,
         "high": 1310,
         "samples": 1703,
         "preview": false
@@ -10517,9 +10542,18 @@
         "model": "Step-1o Turbo (202506)",
         "company": "StepFun",
         "score": 1293,
-        "low": 1273,
+        "low": 1274,
         "high": 1312,
         "samples": 991,
+        "preview": false
+      },
+      {
+        "model": "Mercury 2",
+        "company": "inception-ai",
+        "score": 1291,
+        "low": 1264,
+        "high": 1317,
+        "samples": 542,
         "preview": false
       },
       {
@@ -10527,7 +10561,7 @@
         "company": "Z AI",
         "score": 1289,
         "low": 1279,
-        "high": 1299,
+        "high": 1300,
         "samples": 3801,
         "preview": false
       },
@@ -10537,7 +10571,7 @@
         "score": 1289,
         "low": 1279,
         "high": 1299,
-        "samples": 3748,
+        "samples": 3745,
         "preview": false
       },
       {
@@ -10547,15 +10581,6 @@
         "low": 1281,
         "high": 1294,
         "samples": 28395,
-        "preview": false
-      },
-      {
-        "model": "Mercury 2",
-        "company": "inception-ai",
-        "score": 1288,
-        "low": 1261,
-        "high": 1314,
-        "samples": 537,
         "preview": false
       },
       {
@@ -10591,7 +10616,7 @@
         "score": 1285,
         "low": 1278,
         "high": 1292,
-        "samples": 8041,
+        "samples": 8040,
         "preview": false
       },
       {
@@ -10624,10 +10649,10 @@
       {
         "model": "Qwen3-30B-A3B",
         "company": "Alibaba",
-        "score": 1283,
+        "score": 1284,
         "low": 1273,
         "high": 1294,
-        "samples": 3336,
+        "samples": 3335,
         "preview": false,
         "costUSD": 0.31,
         "costUnit": "1m-tokens"
@@ -10635,10 +10660,10 @@
       {
         "model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B (NVFP4)",
         "company": "NVIDIA",
-        "score": 1283,
-        "low": 1273,
-        "high": 1293,
-        "samples": 5416,
+        "score": 1282,
+        "low": 1272,
+        "high": 1292,
+        "samples": 5415,
         "preview": false
       },
       {
@@ -10655,7 +10680,7 @@
         "company": "OpenAI",
         "score": 1280,
         "low": 1272,
-        "high": 1288,
+        "high": 1289,
         "samples": 13940,
         "preview": true
       },
@@ -10674,7 +10699,7 @@
         "score": 1279,
         "low": 1269,
         "high": 1289,
-        "samples": 3870,
+        "samples": 3869,
         "preview": false,
         "costUSD": 0.22499999999999998,
         "costUnit": "1m-tokens"
@@ -10685,14 +10710,14 @@
         "score": 1278,
         "low": 1254,
         "high": 1302,
-        "samples": 627,
+        "samples": 624,
         "preview": false
       },
       {
         "model": "Hunyuan Standard (2025-02-10)",
         "company": "Tencent",
         "score": 1276,
-        "low": 1252,
+        "low": 1253,
         "high": 1300,
         "samples": 590,
         "preview": false
@@ -10703,7 +10728,7 @@
         "score": 1276,
         "low": 1261,
         "high": 1291,
-        "samples": 1558,
+        "samples": 1556,
         "preview": true
       },
       {
@@ -10754,15 +10779,6 @@
         "preview": false
       },
       {
-        "model": "Mistral Small 3.1 24B Instruct (2503)",
-        "company": "Mistral",
-        "score": 1270,
-        "low": 1261,
-        "high": 1280,
-        "samples": 4103,
-        "preview": false
-      },
-      {
         "model": "Athene 70B (0725)",
         "company": "nexusflow",
         "score": 1270,
@@ -10772,21 +10788,30 @@
         "preview": false
       },
       {
+        "model": "Mistral Small 3.1 24B Instruct (2503)",
+        "company": "Mistral",
+        "score": 1270,
+        "low": 1261,
+        "high": 1280,
+        "samples": 4101,
+        "preview": false
+      },
+      {
         "model": "Amazon Nova 2 Lite",
         "company": "Amazon",
         "score": 1269,
         "low": 1254,
         "high": 1284,
-        "samples": 1734,
+        "samples": 1732,
         "preview": false
       },
       {
         "model": "Ling-flash-2.0",
         "company": "ant-group",
         "score": 1268,
-        "low": 1247,
-        "high": 1288,
-        "samples": 847,
+        "low": 1248,
+        "high": 1289,
+        "samples": 846,
         "preview": false
       },
       {
@@ -10811,9 +10836,9 @@
         "model": "Granite 4.2 30B",
         "company": "ibm",
         "score": 1265,
-        "low": 1240,
-        "high": 1291,
-        "samples": 634,
+        "low": 1239,
+        "high": 1290,
+        "samples": 630,
         "preview": false
       },
       {
@@ -10828,10 +10853,10 @@
       {
         "model": "Granite 4.1 8B",
         "company": "ibm",
-        "score": 1263,
-        "low": 1238,
-        "high": 1289,
-        "samples": 668,
+        "score": 1264,
+        "low": 1239,
+        "high": 1290,
+        "samples": 666,
         "preview": false
       },
       {
@@ -10856,7 +10881,7 @@
         "model": "Command R+ (08-2024)",
         "company": "Cohere",
         "score": 1263,
-        "low": 1247,
+        "low": 1248,
         "high": 1278,
         "samples": 1474,
         "preview": false
@@ -10893,7 +10918,7 @@
         "company": "Meta",
         "score": 1257,
         "low": 1249,
-        "high": 1264,
+        "high": 1265,
         "samples": 8250,
         "preview": false
       },
@@ -10919,7 +10944,7 @@
         "model": "Llama 3 70B Instruct",
         "company": "Meta",
         "score": 1254,
-        "low": 1246,
+        "low": 1247,
         "high": 1262,
         "samples": 22753,
         "preview": false
@@ -10928,8 +10953,8 @@
         "model": "Qwen2.5-72B-Instruct",
         "company": "Alibaba",
         "score": 1254,
-        "low": 1245,
-        "high": 1262,
+        "low": 1246,
+        "high": 1263,
         "samples": 5684,
         "preview": false
       },
@@ -10957,7 +10982,7 @@
         "score": 1247,
         "low": 1227,
         "high": 1267,
-        "samples": 907,
+        "samples": 908,
         "preview": false,
         "costUSD": 0.22499999999999998,
         "costUnit": "1m-tokens"
@@ -10965,10 +10990,10 @@
       {
         "model": "Inkling 2 Mini",
         "company": "thinky",
-        "score": 1247,
-        "low": 1232,
-        "high": 1262,
-        "samples": 2418,
+        "score": 1246,
+        "low": 1231,
+        "high": 1261,
+        "samples": 2615,
         "preview": false
       },
       {
@@ -10992,28 +11017,28 @@
       {
         "model": "Reka Flash (20240904)",
         "company": "reka-ai",
-        "score": 1242,
+        "score": 1243,
         "low": 1225,
         "high": 1260,
         "samples": 1037,
         "preview": false
       },
       {
-        "model": "Granite-4.0-H-Small",
-        "company": "ibm",
-        "score": 1242,
-        "low": 1219,
-        "high": 1266,
-        "samples": 697,
+        "model": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
+        "company": "NVIDIA",
+        "score": 1243,
+        "low": 1230,
+        "high": 1255,
+        "samples": 2380,
         "preview": false
       },
       {
-        "model": "NVIDIA-Nemotron-3-Nano-30B-A3B (BF16)",
-        "company": "NVIDIA",
+        "model": "Granite-4.0-H-Small",
+        "company": "ibm",
         "score": 1242,
-        "low": 1229,
-        "high": 1255,
-        "samples": 2384,
+        "low": 1218,
+        "high": 1265,
+        "samples": 695,
         "preview": false
       },
       {
@@ -11021,8 +11046,8 @@
         "company": "OpenAI",
         "score": 1241,
         "low": 1223,
-        "high": 1259,
-        "samples": 1230,
+        "high": 1260,
+        "samples": 1229,
         "preview": false,
         "costUSD": 0.08,
         "costUnit": "1m-tokens"
@@ -11084,7 +11109,7 @@
       {
         "model": "Mistral Small 24B Instruct (2501)",
         "company": "Mistral",
-        "score": 1226,
+        "score": 1227,
         "low": 1214,
         "high": 1239,
         "samples": 2415,
@@ -11094,7 +11119,7 @@
         "model": "OLMo 2 32B Instruct (0325)",
         "company": "allenai",
         "score": 1223,
-        "low": 1198,
+        "low": 1199,
         "high": 1248,
         "samples": 567,
         "preview": false
@@ -11113,7 +11138,7 @@
         "company": "Mistral",
         "score": 1221,
         "low": 1199,
-        "high": 1243,
+        "high": 1244,
         "samples": 678,
         "preview": false
       },
@@ -11129,10 +11154,10 @@
       {
         "model": "Mercury",
         "company": "inception-ai",
-        "score": 1218,
-        "low": 1179,
-        "high": 1258,
-        "samples": 294,
+        "score": 1216,
+        "low": 1177,
+        "high": 1255,
+        "samples": 293,
         "preview": false
       },
       {
@@ -11157,7 +11182,7 @@
         "model": "Mistral Large (2402)",
         "company": "Mistral",
         "score": 1211,
-        "low": 1201,
+        "low": 1202,
         "high": 1220,
         "samples": 9056,
         "preview": false
@@ -11194,7 +11219,7 @@
       {
         "model": "DeepSeek-Coder-V2",
         "company": "DeepSeek",
-        "score": 1205,
+        "score": 1206,
         "low": 1192,
         "high": 1219,
         "samples": 2271,
@@ -11203,10 +11228,10 @@
       {
         "model": "Granite 4.2 3B",
         "company": "ibm",
-        "score": 1205,
+        "score": 1204,
         "low": 1176,
-        "high": 1233,
-        "samples": 613,
+        "high": 1232,
+        "samples": 614,
         "preview": false
       },
       {
@@ -11221,10 +11246,10 @@
       {
         "model": "Granite 4.2 8B",
         "company": "ibm",
-        "score": 1201,
-        "low": 1173,
-        "high": 1228,
-        "samples": 612,
+        "score": 1199,
+        "low": 1172,
+        "high": 1227,
+        "samples": 609,
         "preview": false
       },
       {
@@ -11250,7 +11275,7 @@
         "company": "Meta",
         "score": 1196,
         "low": 1188,
-        "high": 1204,
+        "high": 1205,
         "samples": 15365,
         "preview": false
       },
@@ -11366,7 +11391,7 @@
         "model": "Reka Flash 21B (Online, 20240226)",
         "company": "reka-ai",
         "score": 1181,
-        "low": 1166,
+        "low": 1167,
         "high": 1196,
         "samples": 2119,
         "preview": false
@@ -11421,7 +11446,7 @@
         "company": "databricks",
         "score": 1164,
         "low": 1152,
-        "high": 1175,
+        "high": 1176,
         "samples": 4808,
         "preview": true
       },
@@ -11491,9 +11516,9 @@
       {
         "model": "Phi-3 Medium 4K Instruct",
         "company": "Microsoft",
-        "score": 1149,
+        "score": 1150,
         "low": 1139,
-        "high": 1160,
+        "high": 1161,
         "samples": 3735,
         "preview": false
       },
@@ -11511,7 +11536,7 @@
         "company": "ibm",
         "score": 1147,
         "low": 1118,
-        "high": 1175,
+        "high": 1176,
         "samples": 442,
         "preview": false
       },
@@ -11536,7 +11561,7 @@
       {
         "model": "Snowflake Arctic Instruct",
         "company": "snowflake",
-        "score": 1142,
+        "score": 1143,
         "low": 1130,
         "high": 1155,
         "samples": 4777,
@@ -11555,7 +11580,7 @@
         "model": "SOLAR 10.7B Instruct v1.0",
         "company": "upstage",
         "score": 1138,
-        "low": 1114,
+        "low": 1115,
         "high": 1162,
         "samples": 698,
         "preview": false
@@ -11588,21 +11613,21 @@
         "preview": false
       },
       {
-        "model": "Guanaco 33B",
-        "company": "uw",
-        "score": 1135,
-        "low": 1108,
-        "high": 1163,
-        "samples": 515,
-        "preview": false
-      },
-      {
         "model": "Starling LM 7B Alpha",
         "company": "uc-berkeley",
         "score": 1135,
         "low": 1120,
         "high": 1151,
         "samples": 1701,
+        "preview": false
+      },
+      {
+        "model": "Guanaco 33B",
+        "company": "uw",
+        "score": 1135,
+        "low": 1108,
+        "high": 1163,
+        "samples": 515,
         "preview": false
       },
       {
@@ -11619,7 +11644,7 @@
         "company": "cognitive-computations",
         "score": 1134,
         "low": 1101,
-        "high": 1167,
+        "high": 1168,
         "samples": 291,
         "preview": false
       },
@@ -11698,7 +11723,7 @@
       {
         "model": "Starling LM 7B Beta",
         "company": "nexusflow",
-        "score": 1106,
+        "score": 1107,
         "low": 1092,
         "high": 1121,
         "samples": 2376,
@@ -11707,7 +11732,7 @@
       {
         "model": "Mistral 7B Instruct v0.2",
         "company": "Mistral",
-        "score": 1103,
+        "score": 1104,
         "low": 1091,
         "high": 1116,
         "samples": 2952,
@@ -11816,7 +11841,7 @@
         "model": "StripedHyena Nous 7B",
         "company": "together-ai",
         "score": 1089,
-        "low": 1068,
+        "low": 1069,
         "high": 1110,
         "samples": 869,
         "preview": false
@@ -11860,9 +11885,9 @@
       {
         "model": "Qwen1.5-7B-Chat",
         "company": "Alibaba",
-        "score": 1080,
+        "score": 1081,
         "low": 1058,
-        "high": 1103,
+        "high": 1104,
         "samples": 701,
         "preview": false
       },
@@ -11879,7 +11904,7 @@
         "model": "SmolLM2 1.7B Instruct",
         "company": "huggingface",
         "score": 1079,
-        "low": 1044,
+        "low": 1045,
         "high": 1114,
         "samples": 341,
         "preview": false
@@ -11898,7 +11923,7 @@
         "company": "Meta",
         "score": 1072,
         "low": 1058,
-        "high": 1085,
+        "high": 1086,
         "samples": 2341,
         "preview": false
       },
@@ -11907,7 +11932,7 @@
         "company": "nomic-ai",
         "score": 1064,
         "low": 1027,
-        "high": 1101,
+        "high": 1102,
         "samples": 250,
         "preview": false
       },
@@ -11916,7 +11941,7 @@
         "company": "mosaicml",
         "score": 1053,
         "low": 1029,
-        "high": 1077,
+        "high": 1078,
         "samples": 683,
         "preview": false
       },
@@ -11943,7 +11968,7 @@
         "company": "tsinghua",
         "score": 1040,
         "low": 1017,
-        "high": 1063,
+        "high": 1064,
         "samples": 816,
         "preview": false
       },
@@ -12005,7 +12030,7 @@
         "model": "ChatGLM 6B",
         "company": "tsinghua",
         "score": 951,
-        "low": 926,
+        "low": 927,
         "high": 976,
         "samples": 771,
         "preview": false
@@ -12023,13 +12048,13 @@
         "model": "StableLM Tuned Alpha 7B",
         "company": "stability-ai",
         "score": 932,
-        "low": 903,
+        "low": 904,
         "high": 960,
         "samples": 536,
         "preview": false
       }
     ],
-    "priceCheckedAt": "2026-12-24T00:27:15.645Z"
+    "priceCheckedAt": "2026-12-24T07:28:45.203Z"
   },
   "creativeWritingLongform": {
     "id": "text",
@@ -12742,7 +12767,7 @@
         "company": "Google",
         "score": 50.7,
         "preview": false,
-        "costUSD": 0.1275,
+        "costUSD": 0.15,
         "costUnit": "1m-tokens"
       },
       {
@@ -13080,9 +13105,9 @@
         "preview": false
       }
     ],
-    "checkedAt": "2026-12-24T00:27:11.343Z",
+    "checkedAt": "2026-12-24T07:28:44.594Z",
     "status": "live",
-    "priceCheckedAt": "2026-12-24T00:27:11.343Z"
+    "priceCheckedAt": "2026-12-24T07:28:44.594Z"
   },
   "webDesign": {
     "id": "text",
@@ -13333,7 +13358,7 @@
         "route": "api",
         "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "prime-intellect/intellect-4",
           "prime-intellect/intellect-4-20261218"
@@ -13345,7 +13370,7 @@
         "route": "api",
         "url": "https://openrouter.ai/~recursive/flint-latest:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "~recursive/flint-latest",
           "~recursive/flint-latest"
@@ -13357,7 +13382,7 @@
         "route": "api",
         "url": "https://openrouter.ai/recursive/flint-v1.1:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "recursive/flint-v1.1",
           "recursive/flint-v1.1-20261202"
@@ -13369,7 +13394,7 @@
         "route": "api",
         "url": "https://openrouter.ai/scaledown/toolcall:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "scaledown/toolcall",
           "scaledown/toolcall-20261201"
@@ -13381,7 +13406,7 @@
         "route": "api",
         "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "liquid/lfm-3-1.7b",
           "liquid/lfm-3-1.7b-20261106"
@@ -13393,7 +13418,7 @@
         "route": "api",
         "url": "https://openrouter.ai/particle-ai/particle-1:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "particle-ai/particle-1",
           "particle-ai/particle-1-20261027"
@@ -13405,7 +13430,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "nvidia/nemotron-3.5-super-vl",
           "nvidia/nemotron-3.5-super-vl-20261015"
@@ -13417,7 +13442,7 @@
         "route": "api",
         "url": "https://openrouter.ai/~z-ai/glm-latest:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "~z-ai/glm-latest",
           "~z-ai/glm-latest"
@@ -13429,7 +13454,7 @@
         "route": "api",
         "url": "https://openrouter.ai/z-ai/glm-5.3:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "z-ai/glm-5.3",
           "z-ai/glm-5.3-20260816"
@@ -13441,7 +13466,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "nvidia/nemotron-3.5-lightning",
           "nvidia/nemotron-3.5-lightning-20260807"
@@ -13453,7 +13478,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "nvidia/nemotron-3-ultra-550b-a55b",
           "nvidia/nemotron-3-ultra-550b-a55b-20260604"
@@ -13465,7 +13490,7 @@
         "route": "api",
         "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
           "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428"
@@ -13477,7 +13502,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "google/gemma-4-26b-a4b-it",
           "google/gemma-4-26b-a4b-it-20260403"
@@ -13489,7 +13514,7 @@
         "route": "api",
         "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
         "source": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "modelIds": [
           "google/gemma-4-31b-it",
           "google/gemma-4-31b-it-20260402"
@@ -13629,7 +13654,7 @@
         "route": "chat",
         "url": "https://chat.deepseek.com/",
         "source": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-24T00:27:09.780Z"
+        "checkedAt": "2026-12-24T07:28:42.765Z"
       },
       {
         "model": "GPT-6.1 Terra",
@@ -13661,7 +13686,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-24T00:27:09.782Z",
+        "checkedAt": "2026-12-24T07:28:42.766Z",
         "scope": "family"
       },
       {
@@ -13670,7 +13695,7 @@
         "route": "chat",
         "url": "https://claude.ai/",
         "source": "https://claude.com/pricing",
-        "checkedAt": "2026-12-24T00:27:09.782Z",
+        "checkedAt": "2026-12-24T07:28:42.766Z",
         "scope": "family"
       },
       {
@@ -13792,7 +13817,7 @@
         "limitsEn": "Daily credits; queues, resolution and account/region limits apply.",
         "limitsPt": "Créditos diários; filas e limites de resolução, conta e região.",
         "source": "https://dreamina.capcut.com/pt-br/resource/seedream-4-5",
-        "checkedAt": "2026-12-24T00:27:09.785Z"
+        "checkedAt": "2026-12-24T07:28:42.769Z"
       },
       {
         "model": "Dreamina Seedance 2.5",
@@ -13807,7 +13832,7 @@
           "Dreamina Seedance 2.5 (720p)"
         ],
         "source": "https://dreamina.capcut.com/pt-br/seedance/seedance-2-5",
-        "checkedAt": "2026-12-24T00:27:09.785Z"
+        "checkedAt": "2026-12-24T07:28:42.769Z"
       },
       {
         "model": "Dreamina Seedance 2.0",
@@ -13822,7 +13847,7 @@
           "Dreamina Seedance 2.0 (720p)"
         ],
         "source": "https://dreamina.capcut.com/tools/seedance-2-0",
-        "checkedAt": "2026-12-24T00:27:09.786Z"
+        "checkedAt": "2026-12-24T07:28:42.770Z"
       },
       {
         "model": "Nano Banana Pro",
@@ -13846,7 +13871,7 @@
       {
         "id": "router",
         "url": "https://openrouter.ai/api/v1/models",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.764Z",
         "status": "live"
       },
       {
@@ -13858,7 +13883,7 @@
       {
         "id": "deepseek",
         "url": "https://www.deepseek.com/en/",
-        "checkedAt": "2026-12-24T00:27:09.780Z",
+        "checkedAt": "2026-12-24T07:28:42.765Z",
         "status": "live"
       },
       {
@@ -13870,7 +13895,7 @@
       {
         "id": "anthropic",
         "url": "https://claude.com/pricing",
-        "checkedAt": "2026-12-24T00:27:09.782Z",
+        "checkedAt": "2026-12-24T07:28:42.766Z",
         "status": "live"
       },
       {
@@ -14033,7 +14058,7 @@
             "limitsPt": "Créditos diários; filas e limites de resolução, conta e região."
           }
         ],
-        "checkedAt": "2026-12-24T00:27:09.785Z",
+        "checkedAt": "2026-12-24T07:28:42.769Z",
         "status": "live"
       },
       {
@@ -14060,7 +14085,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-24T00:27:09.785Z",
+        "checkedAt": "2026-12-24T07:28:42.769Z",
         "status": "live"
       },
       {
@@ -14087,7 +14112,7 @@
             ]
           }
         ],
-        "checkedAt": "2026-12-24T00:27:09.786Z",
+        "checkedAt": "2026-12-24T07:28:42.770Z",
         "status": "live"
       },
       {
