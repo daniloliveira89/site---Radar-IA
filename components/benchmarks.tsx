@@ -15,7 +15,7 @@ import {initialFreeAccess,withFlowImageAccess,writingChatAccess,webDesignChatAcc
 import Brand from './brand';
 import ScoreCostChart from './score-cost-chart';
 import {useLanguage} from './language';
-import {comparisonLimit,freeComparisonLimit,selectComparisonRows,DEFAULT_COMPARISON_MODE,selectNonRedLanguageValueRows,LANGUAGE_TOP_LIMIT,IMAGE_TOP_LIMIT} from '../lib/benchmark-selection';
+import {comparisonLimit,freeComparisonLimit,selectComparisonRows,DEFAULT_COMPARISON_MODE,selectNonRedLanguageValueRows,LANGUAGE_TOP_LIMIT,IMAGE_TOP_LIMIT,VIDEO_TOP_LIMIT} from '../lib/benchmark-selection';
 import {costPerScore,highestScoreAbove,isBelowAnyAbove,isTiedWithBestAbove,filterRedValueRows} from '../lib/benchmark-value';
 const unitLabels={text:['task','tarefa'],image:['1,000 images','1.000 imagens'],video:['min','min']};
 function costUnit(board:Board,language:string){return (board.evaluation==='arena'||board.evaluation==='eq-bench')&&board.id==='text'?(language==='en'?'1M tokens · 50:50':'1M tokens · 50:50'):unitLabels[board.id]?.[language==='en'?0:1]||'unit';}
@@ -125,6 +125,7 @@ export default function Comparisons({onSourceChange}:{onSourceChange?:(source:Bo
  const selectedCompanies=useMemo(()=>companyFilters.filter(c=>companies.includes(c)),[companyFilters,companies]);
  const filteredRows=useMemo(()=>active==='text'&&selectedCompanies.length>0?(board?.rows||[]).filter(row=>selectedCompanies.includes(row.company)):board?.rows||[],[board,active,selectedCompanies]);
  const viewMode=is3D?threeDMode:isWeb?webMode:isLongform?longformMode:isWriting?writingMode:isImage?imageMode:isVideo?videoMode:mode,valueMode=viewMode==='value'||viewMode==='value-free',freeMode=viewMode==='free'||viewMode==='value-free';
+ const topLimit=!isArena&&active==='text'?LANGUAGE_TOP_LIMIT:!isArena&&active==='image'?IMAGE_TOP_LIMIT:active==='video'?VIDEO_TOP_LIMIT:undefined;
  const selectedRows=useMemo(()=>{
   if(!board)return [];
   if(is3D){
@@ -133,8 +134,8 @@ export default function Comparisons({onSourceChange}:{onSourceChange?:(source:Bo
   if(isWeb){
    return webMode==='free'?selectComparisonRows(board.rows,'free','text',offers).slice(0,10):board.rows.slice(0,WEB_DESIGN_LIMIT);
   }
-  return selectComparisonRows(filteredRows,viewMode,board.id,offers,!isArena&&active==='text'?LANGUAGE_TOP_LIMIT:!isArena&&active==='image'?IMAGE_TOP_LIMIT:undefined,!isArena&&active==='text'?30:undefined);
- },[board,filteredRows,is3D,threeDMode,isWeb,webMode,viewMode,offers,isArena,active]);
+  return selectComparisonRows(filteredRows,viewMode,board.id,offers,topLimit,!isArena&&active==='text'?30:undefined);
+ },[board,filteredRows,is3D,threeDMode,isWeb,webMode,viewMode,offers,isArena,active,topLimit]);
  const expandedLanguageValue=active==='text'&&!isArena&&viewMode==='value'&&hideRed;
  const rows=useMemo(()=>board?(expandedLanguageValue?selectNonRedLanguageValueRows(filteredRows):filterRedValueRows(selectedRows,board.id,valueMode&&hideRed)):[],[board,filteredRows,selectedRows,valueMode,hideRed,expandedLanguageValue]);
  const sourceMode=isWriting?writingSource:provider;
@@ -168,7 +169,7 @@ export default function Comparisons({onSourceChange}:{onSourceChange?:(source:Bo
     </label>;})}
    </div>}
   </div>}
-  <label className="period-select"><select aria-label={t('Model selection','Seleção de modelos')} value={viewMode} onChange={e=>(isLongform?setLongformMode:isWriting?setWritingMode:isImage?setImageMode:isVideo?setVideoMode:setMode)(e.target.value)}><option value="companies">{t('One per company','Um por empresa')}</option><option value="top">{t(`Top ${!isArena&&active==='text'?LANGUAGE_TOP_LIMIT:!isArena&&active==='image'?IMAGE_TOP_LIMIT:comparisonLimit(board.id)} results`,`${!isArena&&active==='text'?LANGUAGE_TOP_LIMIT:!isArena&&active==='image'?IMAGE_TOP_LIMIT:comparisonLimit(board.id)} maiores resultados`)}</option><option value="free">{isWriting?t('Free models','Modelos grátis'):isArena?t('Verified free models','Modelos grátis verificados'):t(`Top ${freeComparisonLimit(board.id)} free`,`Top ${freeComparisonLimit(board.id)} grátis`)}</option><option value="value">{t('Cost per score','Custo por ponto')}</option><option value="value-free">{t('Cost per score Free','Custo por ponto grátis')}</option></select><ChevronDown size={14}/></label>{valueMode&&<label className="period-select"><select aria-label={t('Score visibility','Visibilidade das notas')} value={hideRed?'hide-red':'all'} onChange={e=>setHideRed(e.target.value==='hide-red')}><option value="all">{t('Show all models','Mostrar todos os modelos')}</option><option value="hide-red">{t('Hide red models','Ocultar modelos em vermelho')}</option></select><ChevronDown size={14}/></label>}
+  <label className="period-select"><select aria-label={t('Model selection','Seleção de modelos')} value={viewMode} onChange={e=>(isLongform?setLongformMode:isWriting?setWritingMode:isImage?setImageMode:isVideo?setVideoMode:setMode)(e.target.value)}><option value="companies">{t('One per company','Um por empresa')}</option><option value="top">{t(`Top ${topLimit??comparisonLimit(board.id)} results`,`${topLimit??comparisonLimit(board.id)} maiores resultados`)}</option><option value="free">{isWriting?t('Free models','Modelos grátis'):isArena?t('Verified free models','Modelos grátis verificados'):t(`Top ${freeComparisonLimit(board.id)} free`,`Top ${freeComparisonLimit(board.id)} grátis`)}</option><option value="value">{t('Cost per score','Custo por ponto')}</option><option value="value-free">{t('Cost per score Free','Custo por ponto grátis')}</option></select><ChevronDown size={14}/></label>{valueMode&&<label className="period-select"><select aria-label={t('Score visibility','Visibilidade das notas')} value={hideRed?'hide-red':'all'} onChange={e=>setHideRed(e.target.value==='hide-red')}><option value="all">{t('Show all models','Mostrar todos os modelos')}</option><option value="hide-red">{t('Hide red models','Ocultar modelos em vermelho')}</option></select><ChevronDown size={14}/></label>}
   </>}</div></div>
 
  {isOpen?<div className="open-weights-view">
