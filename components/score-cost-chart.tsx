@@ -17,7 +17,7 @@ export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
  const [width,setWidth]=useState(900);
  const [hover,setHover]=useState<Point|null>(null);
  const [flipped,setFlipped]=useState<ReadonlySet<string>>(new Set());
- const [showPareto,setShowPareto]=useState(true);
+ const [showPareto,setShowPareto]=useState(false);
  useEffect(()=>{
   if(!box.current)return;
   const observer=new ResizeObserver(([e])=>setWidth(Math.max(640,e.contentRect.width)));
@@ -69,9 +69,6 @@ export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
  const xTicks=[.001,.002,.005,.01,.02,.05,.1,.2,.5,1,2,5,10,20,50,100].filter(v=>Math.log10(v)>=lo&&Math.log10(v)<=hi);
  const usd=(v:number)=>'$'+new Intl.NumberFormat(locale,{maximumFractionDigits:v<.01?4:2}).format(v);
 
- const median=(values:number[])=>{const s=[...values].sort((a,b)=>a-b),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2;};
- const midX=sx(median(best.map(p=>p.x))),midY=sy(median(best.map(p=>p.y)));
-
  let record=-1;
  const pareto=[...shown].sort((a,b)=>a.x-b.x||b.y-a.y).filter(p=>p.y>record&&(record=p.y,true));
  const path=(points:Point[])=>points.map((p,i)=>(i?'L':'M')+sx(p.x).toFixed(1)+' '+sy(p.y).toFixed(1)).join('');
@@ -115,7 +112,6 @@ export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
   <div className="sc-scroll" ref={box}>
    <div className="sc-stage" style={{width}}>
     <svg width={width} height={height} role="group" aria-label={t('Score by cost chart','Gráfico de score por custo','Gráfico de puntuación por coste')} className={hover?'sc-pointing':''} onPointerLeave={()=>setHover(null)} onPointerMove={e=>setHover(nearest(e.currentTarget,e.clientX,e.clientY))} onClick={e=>{const p=nearest(e.currentTarget,e.clientX,e.clientY);if(p)toggle([p.id]);}}>
-     <rect className="sc-quad" x={left} y={top} width={midX-left} height={midY-top}/>
      {Array.from({length:yMax/10+1},(_,i)=>i*10).map(v=><g key={v}><line className="sc-grid" x1={left} x2={right} y1={sy(v)} y2={sy(v)}/><text className="sc-tick" x={left-8} y={sy(v)+4} textAnchor="end">{v}</text></g>)}
      {xTicks.map(v=><text key={v} className="sc-tick" x={sx(v)} y={bottom+17} textAnchor="middle">{usd(v)}</text>)}
      <text className="sc-axis" x={(left+right)/2} y={height-6} textAnchor="middle">{t('Cost per task (USD, log scale)','Custo por tarefa (USD, escala log)','Coste por tarea (USD, escala log)')}</text>
