@@ -238,22 +238,6 @@
       "newsKind": "Novo modelo"
     },
     {
-      "id": "Google:https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "company": "Google",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
-      "date": "2026-12-08T17:00:00.000Z",
-      "category": "Imagem",
-      "important": true,
-      "topics": [
-        "edição de imagens"
-      ],
-      "summary": "Anúncio sobre criação e edição de imagens. Entre os temas citados pela fonte: edição de imagens.",
-      "newsKind": "Novo modelo"
-    },
-    {
       "id": "Google:https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3",
       "company": "Google",
       "title": "Bringing Nano Banana 3 to Google Flow",
@@ -870,7 +854,7 @@
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "deepmind",
@@ -879,7 +863,7 @@
       "url": "https://deepmind.google/blog/rss.xml",
       "status": "ok",
       "count": 11,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "google",
@@ -887,8 +871,8 @@
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "count": 2,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "count": 1,
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "google-gemini-models",
@@ -896,8 +880,8 @@
       "name": "Google Gemini Models Blog",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/",
       "status": "ok",
-      "count": 6,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "count": 5,
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "google-innovation",
@@ -906,7 +890,7 @@
       "url": "https://blog.google/innovation-and-ai/rss/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "google-dev",
@@ -915,7 +899,7 @@
       "url": "https://developers.googleblog.com/feeds/posts/default",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "google-aistudio",
@@ -924,7 +908,7 @@
       "url": "https://ai.google.dev/gemini-api/docs/changelog",
       "status": "ok",
       "count": 19,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "anthropic",
@@ -933,7 +917,7 @@
       "url": "https://www.anthropic.com/news",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "anthropic-models",
@@ -942,7 +926,7 @@
       "url": "https://www.anthropic.com/news/models",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "deepseek",
@@ -951,7 +935,7 @@
       "url": "https://www.deepseek.com/en/news/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "xai",
@@ -960,7 +944,7 @@
       "url": "https://x.ai/news",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-29T08:24:14.687Z",
+      "checkedAt": "2026-12-29T18:07:09.372Z",
       "error": "HTTP 403"
     },
     {
@@ -970,7 +954,7 @@
       "url": "https://www.kimi.com/en/blog/",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "z-ai",
@@ -979,7 +963,7 @@
       "url": "https://www.zhipuai.cn/en/research",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "bfl",
@@ -988,7 +972,7 @@
       "url": "https://blackforestlabs.ai/blog",
       "status": "ok",
       "count": 2,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "runway",
@@ -997,7 +981,7 @@
       "url": "https://runwayml.com/changelog",
       "status": "ok",
       "count": 5,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "luma",
@@ -1006,7 +990,7 @@
       "url": "https://lumalabs.ai/news",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "midjourney",
@@ -1015,7 +999,7 @@
       "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
       "status": "error",
       "count": 0,
-      "checkedAt": "2026-12-29T08:24:14.687Z",
+      "checkedAt": "2026-12-29T18:07:09.372Z",
       "error": "HTTP 403"
     },
     {
@@ -1025,7 +1009,7 @@
       "url": "https://blogs.microsoft.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "meta",
@@ -1034,7 +1018,7 @@
       "url": "https://about.fb.com/feed/",
       "status": "ok",
       "count": 0,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     },
     {
       "id": "mistral",
@@ -1043,13 +1027,13 @@
       "url": "https://mistral.ai/news/rss",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-29T08:24:14.687Z"
+      "checkedAt": "2026-12-29T18:07:09.372Z"
     }
   ],
-  "fetchedAt": "2026-12-29T08:24:14.687Z",
-  "nextCheckAt": "2026-12-29T14:24:14.687Z",
+  "fetchedAt": "2026-12-29T18:07:09.372Z",
+  "nextCheckAt": "2026-12-30T00:07:09.372Z",
   "antigravityResets": {
-    "checkedAt": "2026-12-29T08:24:16.463Z",
+    "checkedAt": "2026-12-29T18:07:11.154Z",
     "status": "live",
     "event": {
       "title": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time!",
