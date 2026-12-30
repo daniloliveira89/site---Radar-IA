@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import type {BenchmarkRow} from '../lib/benchmarks';
+import {MIN_LANGUAGE_SCORE} from '../lib/benchmark-selection';
 import {useLanguage} from './language';
 import './score-cost-chart.css';
 
@@ -88,6 +89,7 @@ export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
   return [];
  });
 
+ const isLow=(score:number)=>score<MIN_LANGUAGE_SCORE;
  const faded=(id:string)=>!!hover&&hover.id!==id;
  const nearest=(svg:SVGSVGElement,clientX:number,clientY:number)=>{
   const r=svg.getBoundingClientRect();
@@ -117,11 +119,15 @@ export default function ScoreCostChart({rows}:{rows:BenchmarkRow[]}){
      <text className="sc-axis" x={(left+right)/2} y={height-6} textAnchor="middle">{t('Cost per task (USD, log scale)','Custo por tarefa (USD, escala log)','Coste por tarea (USD, escala log)')}</text>
      <text className="sc-axis" transform={`translate(11 ${(top+bottom)/2}) rotate(-90)`} textAnchor="middle">Score (AA Intelligence Index)</text>
      {visible.map(s=><g key={s.id} opacity={faded(s.id)?.18:1} style={{color:color(s.company)}}>
-      <path d={path(s.points)} fill="none" stroke="currentColor" strokeWidth="1.5"/>
-      {s.points.map(p=><circle key={p.effort} cx={sx(p.x)} cy={sy(p.y)} r={hover===p?6.5:4.5} fill="currentColor"/>)}
+      {s.points.slice(1).map((p,idx)=>{
+       const prev=s.points[idx];
+       const lowSeg=isLow(prev.y)||isLow(p.y);
+       return <line key={idx} x1={sx(prev.x)} y1={sy(prev.y)} x2={sx(p.x)} y2={sy(p.y)} stroke="currentColor" strokeWidth="1.5" opacity={lowSeg?.3:1}/>;
+      })}
+      {s.points.map(p=><circle key={p.effort} cx={sx(p.x)} cy={sy(p.y)} r={hover===p?6.5:4.5} fill="currentColor" opacity={isLow(p.y)&&hover!==p?.32:1}/>)}
      </g>)}
      {showPareto&&<path className="sc-pareto" d={path(pareto)}/>}
-     {labels.map(({p,x,y,w,px,py,leader})=><g key={p.id} className="sc-hit" role="button" onClick={e=>{e.stopPropagation();toggle([p.id]);}} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle([p.id]);}}} opacity={faded(p.id)?.18:1} tabIndex={0} aria-label={`${p.name}: score ${p.y}, ${usd(p.x)}`} onFocus={()=>setHover(p)} onBlur={()=>setHover(null)}>
+     {labels.map(({p,x,y,w,px,py,leader})=><g key={p.id} className="sc-hit" role="button" onClick={e=>{e.stopPropagation();toggle([p.id]);}} onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle([p.id]);}}} opacity={faded(p.id)?.18:(isLow(p.y)&&hover?.id!==p.id)?.42:1} tabIndex={0} aria-label={`${p.name}: score ${p.y}, ${usd(p.x)}`} onFocus={()=>setHover(p)} onBlur={()=>setHover(null)}>
       {leader&&<line className="sc-leader" x1={px} y1={py} x2={Math.max(x,Math.min(px,x+w))} y2={y+6}/>}
       <text className="sc-label" x={x} y={y+10}>{p.name}</text>
      </g>)}

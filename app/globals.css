@@ -125,6 +125,14 @@ body { line-height:1.5; }
 .score-variant-row .score-ratio { font-weight:550; color:var(--muted); }
 .benchmark-table tr.score-variant-row td { color:var(--muted); }
 .benchmark-table tr.score-variant-row td:first-child { padding-left:26px; }
+.score-chart tbody tr.score-low,
+.benchmark-table tbody tr.score-low { opacity:.52; transition:opacity .15s ease; }
+.score-chart tbody tr.score-low:hover,
+.benchmark-table tbody tr.score-low:hover { opacity:.8; }
+.score-chart tbody tr.score-low .score-model strong,
+.score-chart tbody tr.score-low .score-meter strong,
+.score-chart tbody tr.score-low .score-price,
+.benchmark-table tbody tr.score-low td { color:var(--muted); }
 .score-sr-only { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 @media(max-width:700px){ .score-chart th, .score-chart td { padding:9px 10px; } }
 
